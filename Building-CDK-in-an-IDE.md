@@ -1,8 +1,10 @@
 `git clone https://github.com/cdk/cdk.git`
 
-* Eclipse
-* [Netbeans](#netbeans)
-* IntelliJ
+* Command Line
+* IDEs
+  * Eclipse
+  * [Netbeans](#netbeans)
+  * IntelliJ
 
 # Eclipse
 
