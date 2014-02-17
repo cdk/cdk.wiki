@@ -56,7 +56,7 @@ This section details how to open, build and test the CDK with several popular ID
 Maven support in Eclipse is provided by the m2e plugin - [http://eclipse.org/m2e/](http://eclipse.org/m2e/). 
 You can install the plugin using the [Market Place](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=252).
 
-*Eclipse currently crashes for me when I open the market place and I can't add a full tutorial - JM*
+*Eclipse currently throws an internal error when I open the market place and I am unable to add a full tutorial at this time - JM*
 
 ## Netbeans 
 <div id="netbeans"/>
