@@ -1,0 +1,58 @@
+`git clone https://github.com/cdk/cdk.git`
+
+# Eclipse
+
+# Netbeans
+
+Netbeans is an open source IDE, written in Java and maintained by Oracle. The latest version can be downloaded from - [http://netbeans.org](https://netbeans.org/). This tutorial uses Netbeans version 7.4 and may be incorrect for later versions.
+
+Netbeans has first class support for Maven projects. Select the menu item, `File > Open Project`.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-1.png)
+
+This will open a file chooser from which you may select the project location. Maven projects than can be opened will have the 'Ma' icon. Select the location of the CDK project and open it.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-2.png)
+
+The project will appear in the navigator.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-3.png)
+
+To build the project, `right click` to open a popup menu and then select `Build`.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-4.png)
+
+An output console will open an after a short time the build finish. If the build was unsuccessful please see  [Trouble Shooting]().
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-5.png)
+
+We will now run some tests on the fingerprint module. To do this, we must first open the module as a project. Expand the modules branch in the project tree, the cdk-fingerprint module is located under the descriptors aggregate module. Expand the descriptors branch and open the fingerprint module.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-6.png)
+
+The `cdk-fingerprint` module will now appear as a root project in the navigator. The source files can be opened by expanding the `Source Packages` and `Test Packages`.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-7.png)
+
+We can run the tests for this module by right clicking the `cdk-fingerprint` module and selecting `Test`.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-8.png)
+
+After a short time, the tests will complete and the results will be displayed.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-9.png)
+
+We can explore what other libraries the module depends on by expanding the `Dependancies` branch. Intermodule dependancies are displayed with an `Ma` icon whilst external libraries have a Jar icon. The intermodule dependancies are `upstream` of this project and, when built as a whole, be compiled first. 
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-10.png)
+
+Changes to upstream modules are only compiled if we select `Build with dependancies` (opposed to `Build`) or we have already rebuilt those modules. 
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-11.png)
+
+# IntelliJ
+
+
+# Trouble Shooting
+
+Todo
