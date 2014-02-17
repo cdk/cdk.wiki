@@ -10,7 +10,7 @@
 # Getting the source code
 <div id="getting-the-source-code" />
 
-The latest version of the CDK source code is available from GitHub, [cdk/cdk](https://github.com/cdk/cdk). The project page has option to clone or download the source code from the browser. Alternatively the `git` command line tool can be used.
+The latest version of the CDK source code is available from GitHub project page, [cdk/cdk](https://github.com/cdk/cdk). The project page has option to clone or download the source code from the browser. Alternatively the `git` command line tool can be used.
 
 ```
 git clone https://github.com/cdk/cdk.git
