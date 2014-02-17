@@ -1,14 +1,32 @@
-`git clone https://github.com/cdk/cdk.git`
+* [Getting the source code](#getting-the-source-code)
+* Build
+  * Command Line
+  * IDEs
+    * Eclipse
+    * [Netbeans](#netbeans)
+    * IntelliJ
+* Trouble Shooting
 
-* Command Line
-* IDEs
-  * Eclipse
-  * [Netbeans](#netbeans)
-  * IntelliJ
+# Getting the source code
+<div id="getting-the-source-code" />
 
-# Eclipse
+The latest version of the CDK source code is available from GitHub, [cdk/cdk](https://github.com/cdk/cdk). The project page has option to clone or download the source code from the browser. Alternatively the `git` command line tool can be used.
 
-# Netbeans 
+```
+git clone https://github.com/cdk/cdk.git
+```
+
+
+
+# Command Line
+
+# IDEs
+
+Although it is feasible to make changes using a plain text editor many Java developers prefer to use an Integrated Development Environment (IDE). These desktop applications simplify interactions with large projects and provide utilities to help with code organisation and assist in modifications. There are several IDEs available each of which has advantages and disadvantages. This section details how to open and build a project with several popular IDEs.
+
+## Eclipse
+
+## Netbeans 
 <div id="netbeans"/>
 
 Netbeans is an open source IDE, written in Java and maintained by Oracle. The latest version can be downloaded from - [http://netbeans.org](https://netbeans.org/). This tutorial uses Netbeans version 7.4 and may be incorrect for later versions.
@@ -57,7 +75,7 @@ Changes to upstream modules are only compiled if we select `Build with dependanc
 
 ![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-11.png)
 
-# IntelliJ
+## IntelliJ
 
 
 # Trouble Shooting
