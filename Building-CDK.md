@@ -107,6 +107,60 @@ Changes to upstream modules are only compiled if we select `Build with dependanc
 ## IntelliJ
 <div id="intellij"/>
 
+IntelliJ IDEA is an IDE maintained by JetBrains - [http://www.jetbrains.com/idea/](http://www.jetbrains.com/idea/). The IDE has an expensive commercial version (available for free to open source projects) and a free and open source community edition. You can download either application from - [http://www.jetbrains.com/idea/download/](http://www.jetbrains.com/idea/download/). This tutorial is using the IntelliJ IDEA Community Edition 13.
+
+Once IntelliJ has open - select `Import Project` from the Quick Start dialog.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-1.png)
+
+Navigate to and select the location of the CDK project on the file system.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-2.png)
+
+Import the project from a Maven module.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-3.png)
+
+After several dialogs, where the default options should suffice, you will be asked to name the project and finish the import. Check the name and location is acceptable and import the project. Leaving the location the same as the local git repository is desirable.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-4.png)
+
+The project modules will be imported and visible in the navigator.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-5.png)
+
+We can build the project either with maven goals or by using the IDE. First we shall use the maven goals as this offers precise control over what is executed. Open the `Maven Projects` view, you may notice there are many modules shown. Select the cog icon on the top right and enable the `Group Modules` item.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-6.png)
+
+Expand the `cdk` module `Lifecycle` branch and chose the `compile` options.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-7.png)
+
+The output will be displayed on a console.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-8.png)
+
+We can run the tests of the `cdk-fingerprint` module by navigating to it's lifecycle and choosing the `test` goal.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-9.png)
+
+The test output will show text output from maven.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-10.png)
+
+We can also run the tests from the project navigator. Locate the fingerprint module and right click to open a popup menu.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-11.png)
+
+Select `Run 'All Tests'` to run the tests for the fingerprint module. Unfortunately as the CDK shares test dependencies, upstream tests will also be run. 
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-12.png)
+
+The test summary is more accessible than the maven goal but also includes upstream tests. Individual test classes and methods can be run to alleviate this problem.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/intellij/intellij-step-13.png)
+
 # Trouble Shooting
 
 Todo
