@@ -1,10 +1,10 @@
 * [Getting the source code](#getting-the-source-code)
 * Build
-  * Command Line
+  * [Command Line](#cmd-line)
   * IDEs
-    * Eclipse
+    * [Eclipse](#eclipse)
     * [Netbeans](#netbeans)
-    * IntelliJ
+    * [IntelliJ](#intellij)
 * Trouble Shooting
 
 # Getting the source code
@@ -17,6 +17,7 @@ git clone https://github.com/cdk/cdk.git
 ```
 
 # Command Line
+<div id="cmd-line"/>
 
 The project can be built on the command line using the maven command line tool, `mvn`. You can download the latest version at [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi).
 
@@ -47,6 +48,9 @@ ls target/site/apidocs
 Although it is feasible to make changes using a plain text editor many Java developers prefer to use an Integrated Development Environment (IDE). These desktop applications simplify interactions with large projects and provide utilities to help with code organisation and assist in modifications. There are several IDEs available each of which has advantages and disadvantages. This section details how to open and build a project with several popular IDEs.
 
 ## Eclipse
+<div id="eclipse"/>
+
+Todo
 
 ## Netbeans 
 <div id="netbeans"/>
@@ -98,7 +102,7 @@ Changes to upstream modules are only compiled if we select `Build with dependanc
 ![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-11.png)
 
 ## IntelliJ
-
+<div id="intellij"/>
 
 # Trouble Shooting
 
