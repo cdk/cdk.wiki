@@ -4,13 +4,13 @@
   * IDEs
     * [Eclipse](#eclipse)
     * [Netbeans](#netbeans)
-    * [IntelliJ](#intellij)
+    * [IntelliJ IDEA](#intellij)
 * Trouble Shooting
 
 # Getting the source code
 <div id="getting-the-source-code" />
 
-The latest version of the CDK source code is available from GitHub project page, [cdk/cdk](https://github.com/cdk/cdk). The project page has option to clone or download the source code from the browser. Alternatively, the `git` command line tool can be used.
+The latest version of the CDK source code is available from GitHub project page, [github.com/cdk/cdk](https://github.com/cdk/cdk). The project page has option to clone or download the source code from the browser. The `git` command line tool can also be used to clone the source code into a local repository.
 
 ```
 git clone https://github.com/cdk/cdk.git
@@ -19,7 +19,7 @@ git clone https://github.com/cdk/cdk.git
 # Command Line
 <div id="cmd-line"/>
 
-The project can be built on the command line using the maven command line tool, `mvn`. You can download the latest version at [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi).
+The project can be built on the command line using the maven command line tool, `mvn`. You can download the latest version from [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi).
 
 Locate the directory with the project `pom.xml` that you which to compile or install. The top level `pom.xml` will build the whole project. The `mvn install` goal will install the `.jar` file for each module in your local repository, `~/.m2/repository/`. By default, maven will run all the tests when installing an artefact and stop the build if a failure is found. For now we can disable this by enabling the `skipTests` property.
 
@@ -45,7 +45,10 @@ ls target/site/apidocs
 
 # IDEs
 
-Although it is feasible to make changes using a plain text editor many Java developers prefer to use an Integrated Development Environment (IDE). These desktop applications simplify interactions with large projects and provide utilities to help with code organisation and assist in modifications. There are several IDEs available each of which has advantages and disadvantages. This section details how to open and build a project with several popular IDEs.
+Although it is feasible to make changes using a plain text editor many Java developers prefer to use an Integrated Development Environment (IDE). These desktop applications simplify interactions with large projects and provide utilities to help with code organisation and assist in modifications. There are several IDEs available each of which has advantages and disadvantages. 
+
+
+This section details how to open and build a project with several popular IDEs. If you are familiar with an IDE already the opening and import of a project should be relatively straight forward. 
 
 ## Eclipse
 <div id="eclipse"/>
@@ -53,7 +56,7 @@ Although it is feasible to make changes using a plain text editor many Java deve
 Maven support in Eclipse is provided by the m2e plugin - [http://eclipse.org/m2e/](http://eclipse.org/m2e/). 
 You can install the plugin using the [Market Place](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=252).
 
-__eclipse currently crashes for me when I open the market place and I can't add a full tutorial - JM__
+*Eclipse currently crashes for me when I open the market place and I can't add a full tutorial - JM*
 
 ## Netbeans 
 <div id="netbeans"/>
@@ -104,10 +107,12 @@ Changes to upstream modules are only compiled if we select `Build with dependanc
 
 ![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-11.png)
 
-## IntelliJ
+## IntelliJ IDEA
 <div id="intellij"/>
 
-IntelliJ IDEA is an IDE maintained by JetBrains - [http://www.jetbrains.com/idea/](http://www.jetbrains.com/idea/). The IDE has an expensive commercial version (available for free to open source projects) and a free and open source community edition. You can download either application from - [http://www.jetbrains.com/idea/download/](http://www.jetbrains.com/idea/download/). This tutorial is using the IntelliJ IDEA Community Edition 13.
+IntelliJ IDEA is an IDE developed and maintained by JetBrains - [http://www.jetbrains.com/idea/](http://www.jetbrains.com/idea/). A commercial version (free to open source projects) and a free and open source community edition are available. You can download the application from - [http://www.jetbrains.com/idea/download/](http://www.jetbrains.com/idea/download/). 
+
+This tutorial is using the IntelliJ IDEA Community Edition 13. 
 
 Once IntelliJ has open - select `Import Project` from the Quick Start dialog.
 
@@ -163,4 +168,4 @@ The test summary is more accessible than the maven goal but also includes upstre
 
 # Trouble Shooting
 
-Todo
+Please report any problems encountered to the cdk-user [mailing list](https://sourceforge.net/p/cdk/mailman/).
