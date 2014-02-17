@@ -50,7 +50,10 @@ Although it is feasible to make changes using a plain text editor many Java deve
 ## Eclipse
 <div id="eclipse"/>
 
-Todo
+Maven support in Eclipse is provided by the m2e plugin - [http://eclipse.org/m2e/](http://eclipse.org/m2e/). 
+You can install the plugin using the [Market Place](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=252).
+
+__eclipse currently crashes for me when I open the market place and I can't add a full tutorial - JM__
 
 ## Netbeans 
 <div id="netbeans"/>
