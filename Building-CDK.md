@@ -48,7 +48,7 @@ ls target/site/apidocs
 Although it is feasible to make changes using a plain text editor many Java developers prefer to use an Integrated Development Environment (IDE). These desktop applications simplify interactions with large projects and provide utilities to help with code organisation and assist in modifications. There are several IDEs available each of which has advantages and disadvantages. 
 
 
-This section details how to open and build a project with several popular IDEs. If you are familiar with an IDE already the opening and import of a project should be relatively straight forward. 
+This section details how to open, build and test the CDK with several popular IDEs. If you are familiar with an IDE already the opening and import of a project should be relatively straight forward. 
 
 ## Eclipse
 <div id="eclipse"/>
