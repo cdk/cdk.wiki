@@ -10,15 +10,37 @@
 # Getting the source code
 <div id="getting-the-source-code" />
 
-The latest version of the CDK source code is available from GitHub project page, [cdk/cdk](https://github.com/cdk/cdk). The project page has option to clone or download the source code from the browser. Alternatively the `git` command line tool can be used.
+The latest version of the CDK source code is available from GitHub project page, [cdk/cdk](https://github.com/cdk/cdk). The project page has option to clone or download the source code from the browser. Alternatively, the `git` command line tool can be used.
 
 ```
 git clone https://github.com/cdk/cdk.git
 ```
 
-
-
 # Command Line
+
+The project can be built on the command line using the maven command line tool, `mvn`. You can download the latest version at [http://maven.apache.org/download.cgi](http://maven.apache.org/download.cgi).
+
+Locate the directory with the project `pom.xml` that you which to compile or install. The top level `pom.xml` will build the whole project. The `mvn install` goal will install the `.jar` file for each module in your local repository, `~/.m2/repository/`. By default, maven will run all the tests when installing an artefact and stop the build if a failure is found. For now we can disable this by enabling the `skipTests` property.
+
+```
+cd ~/workspace/cdk
+mvn install -DskipTests=true
+```
+
+Alternatively we can build a single module by moving to its `pom.xml` location. In this example we run the tests for the fingerprint module. 
+
+```
+cd ~/workspace/cdk/descriptor/fingerprint
+mvn test
+```
+
+Building the JavaDoc requires the [cdk/cdk-build-util](https://github.com/cdk/cdk-build-util) dependency is installed or available from a repository. Currently this must be installed locally. At the root pom of the project the goal `javadoc:aggregate` will create the API documentation in the `./target/site/apidocs` directory.
+
+```
+cd ~/workspace/cdk
+mvn javadoc:aggregate
+ls target/site/apidocs
+```
 
 # IDEs
 
