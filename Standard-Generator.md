@@ -36,7 +36,7 @@ rendererModel.set(StandardGenerator.Visibility.class,
                   SymbolVisibility.iupacRecommendations());
 ``` 
 
-It is also beneficial to display symbols for emphasis. This is covered in the section [Emphasis depiction]
+It is also beneficial to display symbols for emphasis. This is covered in the section [Emphasis depiction](https://github.com/cdk/cdk/wiki/Standard-Generator#emphasis-depiction)
 
 ## Glyphs
 ## Hydrogen positions
