@@ -4,12 +4,19 @@ The standard generator aims to generate aesthetically pleasing depictions that m
 
 #### Layout generation
 
-The CDK generators take a structure representation with assigned coordinates and produce the primitive shapes needed to draw a depiction. The process is distinct from structure diagram generation that aims to position or layout the atoms in 2D. 
+The CDK generators take a structure representation with assigned coordinates and produce the primitive shapes needed to draw a depiction. The process is distinct from structure diagram generation that aims to position or layout the atoms in 2D.
 
-### Sample PNG
-![](http://www.ebi.ac.uk/~johnmay/CHEBI_8884.png)
+# Atom depiction
 
-# Emphasizing a substructure
+## Visibility
+## Glyphs
+## Hydrogen positions
+## Adjunct positions
+## Alignment
+
+# Bond depiction
+
+# Emphasis
 
 ## Highlight
 ## Outer Glow
