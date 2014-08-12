@@ -51,7 +51,7 @@ Convex hull
 ## Hydrogen positions
 ## Adjunct positions
 
-<img src="http://cdk.github.io/cdk/img/stdgen/adjuncts.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/adjunct-positions.png" align="top">
 
 ## Alignment
 
