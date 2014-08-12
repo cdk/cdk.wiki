@@ -43,9 +43,24 @@ To circumvent this, Clark 2013 suggests embedding the font during rendering.
 <img src="http://cdk.github.io/cdk/img/stdgen/water.png" align="top">
 <img src="http://cdk.github.io/cdk/img/stdgen/water-points.png" align="top">
 
+Convex hull
+
+<img src="http://cdk.github.io/cdk/img/stdgen/convex-hull.png" align="top">
+
+
 ## Hydrogen positions
 ## Adjunct positions
+
+<img src="http://cdk.github.io/cdk/img/stdgen/adjuncts.png" align="top">
+
 ## Alignment
+
+<img src="http://cdk.github.io/cdk/img/stdgen/alignment-1.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/alignment-2.png" align="top">
+
+## R groups
+
+<img src="http://cdk.github.io/cdk/img/stdgen/rgroups.png" align="top">
 
 # Bond depiction
 
