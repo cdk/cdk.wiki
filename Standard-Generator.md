@@ -34,7 +34,15 @@ rendererModel.set(StandardGenerator.Visibility.class,
 
 It is also beneficial to display symbols for emphasis. This is covered in the section [Emphasis depiction](https://github.com/cdk/cdk/wiki/Standard-Generator#emphasis-depiction).
 
-## Glyphs
+## Embedded font
+
+As discussed in Clark 2013, font rendering is tricky. Size / Availability...
+
+To circumvent this, Clark 2013 suggests embedding the font during rendering.
+
+<img src="http://cdk.github.io/cdk/img/stdgen/water.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/water-points.png" align="top">
+
 ## Hydrogen positions
 ## Adjunct positions
 ## Alignment
