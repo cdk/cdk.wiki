@@ -1,4 +1,10 @@
-_placerholder for documenting the new standard generator_
+_work in progress_
+
+The standard generator aims to generate aesthetically pleasing depictions that most would hopefully consider acceptable for publication. This page provides technical details and examples of using and configuring the generator. The implementation is based heavily on ideas from Brecher 2008 and Clark 2013.
+
+#### Layout generation
+
+The CDK generators take a structure representation with assigned coordinates and produce the primitive shapes needed to draw a depiction. The process is distinct from structure diagram generation that aims to position or layout the atoms in 2D. 
 
 ### Sample PNG
 ![](http://www.ebi.ac.uk/~johnmay/CHEBI_8884.png)
@@ -8,3 +14,6 @@ _placerholder for documenting the new standard generator_
 ## Highlight
 ## Outer Glow
 
+# References
+* Brecher J. GRAPHICAL REPRESENTATION STANDARDS FOR CHEMICAL STRUCTURE DIAGRAMS (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008.
+* Clark A. Rendering Molecular Sketches for Publication Quality Output. 32:3(291–301). 2013
