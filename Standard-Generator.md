@@ -15,5 +15,5 @@ The CDK generators take a structure representation with assigned coordinates and
 ## Outer Glow
 
 # References
-* Brecher J. GRAPHICAL REPRESENTATION STANDARDS FOR CHEMICAL STRUCTURE DIAGRAMS (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([available](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))
+* Brecher J. Graphical represent standards for chemical structure diagrams (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([available](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))
 * Clark A. Rendering Molecular Sketches for Publication Quality Output. Molecular Informatics. 32:3(291–301). 2013. ([available](http://onlinelibrary.wiley.com/doi/10.1002/minf.201200171/full))
