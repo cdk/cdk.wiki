@@ -34,6 +34,8 @@ rendererModel.set(StandardGenerator.Visibility.class,
 
 It is also beneficial to display symbols for emphasis. This is covered in the section [Emphasis depiction](https://github.com/cdk/cdk/wiki/Standard-Generator#emphasis-depiction).
 
+## Atom color
+
 ## Embedded font
 
 As discussed in Clark 2013, font rendering is tricky. Size / Availability...
