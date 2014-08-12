@@ -17,15 +17,10 @@ Unlike other generators (such as the `BasicAtomGenerator` and `BasicBondGenerato
 The visibility of atoms is set with the rendering parameter `StandardGenerator.Visibility`. The parameter takes a `SymbolVisibility` instance that can have a custom implementation. There are several defaults that can be accessed by static methods on the class.
 
 ![](http://cdk.github.io/cdk/img/stdgen/symbvis-2.png)
-
-`SymbolVisibility.iupacRecommendations()`
-
 ![](http://cdk.github.io/cdk/img/stdgen/symbvis-1.png)
-
-`SymbolVisibility.iupacRecommendationsWithoutTerminalCarbon()` (default)
-
 ![](http://cdk.github.io/cdk/img/stdgen/symbvis-3.png)
-
+`SymbolVisibility.iupacRecommendations()`
+`SymbolVisibility.iupacRecommendationsWithoutTerminalCarbon()` (default)
 `SymbolVisibility.all()`
 
 The parameter is set on the render model.
@@ -36,7 +31,7 @@ rendererModel.set(StandardGenerator.Visibility.class,
                   SymbolVisibility.iupacRecommendations());
 ``` 
 
-It is also beneficial to display symbols for emphasis. This is covered in the section [Emphasis depiction](https://github.com/cdk/cdk/wiki/Standard-Generator#emphasis-depiction)
+It is also beneficial to display symbols for emphasis. This is covered in the section [Emphasis depiction](https://github.com/cdk/cdk/wiki/Standard-Generator#emphasis-depiction).
 
 ## Glyphs
 ## Hydrogen positions
