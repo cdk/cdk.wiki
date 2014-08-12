@@ -16,9 +16,9 @@ Unlike other generators (such as the `BasicAtomGenerator` and `BasicBondGenerato
 
 The visibility of atoms is set with the rendering parameter `StandardGenerator.Visibility`. The parameter takes a `SymbolVisibility` instance that can have a custom implementation. There are several defaults that can be accessed by a static method on the class.
 
-![](http://cdk.github.io/cdk/img/stdgen/symbvis-2.png)
-![](http://cdk.github.io/cdk/img/stdgen/symbvis-1.png)
-![](http://cdk.github.io/cdk/img/stdgen/symbvis-3.png)
+<img src="http://cdk.github.io/cdk/img/stdgen/symbvis-2.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/symbvis-1.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/symbvis-3.png" align="top">
 
 Left: `SymbolVisibility.iupacRecommendations()` <br/>
 Middle: `SymbolVisibility.iupacRecommendationsWithoutTerminalCarbon()` (default) <br/>
