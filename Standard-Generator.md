@@ -24,7 +24,7 @@ The visibility of atoms is set with the rendering parameter `StandardGenerator.V
 
 `SymbolVisibility.iupacRecommendations()`
 
-![](http://cdk.github.io/cdk/wiki/stdgen/symbvis-3.png)
+![](http://cdk.github.io/cdk/img/stdgen/symbvis-3.png)
 
 `SymbolVisibility.all()`
 
