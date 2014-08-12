@@ -14,13 +14,16 @@ Unlike other generators (such as the `BasicAtomGenerator` and `BasicBondGenerato
 
 ## Symbol visibility
 
-The visibility of atoms is set with the rendering parameter `StandardGenerator.Visibility`.
+The visibility of atoms is set with the rendering parameter `StandardGenerator.Visibility`. The parameter takes a `SymbolVisibility` instance that can have a custom implementation. There are several defaults that can be accessed by static methods on the class.
+
+![](http://www.ebi.ac.uk/steinbeck-srv/cdk/chebi-release/chebi-release-108.svg)
+
+`SymbolVisibility.iupacRecommendationsWithoutTerminalCarbon()`
 
 ```java
 RendererModel rendererModel = renderer.getRenderer2DModel();
-rendererModel.set(StandardGenerator.Visibility.class, SymbolVisibility.iupacRecommendationsWithoutTerminalCarbon());
-rendererModel.set(StandardGenerator.Visibility.class, SymbolVisibility.iupacRecommendations());
-rendererModel.set(StandardGenerator.Visibility.class, SymbolVisibility.all());
+rendererModel.set(StandardGenerator.Visibility.class, 
+                  SymbolVisibility.iupacRecommendations());
 ``` 
 
 ## Glyphs
@@ -30,7 +33,7 @@ rendererModel.set(StandardGenerator.Visibility.class, SymbolVisibility.all());
 
 # Bond depiction
 
-# Emphasis
+# Emphasis depiction
 
 ## Highlight
 ## Outer Glow
