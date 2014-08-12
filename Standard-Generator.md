@@ -16,9 +16,17 @@ Unlike other generators (such as the `BasicAtomGenerator` and `BasicBondGenerato
 
 The visibility of atoms is set with the rendering parameter `StandardGenerator.Visibility`. The parameter takes a `SymbolVisibility` instance that can have a custom implementation. There are several defaults that can be accessed by static methods on the class.
 
-![](http://www.ebi.ac.uk/steinbeck-srv/cdk/chebi-release/chebi-release-108.svg)
+![](http://cdk.github.io/cdk/wiki/img/stdgen/symbvis-1)
 
 `SymbolVisibility.iupacRecommendationsWithoutTerminalCarbon()`
+
+![](http://cdk.github.io/cdk/wiki/img/stdgen/symbvis-2)
+
+`SymbolVisibility.iupacRecommendations()`
+
+![](http://cdk.github.io/cdk/wiki/img/stdgen/symbvis-3)
+
+`SymbolVisibility.all()`
 
 ```java
 RendererModel rendererModel = renderer.getRenderer2DModel();
