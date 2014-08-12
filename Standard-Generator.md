@@ -28,11 +28,15 @@ The visibility of atoms is set with the rendering parameter `StandardGenerator.V
 
 `SymbolVisibility.all()`
 
+The parameter is set on the render model.
+
 ```java
 RendererModel rendererModel = renderer.getRenderer2DModel();
 rendererModel.set(StandardGenerator.Visibility.class, 
                   SymbolVisibility.iupacRecommendations());
 ``` 
+
+It is also beneficial to display symbols for emphasis. This is covered in the section [Emphasis depiction]
 
 ## Glyphs
 ## Hydrogen positions
