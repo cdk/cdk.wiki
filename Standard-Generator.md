@@ -11,10 +11,19 @@ The standard generator aims to generate aesthetically pleasing depictions that m
   * [Alignment](#alignment)
   * [Pseudo atom labels](#pseudo-atom-labels)
 * [Bond generation](#bond-generation)
+  * [Stroke width](#stroke-widge)
+  * [Convex hull](#convex-hull)
   * [Single bonds](#single-bonds)
+    * [Plain bonds](#plain-bonds)
+    * [Bold wedge bonds](#bold-wedge-bonds)
+    * [Hashed wedge bonds](#hashed-wedge-bonds)
+    * [Wavy bonds](#wavy-bonds)
   * [Double bonds](#double-bonds)
+    * [Offset double bonds](#offset-double-bonds)
+    * [Centered double bonds](#centered-double-bonds)
+    * [Crossed double bonds](#crossed-double-bonds)
   * [Triple bonds](#triple-bonds)
-* [Emphasis generation](#emphais-generation)
+* [Emphasis generation](#emphasis-generation)
 
 #### Layout generation
 
