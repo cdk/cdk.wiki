@@ -170,8 +170,8 @@ rendererModel.set(StandardGenerator.Highlighting.class,
 ```java
 // import static org.openscience.cdk.renderer.SelectionVisibility.*
 // import static org.openscience.cdk.renderer.SymbolVisibility.*
-rendererModel.set(StandardGenerator.Visibility.class,                                 
-                 all(iupacRecommendationsWithoutTerminalCarbon()));
+rendererModel.set(StandardGenerator.Visibility.class,
+                  all(iupacRecommendationsWithoutTerminalCarbon()));
 ```
 
 # References
