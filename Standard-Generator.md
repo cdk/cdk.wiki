@@ -15,7 +15,7 @@ The font used for the depiction must then be provided at construction. Note, the
 ```java
 Font font = new Font("Verdana", Font.Plain, 18);
 
-// create the render, note the AWTFontManger isn't used but 
+// create the renderer, note the AWTFontManger isn't used but 
 // is provided to avoid NPE
 AtomContainerRenderer renderer 
   = new AtomContainerRenderer(Arrays.asList(new BasicSceneGenerator(),
