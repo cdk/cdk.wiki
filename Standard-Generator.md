@@ -14,9 +14,9 @@ The standard generator aims to generate aesthetically pleasing depictions that m
   * [Stroke width](#stroke-widge)
   * [Convex hull](#convex-hull)
   * [Single bonds](#single-bonds)
-    * [Plain](#plain-bonds)
-    * [Bold wedges](#bold-wedge-bonds)
-    * [Hashed wedges](#hashed-wedge-bonds)
+    * [Plain](#plain)
+    * [Bold wedges](#bold-wedges)
+    * [Hashed wedges](#hashed-wedges)
     * [Wavy bonds](#wavy-bonds)
   * [Double bonds](#double-bonds)
     * [Offset double bonds](#offset-double-bonds)
@@ -24,6 +24,9 @@ The standard generator aims to generate aesthetically pleasing depictions that m
     * [Crossed double bonds](#crossed-double-bonds)
   * [Triple bonds](#triple-bonds)
 * [Emphasis generation](#emphasis-generation)
+  * [Highlight](#highlight-default)
+  * [Outer glow](#outer-glow)
+  * [Selection visibility](#selection-visibility)
 
 #### Layout generation
 
