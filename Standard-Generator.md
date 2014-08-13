@@ -78,9 +78,16 @@ When multiple bonds are connected, their direction is averaged and the [cardinal
 </p>
 
 An additional circular sweep (Clark 2013) method will be implemented shortly.
+
 ## Adjunct positions
 
+The `AtomSymbol` class pairs an element label with several adjuncts. The current adjuncts are hydrogen count, ionic charge, unpaired electrons, and atomic mass. The `StandardAtomGenerator` builds atom symbols by positioning the `TextOutline`s based on the defined hydrogen position.
+
+The ionic charge and unpaired electron count is placed as superscript to the top right, the atomic mass is placed to the top left (Brecher 2008).
+
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/adjunct-positions.png" align="top">
+</p>
 
 ## Alignment
 
@@ -99,5 +106,5 @@ An additional circular sweep (Clark 2013) method will be implemented shortly.
 ## Outer Glow
 
 # References
-* Brecher J. Graphical represent standards for chemical structure diagrams (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([available](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))
-* Clark A. Rendering Molecular Sketches for Publication Quality Output. Molecular Informatics. 32:3(291–301). 2013. ([available](http://onlinelibrary.wiley.com/doi/10.1002/minf.201200171/full))
+* Brecher J. Graphical represent standards for chemical structure diagrams (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([pdf](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))
+* Clark A. Rendering Molecular Sketches for Publication Quality Output. Molecular Informatics. 32:3(291–301). 2013. ([html](http://onlinelibrary.wiley.com/doi/10.1002/minf.201200171/full))
