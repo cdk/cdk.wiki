@@ -13,9 +13,10 @@ Unlike other generators (such as the `BasicAtomGenerator` and `BasicBondGenerato
 The font used for the depiction must then be provided at construction. Note, the `BasicSceneGenerator` is also required for scaling and bond length.
 
 ```java
+Font font = new Font("Verdana", Font.Plain, 18);
 AtomContainerRenderer renderer 
   = new AtomContainerRenderer(Arrays.asList(new BasicSceneGenerator(),
-                                            new StandardGenerator(new Font("Verdana", Font.Plain, 18)),
+                                            new StandardGenerator(font),
                                new AWTFontManager()); 
 ```
 
