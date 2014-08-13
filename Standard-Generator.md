@@ -89,8 +89,8 @@ The ionic charge and unpaired electron count is placed as superscript to the top
 <img src="http://cdk.github.io/cdk/img/stdgen/adjunct-positions.png" align="top">
 </p>
 
-<img src="http://cdk.github.io/cdk/img/stdgen/unpaired-1.png" align="middle">
-<img src="http://cdk.github.io/cdk/img/stdgen/unpaired-2.png" align="middle">
+<img src="http://cdk.github.io/cdk/img/stdgen/unpaired-e-1.png" align="middle">
+<img src="http://cdk.github.io/cdk/img/stdgen/unpaired-e-2.png" align="middle">
 
 ## Alignment
 
