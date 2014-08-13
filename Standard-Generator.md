@@ -177,8 +177,22 @@ rendererModel.set(StandardGenerator.SymbolMarginRatio.class,
 Single bonds without any recognized stereochemistry type are drawn as a single line between two atoms. If symbols at either end the line is offset using the convex hull intersection.
 
 ### Bold Wedges
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/bold-wedges.png">
+</p>
+
 ### Hashed Wedges
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/hashed-wedges.png">
+</p>
+
 ### Wavy bonds
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/wavy-bonds.png">
+</p>
 
 ## Double bonds
 ### Offset double bonds
