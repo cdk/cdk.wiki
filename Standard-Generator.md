@@ -180,8 +180,34 @@ Single bonds without any recognized stereochemistry type are drawn as a single l
 
 Bold wedges are drawn as solid trapezoid, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The default value is 6. The trapezoid is truncated if atom symbols are present at either or both ends.
 
+The following hypothetical example demonstrates this:
+
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/bold-wedges.png">
+</p>
+
+Setting a smaller wedge ratio produces less pronounced wedges.
+
+```java
+rendererModel.set(StandardGenerator.WedgeRatio.class,
+                  4.5d);
+```
+
+To improve aesthetics some wedges are modified to be flush with adjacent bonds.
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/fancy-bold-wedges.png">
+</p>
+
+This can be turned off by disabling the `FancyBoldWedges` parameter.
+
+```java
+rendererModel.set(StandardGenerator.FancyBoldWedges.class,
+                  false);
+```
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/plain-bold-wedges.png">
 </p>
 
 ### Hashed Wedges
