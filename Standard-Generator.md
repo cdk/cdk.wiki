@@ -173,6 +173,9 @@ rendererModel.set(StandardGenerator.SymbolMarginRatio.class,
 ## Single bonds
 
 ### Plain
+
+Single bonds without any recognized stereochemistry type are drawn as a single line between two atoms. If symbols at either end the line is offset using the convex hull intersection.
+
 ### Bold Wedges
 ### Hashed Wedges
 ### Wavy bonds
