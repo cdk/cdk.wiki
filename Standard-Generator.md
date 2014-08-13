@@ -105,7 +105,7 @@ This alignment is also used to labelled pseudo atoms.
 
 ## Pseudo atom labels
 
-Non-periodic elements are also displayed as atom symbols. Labels that look like R group positions `R<NUMBER>+` have special treatment and position the number as subscript.
+Non-periodic elements are also displayed as atom symbols. Labels that look like R group positions (`R<NUMBER>+`) have special treatment and position the number as subscript.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/rgroups.png" align="top">
