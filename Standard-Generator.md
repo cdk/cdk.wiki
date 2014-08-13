@@ -77,6 +77,7 @@ When multiple bonds are connected, their direction is averaged and the [cardinal
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-2.png" align="top">
 </p>
 
+An additional circular sweep (Clark 2013) method will be implemented shortly.
 ## Adjunct positions
 
 <img src="http://cdk.github.io/cdk/img/stdgen/adjunct-positions.png" align="top">
