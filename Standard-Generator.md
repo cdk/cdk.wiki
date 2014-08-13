@@ -137,7 +137,7 @@ A key point of the `TextOutline` is the the transformations applied to a shape a
 
 ## Hydrogen positions
 
-Hydrogens are positions `Above`, `Right`, `Below`, or to the `Left` of the element label. These positions are represented and determined by the enumeration `HydrogenPosition`.
+Hydrogens are positioned `Above`, `Right`, `Below`, or to the `Left` of the element label. These positions are represented and determined by the `HydrogenPosition` enumeration.
 
 The hydrogen position is determined purely on the bond positions connected to each atom. When there are no bonds connected to the atom, the hydrogen label is placed depending on the element. For example it is on the left for 'H2O' and 'H2S' but on the right for 'CH4' and 'NH3'.
 
@@ -173,7 +173,7 @@ Atom symbols are aligned such that the centre of the element label lies on the p
 <img src="http://cdk.github.io/cdk/img/stdgen/alignment-1.png" align="top">
 </p>
 
-This alignment is also used to labelled pseudo atoms.
+This alignment is also used for labelled pseudo atoms and aliases.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/alignment-2.png" align="top">
@@ -181,13 +181,13 @@ This alignment is also used to labelled pseudo atoms.
 
 ## Pseudo atom labels
 
-Non-periodic elements are also displayed as atom symbols. Labels that look like R group positions (`R<NUMBER>+`) have special treatment and position the number as subscript.
+Labels that look like R group positions (`R<NUMBER>+`) have special treatment and position the number as subscript. Otherwise the label is rendered as the element label.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/rgroups.png" align="top">
 </p>
 
-It is intended that superatom expansions / contractions / formulae will be added in future.
+Additional support for superatoms and formal contraction is intended in future.
 
 # Bond depiction
 
