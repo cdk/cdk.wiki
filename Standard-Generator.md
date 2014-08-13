@@ -59,7 +59,9 @@ A key point of the `TextOutline` is the the transformations applied to a shape a
 
 Hydrogens are positions `Above`, `Right`, `Below`, or to the `Left` of the element label. These positions are represented and determined by the enumeration `HydrogenPosition`.
 
-The hydrogen position is determined purely on the bond positions connected to each atom. 
+The hydrogen position is determined purely on the bond positions connected to each atom. When there are no bonds connected to the atom, the hydrogen label is placed depending on the element. For example it is on the left for 'H2O' and 'H2S' but on the right for 'CH4' and 'NH3'.
+
+When a single bond is connected to the atom, the symbol is placed on the left or right.
 
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-1.png" align="top">
 
