@@ -28,7 +28,7 @@ An example of a modified configuration (compared to a Wikipedia depiction) is sh
 
 ## Interpolation
 
-The depictions on this page are rendered as PNG and subject to in [interpolation](http://en.wikipedia.org/wiki/Interpolation_(computer_graphics)). For best results structures should be rendered as vector graphics (SVG, EPS, and PDF). [Standard Generator Samples](https://github.com/cdk/cdk/wiki/Standard-Generator-Samples) shows SVG samples of some ChEBI structures.
+The depictions on this page are rendered as PNG and subject to in [interpolation](http://en.wikipedia.org/wiki/Interpolation_(computer_graphics)). For best results structures should be rendered as vector graphics (SVG, EPS, and PDF). The [Standard Generator Samples](https://github.com/cdk/cdk/wiki/Standard-Generator-Samples) page shows some generated SVG samples of some ChEBI structures.
 
 # Atom depiction
 
