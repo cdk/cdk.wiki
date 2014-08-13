@@ -190,9 +190,15 @@ rendererModel.set(StandardGenerator.OuterGlowWidth.class,
 
 ## Selection visbility
 
+As discussed in the atom generation, atom symbols are displayed depending on the `Visibility` parameter. The default option for highlighting is to override the display of the symbol if the atom isn't next to any highlighted bonds.
+
+An alternative is to display the atom symbol for any highlighted atom.
+
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/outerglow-symbvis.png" >
 </p>
+
+This is set by augmenting the default `SymbolVisibility` with a `SelectionVisibility`. For the example above the following parameter value is set.
 
 ```java
 // import static org.openscience.cdk.renderer.SelectionVisibility.*
