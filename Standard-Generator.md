@@ -138,6 +138,15 @@ It is intended that superatom expansions / contractions / formulae will be added
 
 # Emphasis depiction
 
+Emphasizing the atoms and bonds of a structure has be made as simple as possible. To highlight part of a substructure simply set the desired highlight color to the `StandardGenerator.HIGHLIGHT_COLOR` property. 
+
+```java
+IAtomContainer container = ...;
+container.getBond(0).setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
+container.getAtom(0).setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
+container.getAtom(1).setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
+```
+
 ## Highlight (default)
 
 <p align="center">
