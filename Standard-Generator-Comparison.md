@@ -23,6 +23,7 @@ rendererModel.set(StandardGenerator.SymbolMarginRatio.class,
 ```
 
 The following depiction is generated. For comparison the current wikipedia SVG is also displayed (attributed below).
+
 <img width="256" src="http://cdk.github.io/cdk/img/stdgen/comparison/stdgen-caffeine.svg">
 <img width="256" src="http://cdk.github.io/cdk/img/stdgen/comparison/wikipedia-caffeine.svg">
 
