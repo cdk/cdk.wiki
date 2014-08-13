@@ -220,6 +220,21 @@ The following hypothetical example demonstrates this:
 <img src="http://cdk.github.io/cdk/img/stdgen/hashed-wedges.png">
 </p>
 
+The spacing between the hashes is defined by the `HashSpacing` and `BondLength` parameters. The default for each of these is 5 and 40 respectively. This means that by default, ~8 hashed sections are drawn when no symbols are defined.
+
+To render hashes with more sections the spacing can be decreased:
+
+```java
+rendererModel.set(StandardGenerator.HashSpacing.class,
+                  4.5);
+```
+
+Hashes are defined by spacing rather than count to allow consistent rendering of abnormal length bonds:
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/long-hashed-bond.png">
+</p>
+
 To improve aesthetics the angle of hashes in some bonds is modified to be flush with adjacent bonds.
 
 <p align="center">
