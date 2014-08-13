@@ -45,13 +45,13 @@ The fonts used by the standard generator are then first converted to the glyph i
 <img src="http://cdk.github.io/cdk/img/stdgen/water.png" align="top">
 <img src="http://cdk.github.io/cdk/img/stdgen/water-points.png" align="top">
 
-The text shape in the standard generator is wrapped in the persistent `TextOutline` class.
+The text shape in the standard generator is wrapped in the persistent `TextOutline` class. Multiple outlines are then composed into the `AtomSymbol` class that holds information on the element label and zero or more adjuncts.
 
 Having access to the text shape allows the precise computation of bond intersects by computing the [convex hull](http://en.wikipedia.org/wiki/Convex_hull) of the atom label (using `ConvexHull`).
 
 <img src="http://cdk.github.io/cdk/img/stdgen/convex-hull.png" align="top">
 
-This will be discussed further in bond generation.
+As can be seen by the example above, the convex hull wraps each `AtomSymbol`. How this is used with bond intersects will be discussed further in bond generation.
 
 ## Hydrogen positions
 ## Adjunct positions
