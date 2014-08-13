@@ -2,6 +2,12 @@ _work in progress_
 
 The standard generator aims to generate aesthetically pleasing depictions that most would hopefully consider acceptable for publication. This page provides technical details, documentation and show cases examples of using and configuring the generator. The implementation is based heavily on ideas from Brecher 2008 and Clark 2013.
 
+#### Contents
+
+* Atom generation
+* Bond generation
+* Emphasis generation
+
 #### Layout generation
 
 The CDK generators take a structure representation with assigned coordinates and produce the primitive shapes needed to draw a depiction. The process is distinct from structure diagram generation that aims to position or layout the atoms in 2D.
