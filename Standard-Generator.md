@@ -278,7 +278,19 @@ As with hashes, waves are defined by spacing rather than count to allow consiste
 </p>
 
 ## Double bonds
+
+There are currently three styles of double bonds depicted.
+
+Spacing... 
+
 ### Offset double bonds
+
+Offset double bonds are draw
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/offset-bonds.png">
+</p>
+
 ### Centered double bonds
 
 ### Crossed bonds
