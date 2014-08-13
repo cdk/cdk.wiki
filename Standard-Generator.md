@@ -136,6 +136,12 @@ It is intended that superatom expansions / contractions / formulae will be added
 
 # Bond depiction
 
+## Convex hull intersection and back off
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/convex-hull-intersection.png">
+</p>
+
 # Emphasis depiction
 
 Emphasizing the atoms and bonds of a structure has be made as simple as possible. To highlight part of a substructure simply set the desired highlight color to the `HIGHLIGHT_COLOR` property. 
