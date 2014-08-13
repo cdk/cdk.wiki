@@ -1,10 +1,11 @@
 ```java
-Font font = new Font("Arial", Font.PLAIN, 24);
+Font font = new Font("Arial", Font.PLAIN, 24); // 26 pt also similar
+
+// note the font manager is not used
 AtomContainerRenderer renderer 
   = new AtomContainerRenderer(Arrays.asList(new BasicSceneGenerator(),
                                             new StandardGenerator(font)),
-                              new AWTFontManager()); // note font manager not used
-
+                              new AWTFontManager()); 
 
 Renderer2DModel rendererModel = renderer.getRenderer2DModel();
 rendererModel.set(StandardGenerator.AtomColor.class,
