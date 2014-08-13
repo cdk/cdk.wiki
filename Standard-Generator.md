@@ -142,9 +142,10 @@ Emphasizing the atoms and bonds of a structure has be made as simple as possible
 
 ```java
 IAtomContainer container = ...;
-container.getBond(0).setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
-container.getAtom(0).setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
-container.getAtom(1).setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
+IBond bond = container.getBond(0);
+IAtom atom = container.getAtom(0);
+bond.setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
+atom.setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
 ```
 
 ## Highlight (default)
