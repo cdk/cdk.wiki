@@ -138,6 +138,16 @@ It is intended that superatom expansions / contractions / formulae will be added
 
 ## Stroke width
 
+Aesthetically pleasing stroke widths are close to the size of the vertical or horizontal bars in the 'H' symbol (Brecher 2008). That is, the stroke should be a similar size to the font stroke. 
+
+To approximate this, the standard generator scale the width to the width of the `|` (pipe) character. The default value is '1' which means the stroke is the same width. 
+
+Using the 18 pt Plain Verdana font accomplishes a close approximation.
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/stroke-width.png">
+</p>
+
 ## Convex hull
 
 The convex hull of the atom symbol is used to compute incoming bond intersection and back off. An exaggerated example shows how the bonds follow the hull of this artifical 'oOo' symbol.
