@@ -203,7 +203,7 @@ Using an artificial example with 18 pt Plain Verdana font shows this accomplishe
 <img src="http://cdk.github.io/cdk/img/stdgen/stroke-width.png">
 </p>
 
-As this is highly dependant on the font use the ratio can be modified with the `StrokeRatio` parameter.
+As this is highly dependant on the font used and so the ratio can be modified with the `StrokeRatio` parameter.
 
 ```java
 rendererModel.set(StandardGenerator.StrokeRatio.class,
