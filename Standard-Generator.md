@@ -67,11 +67,9 @@ When a single bond is connected to the atom, the symbol is placed on the left or
 
 When multiple bonds are connected, their direction is averaged and the cardinal direction calculated. The label is placed on the opposite side.
 
-<div style="text-algin: center;">
-<div>
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-2.png" align="top">
-</div>
-</div>
+</p>
 
 ## Adjunct positions
 
