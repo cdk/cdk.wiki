@@ -352,7 +352,7 @@ Offset double bonds are drawn with one line to the side. These bonds are depicte
 <img src="http://cdk.github.io/cdk/img/stdgen/offset-bonds.png">
 </p>
 
-Which side of the ring the offset bond is place is determined by size, number of double bonds, and finally element frequency. Rings size preference is `6 > 5 > 7 > 4 > 3 > n`. If two rings are the same size the one with more double bonds is chosen. If there is still a tie, the ring with more `C > N > O > S > P` is chosen.
+When a bond is between two rings, the offset is determined by size, number of double bonds, and finally element frequency. Rings size preference is `6 > 5 > 7 > 4 > 3 > n`. If two rings are the same size the one with more double bonds is chosen. If there is still a tie, the ring with more `C > N > O > S > P` is chosen.
 
 The placement is demonstrated by the following depictions:
 
