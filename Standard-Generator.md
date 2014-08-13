@@ -138,7 +138,7 @@ It is intended that superatom expansions / contractions / formulae will be added
 
 # Emphasis depiction
 
-Emphasizing the atoms and bonds of a structure has be made as simple as possible. To highlight part of a substructure simply set the desired highlight color to the `StandardGenerator.HIGHLIGHT_COLOR` property. 
+Emphasizing the atoms and bonds of a structure has be made as simple as possible. To highlight part of a substructure simply set the desired highlight color to the `HIGHLIGHT_COLOR` property. 
 
 ```java
 IAtomContainer container = ...;
@@ -148,11 +148,17 @@ bond.setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
 atom.setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
 ```
 
+The structure is then highlighted in accordance with the desired highlight style.
+
 ## Highlight (default)
+
+The default highlight style is to color the atom symbols and bonds.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/highlight-color.png" >
 </p>
+
+This can also be set manually as follows:
 
 ```java
 rendererModel.set(StandardGenerator.Highlighting.class,
@@ -162,9 +168,13 @@ rendererModel.set(StandardGenerator.Highlighting.class,
 
 ## Outer Glow
 
+Another available style is to add an outer glow.
+
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/outerglow.png" >
 </p>
+
+This can also be set as follows:
 
 ```java
 rendererModel.set(StandardGenerator.Highlighting.class,
