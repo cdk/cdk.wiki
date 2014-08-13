@@ -1,4 +1,4 @@
-The standard generator aims to generate aesthetically pleasing depictions that most would hopefully consider acceptable for publication. This page provides technical details, documentation, and show cases examples of using and configuring the generator. The implementation is based heavily on ideas from Brecher (2008) and Clark (2013).
+The standard generator aims to generate aesthetically pleasing depictions that most would hopefully consider acceptable for publication. This page provides technical details, documentation, and showcases examples of using and configuring the generator. The implementation is based heavily on ideas from Brecher (2008) and Clark (2013).
 
 #### Contents
 
