@@ -327,6 +327,12 @@ The crossed bond is depicted when the stereo type of the bond is `IBond.Stereo.E
 
 ## Triple bonds
 
+Triple bonds are depicted by combining the plain single bond and a centered double bond.
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/triple-bonds.png">
+</p>
+
 # Emphasis depiction
 
 Emphasizing the atoms and bonds of a structure has be made as simple as possible. To highlight part of a substructure simply set the desired highlight color to the `HIGHLIGHT_COLOR` property. 
