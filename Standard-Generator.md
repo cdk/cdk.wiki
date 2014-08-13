@@ -304,7 +304,7 @@ Which side of the ring the offset bond is place is determined by size, number of
 </p>
 
 <p align="center">
-<img width="512" src="http://cdk.github.io/cdk/img/stdgen/porphyrin.png">
+<img width="256" src="http://cdk.github.io/cdk/img/stdgen/porphyrin.png">
 </p>
 ### Centered double bonds
 
