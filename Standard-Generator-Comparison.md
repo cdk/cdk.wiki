@@ -1,8 +1,7 @@
-A popular defacto style used for depicting structures is 'ACS 1996' (see. [Structure_drawing, Wikipedia](http://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Chemistry/Structure_drawing)). This style can be approximate with the standard generator.
-
-Using the following settings (26pt is also okay):
+A popular defacto style used for depicting structures is 'ACS 1996' (see. [Structure_drawing, Wikipedia](http://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style/Chemistry/Structure_drawing)). This style can be approximated with the follow standard generator configuration.
 
 ```java
+// 26 pt is also okay
 Font font = new Font("Arial", Font.PLAIN, 24);
 
 // note the font manager is not used
@@ -17,12 +16,12 @@ rendererModel.set(StandardGenerator.AtomColor.class,
 rendererModel.set(StandardGenerator.Visibility.class,
                   SymbolVisibility.iupacRecommendations());
 rendererModel.set(StandardGenerator.StrokeRatio.class,
-                  0.8);
+                  0.85);
 rendererModel.set(StandardGenerator.SymbolMarginRatio.class,
                   4d);
 ```
 
-The following depiction is generated. For comparison the current wikipedia SVG is also displayed (attributed below).
+Using the above configuration, the following SVG can be generated. It is shown beside the current wikipedia SVG (attributed below).
 
 <p align="center">
 <img width="256" src="http://cdk.github.io/cdk/img/stdgen/comparison/stdgen-caffeine-1.svg">
