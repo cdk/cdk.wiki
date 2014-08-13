@@ -1,5 +1,5 @@
 ```java
-Font font = new Font("Arial", Font.PLAIN, 24); // 26 pt also similar
+Font font = new Font("Arial", Font.PLAIN, 24);
 
 // note the font manager is not used
 AtomContainerRenderer renderer 
