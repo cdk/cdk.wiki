@@ -254,8 +254,27 @@ rendererModel.set(StandardGenerator.FancyHashedWedges.class,
 
 ### Wavy bonds
 
+Wavy bonds are drawn for 'IBond.Stereo.UP_OR_DOWN' and 'IBond.Stereo.UP_OR_DOWN_INVERTED' stereo types. The bond depiction is undirected (i.e. not wedged). The wavy bond is rendered at quarter circle increments and accounts for adjacent atom symbols.
+
+The following hypothetical example demonstrates this:
+
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/wavy-bonds.png">
+</p>
+
+Similar to hashed wedges, the spacing between the hashes is defined by the `WaveSpacing` and `BondLength` parameters. The default for each of these is 5 and 40 respectively. This means that by default, ~8 wave sections are drawn when no symbols are defined. A wave section is a half circle.
+
+To render wavy bonds with more sections the spacing can be decreased:
+
+```java
+rendererModel.set(StandardGenerator.WaveSpacing.class,
+                  4.5);
+```
+
+As with hashes, waves are defined by spacing rather than count to allow consistent rendering of abnormal length bonds:
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/long-wavy-bond.png">
 </p>
 
 ## Double bonds
