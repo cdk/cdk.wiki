@@ -23,7 +23,7 @@ The standard generator aims to generate aesthetically pleasing depictions that m
     * [Centered double bonds](#centered-double-bonds)
     * [Crossed double bonds](#crossed-double-bonds)
   * [Triple bonds](#triple-bonds)
-* [Emphasis generation](#emphasis-generation)
+* [Emphasis depiction](#emphasis-depiction)
   * [Highlight](#highlight-default)
   * [Outer glow](#outer-glow)
   * [Selection visibility](#selection-visibility)
