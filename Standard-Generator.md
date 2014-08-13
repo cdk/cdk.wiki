@@ -49,11 +49,22 @@ Having access to the text shape allows the precise computation of bond intersect
 
 <img src="http://cdk.github.io/cdk/img/stdgen/convex-hull.png" align="top">
 
-As can be seen by the example above, the convex hull wraps each `AtomSymbol`. How this is used with bond intersects will be discussed further in bond generation.
+As can be seen by the example above, the convex hull wraps each atom symbol. How this is used with bond intersects will be discussed further in bond generation.
 
-The text shape in the standard generator is wrapped in the persistent `TextOutline` class. Multiple outlines are then composed into the `AtomSymbol` class that holds information on the element label, hydrogen position, alignment, and zero or more adjuncts. The `AtomSymbol` also provides access to the `ConvexHull`.
+The text shape in the standard generator is represented as the persistent `TextOutline` class. Multiple outlines are then composed into the `AtomSymbol` class that holds information on the element label, hydrogen position, alignment, and zero or more adjuncts. The `AtomSymbol` also provides access to the `ConvexHull`.
+
+A key point of the `TextOutline` is the the transformations applied to a shape are also stored. This allows the `Atom Symbol` instances to be cached for improved efficiency if required (not currently done).
 
 ## Hydrogen positions
+
+Hydrogens are positions `Above`, `Right`, `Below`, or to the `Left` of the element label. These positions are represented and determined by the enumeration `HydrogenPosition`.
+
+The hydrogen position is determined purely on the bond positions connected to each atom. 
+
+<img src="http://cdk.github.io/cdk/img/stdgen/h-position-1.png" align="top">
+
+<img src="http://cdk.github.io/cdk/img/stdgen/h-position-2.png" align="top">
+
 ## Adjunct positions
 
 <img src="http://cdk.github.io/cdk/img/stdgen/adjunct-positions.png" align="top">
