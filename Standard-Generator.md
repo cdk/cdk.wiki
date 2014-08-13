@@ -279,19 +279,29 @@ As with hashes, waves are defined by spacing rather than count to allow consiste
 
 ## Double bonds
 
-There are currently three styles of double bonds depicted.
+There are currently three styles of double bonds depicted. The spacing between the lines is defined by the `BondSeparation` and `BondLength` parameters. The `BondSeparation` defines the percentage of bond length with
+which double bonds should be separated. The default values is 18%.
 
-Spacing... 
+To render wider bonds, the value is increased.
+
+```java
+rendererModel.set(StandardGenerator.BondSeparation.class,
+                  0.25);
+```
 
 ### Offset double bonds
 
-Offset double bonds are draw
+Offset double bonds are draw with one line set to the side.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/offset-bonds.png">
 </p>
 
 ### Centered double bonds
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/centered-bonds.png">
+</p>
 
 ### Crossed bonds
 
