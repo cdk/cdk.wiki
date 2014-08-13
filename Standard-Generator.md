@@ -142,11 +142,18 @@ Aesthetically pleasing stroke widths are close to the size of the vertical or ho
 
 To approximate this, the standard generator scale the width to the width of the `|` (pipe) character. The default value is '1' which means the stroke is the same width. 
 
-Using the 18 pt Plain Verdana font accomplishes a close approximation.
+Using an artificial example with 18 pt Plain Verdana font shows this accomplishes a close approximation.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/stroke-width.png">
 </p>
+
+As this is highly dependant on the font use the ratio can be modified.
+
+```java
+rendererModel.set(StandardGenerator.StrokeRatio.class,
+                  0.8);
+```
 
 ## Convex hull
 
