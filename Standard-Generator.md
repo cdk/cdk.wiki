@@ -106,7 +106,7 @@ Right: `new UniColor(Color.WHITE);` (dark background drawn) <br/>
 
 ## Embedded font
 
-As discussed in Clark 2013, font rendering is tricky. For raster outputs (PNG, JPG, etc), the diagram will look the same (or close enough) independent of the platform it is viewed. Vector outputs (SVG, EPS, PDF, etc) is more difficult as the font used to generate the depiction may not be available.
+As discussed by Clark (2013), font rendering is tricky. For raster outputs (PNG, JPG, etc), the diagram will look the same (or close enough) independent of the platform it is viewed. Vector outputs (SVG, EPS, PDF, etc) is more difficult as the font used to generate the depiction may not be available.
 
 The fonts used by the standard generator are then first converted to the glyph information and rendered instead as a shape composed of Bézier curves. This is made clearer if we take a look at an enlarged rendering of water and visualize the path points of each character.
 
