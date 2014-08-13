@@ -47,9 +47,11 @@ rendererModel.set(StandardGenerator.AtomColor.class,
 
 Other colors can also be used:
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/bw.png" align="top">
 <img src="http://cdk.github.io/cdk/img/stdgen/color.png" align="top">
 <img src="http://cdk.github.io/cdk/img/stdgen/wb.png" align="top">
+</p>
 
 Left: `new UniColor(new Color(0x444444));` (default) <br/>
 Middle: `new CDK2DAtomColors();` <br/>
