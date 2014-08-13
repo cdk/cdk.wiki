@@ -103,9 +103,15 @@ This alignment is also used to labelled pseudo atoms.
 <img src="http://cdk.github.io/cdk/img/stdgen/alignment-2.png" align="top">
 </p>
 
-## R groups
+## Pseudo atom labels
 
+Non-periodic elements are also displayed as atom symbols. Labels that look like R group positions `R<NUMBER>+` have special treatment and position the number as subscript.
+
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/rgroups.png" align="top">
+</p>
+
+It is intended that superatom expansions / contractions / formulae will be added in future.
 
 # Bond depiction
 
