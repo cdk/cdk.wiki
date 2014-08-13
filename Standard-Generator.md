@@ -229,7 +229,7 @@ To improve aesthetics the angle of hashes in some bonds is modified to be flush 
 This can be turned off by disabling the `FancyHashedWedges` parameter.
 
 ```java
-rendererModel.set(StandardGenerator.FancyBoldWedges.class,
+rendererModel.set(StandardGenerator.FancyHashedWedges.class,
                   false);
 ```
 
