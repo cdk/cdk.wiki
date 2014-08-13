@@ -26,7 +26,7 @@ The standard generator aims to generate aesthetically pleasing depictions that m
 * [Emphasis depiction](#emphasis-depiction)
   * [Highlight](#highlight-default)
   * [Outer glow](#outer-glow)
-  * [Selection visibility](#selection-visibility)
+  * [Selection visibility](#selection-visbility)
 
 #### Layout generation
 
