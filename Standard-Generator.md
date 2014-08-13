@@ -138,8 +138,29 @@ It is intended that superatom expansions / contractions / formulae will be added
 
 # Emphasis depiction
 
-## Highlight
+## Highlight (default)
+
+```java
+rendererModel.set(StandardGenerator.Highlighting.class,
+                  StandardGenerator.HighlightStyle.Colored);
+```
+
+
 ## Outer Glow
+
+```java
+rendererModel.set(StandardGenerator.Highlighting.class,
+                  StandardGenerator.HighlightStyle.OuterGlow);
+```
+
+## Selection visbility
+
+```java
+// import static org.openscience.cdk.renderer.SelectionVisibility.*
+// import static org.openscience.cdk.renderer.SymbolVisibility.*
+rendererModel.set(StandardGenerator.Visibility.class,                                 
+                 all(iupacRecommendationsWithoutTerminalCarbon()));
+```
 
 # References
 * Brecher J. Graphical represent standards for chemical structure diagrams (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([pdf](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))
