@@ -195,7 +195,7 @@ Additional support for superatoms and formal contraction is intended in future.
 
 Aesthetically pleasing stroke widths are close to the size of the vertical or horizontal bars in the 'H' symbol (Brecher 2008). That is, the stroke should be a similar size to the font stroke. 
 
-To approximate this, the standard generator scale the width to the width of the `|` (pipe) character. The default value is '1' which means the stroke is the same width. 
+To approximate this, the standard generator uses the width to the width of the `'|'` (pipe) character. The default value is '1' which means the stroke is the same width. 
 
 Using an artificial example with 18 pt Plain Verdana font shows this accomplishes a close approximation.
 
@@ -203,7 +203,7 @@ Using an artificial example with 18 pt Plain Verdana font shows this accomplishe
 <img src="http://cdk.github.io/cdk/img/stdgen/stroke-width.png">
 </p>
 
-As this is highly dependant on the font use the ratio can be modified.
+As this is highly dependant on the font use the ratio can be modified with the `StrokeRatio` parameter.
 
 ```java
 rendererModel.set(StandardGenerator.StrokeRatio.class,
@@ -212,7 +212,7 @@ rendererModel.set(StandardGenerator.StrokeRatio.class,
 
 ## Convex hull
 
-The convex hull of the atom symbol is used to compute incoming bond intersection and back off. An exaggerated example shows how the bonds follow the hull of this artifical 'oOo' symbol.
+The convex hull of the atom symbol is used to compute incoming bond intersection and back off (Clark 2013). An exaggerated example shows how the 24 incoming bonds follow the hull of this artifical 'oOo' symbol.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/convex-hull-intersection.png">
@@ -233,7 +233,7 @@ Single bonds without any recognized stereochemistry type are drawn as a single l
 
 ### Bold Wedges
 
-Bold wedges are drawn for 'IBond.Stereo.UP' and 'IBond.Stereo.UP_INVERTED' stereo types. They are depicted as a solid trapezoid, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The default value is 6. The trapezoid is truncated if atom symbols are present at either or both ends.
+Bold wedges are drawn for `IBond.Stereo.UP` and `IBond.Stereo.UP_INVERTED` stereo types. They are depicted as a solid trapezoid, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The default value is 6. The trapezoid is truncated if atom symbols are present at either or both ends.
 
 The following hypothetical example demonstrates this:
 
@@ -267,7 +267,7 @@ rendererModel.set(StandardGenerator.FancyBoldWedges.class,
 
 ### Hashed Wedges
 
-Hashed wedges are drawn for 'IBond.Stereo.Down' and 'IBond.Stereo.DOWN_INVERTED' stereo types. They are depicted as a trapezoid drawn with dashed lines. Similar to the bold wedges, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The trapezoid is truncated if atom symbols are present at either or both ends.
+Hashed wedges are drawn for `IBond.Stereo.Down` and `IBond.Stereo.DOWN_INVERTED` stereo types. They are depicted as a trapezoid shape overall but drawn with intermittent lines. Similar to the bold wedges, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The trapezoid is truncated if atom symbols are present at either or both ends.
 
 The following hypothetical example demonstrates this:
 
@@ -309,15 +309,15 @@ rendererModel.set(StandardGenerator.FancyHashedWedges.class,
 
 ### Wavy bonds
 
-Wavy bonds are drawn for 'IBond.Stereo.UP_OR_DOWN' and 'IBond.Stereo.UP_OR_DOWN_INVERTED' stereo types. The bond depiction is undirected (i.e. not wedged). The wavy bond is rendered at quarter circle increments and accounts for adjacent atom symbols.
+Wavy bonds are drawn for `IBond.Stereo.UP_OR_DOWN` and `IBond.Stereo.UP_OR_DOWN_INVERTED` stereo types. The bond depiction is undirected (i.e. not wedged). The wavy bond is rendered at quarter circle increments and accounts for adjacent atom symbols.
 
-The following hypothetical example demonstrates this:
+The following hypothetical example demonstrates this (note bad interpolation):
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/wavy-bonds.png">
 </p>
 
-Similar to hashed wedges, the spacing between the hashes is defined by the `WaveSpacing` and `BondLength` parameters. The default for each of these is 5 and 40 respectively. This means that by default, ~8 wave sections are drawn when no symbols are defined. A wave section is a half circle.
+Similar to hashed wedges, the spacing between the waves is defined by the `WaveSpacing` and `BondLength` parameters. The default for each of these is 5 and 40 respectively. This means that by default, ~8 wave sections are drawn when no symbols are defined. A wave section is a half circle.
 
 To render wavy bonds with more sections the spacing can be decreased:
 
@@ -352,7 +352,9 @@ Offset double bonds are draw with one line to the side. These bonds are depicted
 <img src="http://cdk.github.io/cdk/img/stdgen/offset-bonds.png">
 </p>
 
-Which side of the ring the offset bond is place is determined by size, number of pi bonds, and finally element frequency. Rings of size preference is `6 > 5 > 7 > 4 > 3 > n`. If two rings are the same size the one with more pi bonds is chosen.
+Which side of the ring the offset bond is place is determined by size, number of double bonds, and finally element frequency. Rings size preference is `6 > 5 > 7 > 4 > 3 > n`. If two rings are the same size the one with more double bonds is chosen. If there is still a tie, the ring with more `C > N > O > S > P` is chosen.
+
+The placement is demonstrated by the following depictions:
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/offset-ring-bonds.png">
@@ -366,7 +368,7 @@ Offset bonds are also drawn in macro cycles.
 
 ### Centered double bonds
 
-Centered double bonds draw each line equidistant from the central bond line. These drawn then the layout is symmetric or when the atom symbols are bond ends are displayed. When the centered bond is next to two (or more) single bonds (e.g. ketone), the lines are lengthen to intersect with these bonds.
+Centered double bonds draw each line equidistant from the central bond line. These are drawn when the layout is symmetric or the atom symbols are bond ends are displayed. When the centered bond is next to two (or more) single bonds (e.g. ketone), the lines are lengthen to intersect with these bonds.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/centered-bonds.png">
