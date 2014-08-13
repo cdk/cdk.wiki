@@ -1,4 +1,4 @@
-This page displays some depictions generated with the `StandardGenerator` and rendered to SVG format.
+This page displays some depictions generated with the `StandardGenerator` and rendered to SVG format. The font used in these depictions was 'Verdana, Plain, 18', all other settings were left as default.
 
 ![](http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_1296.svg)
 ##### [`CHEBI:1296`](http://www.ebi.ac.uk/chebi/advancedSearchFT.do?searchString=1296)
