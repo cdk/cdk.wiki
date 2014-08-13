@@ -2,7 +2,7 @@ The standard generator aims to generate aesthetically pleasing depictions that m
 
 #### Contents
 
-* [Atom generation](#atom-generation)
+* [Atom depiction](#atom-depiction)
   * [Symbol visibility](#symbol-visibility)
   * [Atom color](#atom-color)
   * [Embedded font](#embedded-font)
@@ -10,7 +10,7 @@ The standard generator aims to generate aesthetically pleasing depictions that m
   * [Adjunct positions](#adjunct-positions)
   * [Alignment](#alignment)
   * [Pseudo atom labels](#pseudo-atom-labels)
-* [Bond generation](#bond-generation)
+* [Bond depiction](#bond-depiction)
   * [Stroke width](#stroke-widge)
   * [Convex hull](#convex-hull)
   * [Single bonds](#single-bonds)
