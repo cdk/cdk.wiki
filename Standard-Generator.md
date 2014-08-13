@@ -181,6 +181,13 @@ rendererModel.set(StandardGenerator.Highlighting.class,
                   StandardGenerator.HighlightStyle.OuterGlow);
 ```
 
+The width of the glow (relative to the stroke width) can be set as follows:
+
+```java
+rendererModel.set(StandardGenerator.OuterGlowWidth.class,
+                  1d);
+```
+
 ## Selection visbility
 
 <p align="center">
