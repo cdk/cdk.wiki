@@ -178,7 +178,7 @@ Single bonds without any recognized stereochemistry type are drawn as a single l
 
 ### Bold Wedges
 
-Bold wedges are drawn as solid trapezoid, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The default value is 6. The trapezoid is truncated if atom symbols are present at either or both ends.
+Bold wedges are drawn for 'IBond.Stereo.UP' and 'IBond.Stereo.UP_INVERTED' stereo types. They are depicted as a solid trapezoid, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The default value is 6. The trapezoid is truncated if atom symbols are present at either or both ends.
 
 The following hypothetical example demonstrates this:
 
@@ -212,8 +212,29 @@ rendererModel.set(StandardGenerator.FancyBoldWedges.class,
 
 ### Hashed Wedges
 
+Hashed wedges are drawn for 'IBond.Stereo.Down' and 'IBond.Stereo.DOWN_INVERTED' stereo types. They are depicted as a trapezoid drawn with dashed lines. Similar to the bold wedges, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The trapezoid is truncated if atom symbols are present at either or both ends.
+
+The following hypothetical example demonstrates this:
+
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/hashed-wedges.png">
+</p>
+
+To improve aesthetics the angle of hashes in some bonds is modified to be flush with adjacent bonds.
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/fancy-hashed-wedges.png">
+</p>
+
+This can be turned off by disabling the `FancyHashedWedges` parameter.
+
+```java
+rendererModel.set(StandardGenerator.FancyBoldWedges.class,
+                  false);
+```
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/plain-hashed-wedges.png">
 </p>
 
 ### Wavy bonds
