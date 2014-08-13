@@ -36,12 +36,16 @@ It is also beneficial to display symbols for emphasis. This is covered in the se
 
 ## Atom color
 
+The atom color is controlled by an `IAtomColorer` instance. This can be set with the `StandardGenerator.AtomColor` parameter. The bond color is determined using the carbon color.
+
 The default colouring of atom symbols is uniform off black (dark grey). This is suitable for computational display but pitch black is preferable for printed material. This can be set as follows.
 
 ```java
 rendererModel.set(StandardGenerator.AtomColor.class,
                   new UniColor(Color.BLACK));
 ```
+
+Other colors can also be used:
 
 <img src="http://cdk.github.io/cdk/img/stdgen/bw.png" align="top">
 <img src="http://cdk.github.io/cdk/img/stdgen/color.png" align="top">
