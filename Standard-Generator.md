@@ -174,7 +174,7 @@ Another available style is to add an outer glow.
 <img src="http://cdk.github.io/cdk/img/stdgen/outerglow.png" >
 </p>
 
-This can also be set as follows:
+This can be enabled as follows:
 
 ```java
 rendererModel.set(StandardGenerator.Highlighting.class,
