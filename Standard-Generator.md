@@ -291,7 +291,7 @@ rendererModel.set(StandardGenerator.BondSeparation.class,
 
 ### Offset double bonds
 
-Offset double bonds are draw with one line to the side. These bonds are depicted for asymmetric layouts and rings.
+Offset double bonds are draw with one line to the side. These bonds are depicted for asymmetric layouts and rings. The offset line is shortened to align with adjacent bonds (Brecher 2008).
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/offset-bonds.png">
@@ -310,6 +310,8 @@ Offset bonds are also drawn in macro cycles.
 </p>
 
 ### Centered double bonds
+
+Centered double bonds draw each line equidistant from the central bond line. These drawn then the layout is symmetric or when the atom symbols are bond ends are displayed. When the centered bond is next to two (or more) single bonds (e.g. ketone), the lines are lengthen to intersect with these bonds.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/centered-bonds.png">
