@@ -178,6 +178,8 @@ Single bonds without any recognized stereochemistry type are drawn as a single l
 
 ### Bold Wedges
 
+Bold wedges are drawn as solid trapezoid, one end is the width of the stroke, the other is the stoke multiplied by the `WedgeRatio`. The default value is 6. The trapezoid is truncated if atom symbols are present at either or both ends.
+
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/bold-wedges.png">
 </p>
