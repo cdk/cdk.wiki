@@ -146,6 +146,13 @@ The convex hull of the atom symbol is used to compute incoming bond intersection
 <img src="http://cdk.github.io/cdk/img/stdgen/convex-hull-intersection.png">
 </p>
 
+The amount a bond is backed off is determined by the `SymbolMarginRatio`. The margin is relative to the stroke width, the default margin is `2`. To increase the margin:
+
+```java
+rendererModel.set(StandardGenerator.SymbolMarginRatio.class,
+                  4d);
+```
+
 # Emphasis depiction
 
 Emphasizing the atoms and bonds of a structure has be made as simple as possible. To highlight part of a substructure simply set the desired highlight color to the `HIGHLIGHT_COLOR` property. 
