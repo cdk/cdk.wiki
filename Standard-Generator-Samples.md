@@ -1,10 +1,10 @@
 This page displays some depictions generated with the `StandardGenerator` and rendered to SVG format. The font used in these depictions was 'Verdana, Plain, 18', all other settings were left as default.
 
 
-<img src="http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_1296.svg" width="21.8px" />
+<img src="http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_1296.svg" width="218px" />
 ##### [`CHEBI:1296`](http://www.ebi.ac.uk/chebi/advancedSearchFT.do?searchString=1296)
 
-<img src="http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_2376.svg" width="33.7px" />
+<img src="http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_2376.svg" width="337px" />
 ##### [`CHEBI:2376`](http://www.ebi.ac.uk/chebi/advancedSearchFT.do?searchString=2376)
 
 ![](http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_2631.svg)
