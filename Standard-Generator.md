@@ -136,7 +136,11 @@ It is intended that superatom expansions / contractions / formulae will be added
 
 # Bond depiction
 
-## Convex hull intersection and back off
+## Stroke width
+
+## Convex hull
+
+The convex hull of the atom symbol is used to compute incoming bond intersection and back off. An exaggerated example shows how the bonds follow the hull of this artifical 'oOo' symbol.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/convex-hull-intersection.png">
