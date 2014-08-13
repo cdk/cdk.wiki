@@ -170,6 +170,20 @@ rendererModel.set(StandardGenerator.SymbolMarginRatio.class,
                   4d);
 ```
 
+## Single bonds
+
+### Plain
+### Bold Wedges
+### Hashed Wedges
+### Wavy bonds
+
+## Double bonds
+### Offset double bonds
+### Centered double bonds
+### Cross bonds
+
+## Triple bonds
+
 # Emphasis depiction
 
 Emphasizing the atoms and bonds of a structure has be made as simple as possible. To highlight part of a substructure simply set the desired highlight color to the `HIGHLIGHT_COLOR` property. 
