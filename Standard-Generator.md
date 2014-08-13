@@ -25,7 +25,7 @@ AtomContainerRenderer renderer
 
 Some samples generated with the default settings are shown on the [Standard Generator Samples](https://github.com/cdk/cdk/wiki/Standard-Generator-Samples) page.
 
-Example of a modified configuration (compared to a Wikipedia depiction) is shown with the
+An example of a modified configuration (compared to a Wikipedia depiction) is shown on the
 [Standard Generator Comparison](https://github.com/cdk/cdk/wiki/Standard-Generator-Comparison).
 
 # Atom depiction
