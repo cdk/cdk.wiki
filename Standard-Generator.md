@@ -65,7 +65,7 @@ As can be seen by the example above, the convex hull wraps each `AtomSymbol`. Ho
 
 ## R groups
 
-<div style="align: center;">
+<div style="text-align: center;">
 <img src="http://cdk.github.io/cdk/img/stdgen/rgroups.png" align="top">
 </div>
 
