@@ -71,7 +71,7 @@ When a single bond is connected to the atom, the symbol is placed on the left or
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-1.png" align="top">
 </p>
 
-When multiple bonds are connected, their direction is averaged and the cardinal direction calculated. The label is placed on the opposite side.
+When multiple bonds are connected, their direction is averaged and the [cardinal direction](http://en.wikipedia.org/wiki/Cardinal_direction) calculated. The label is placed on the opposite side, favouring `Left` and `Right`.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-2.png" align="top">
