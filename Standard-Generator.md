@@ -280,7 +280,14 @@ As with hashes, waves are defined by spacing rather than count to allow consiste
 ## Double bonds
 ### Offset double bonds
 ### Centered double bonds
-### Cross bonds
+
+### Crossed bonds
+
+The crossed bond is depicted when the stereo type of the bond is `IBond.Stereo.E_OR_Z`.
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/crossed-bond.png">
+</p>
 
 ## Triple bonds
 
