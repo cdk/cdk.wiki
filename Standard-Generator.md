@@ -303,9 +303,12 @@ Which side of the ring the offset bond is place is determined by size, number of
 <img src="http://cdk.github.io/cdk/img/stdgen/offset-ring-bonds.png">
 </p>
 
+Offset bonds are also drawn in macro cycles.
+
 <p align="center">
-<img width="256" src="http://cdk.github.io/cdk/img/stdgen/porphyrin.png">
+<img width="180" src="http://cdk.github.io/cdk/img/stdgen/porphyrin.png">
 </p>
+
 ### Centered double bonds
 
 <p align="center">
