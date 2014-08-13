@@ -195,6 +195,7 @@ As discussed in the atom generation, atom symbols are displayed depending on the
 An alternative is to display the atom symbol for any highlighted atom.
 
 <p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/outerglow.png" >
 <img src="http://cdk.github.io/cdk/img/stdgen/outerglow-symbvis.png" >
 </p>
 
