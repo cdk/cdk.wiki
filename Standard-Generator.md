@@ -36,6 +36,16 @@ It is also beneficial to display symbols for emphasis. This is covered in the se
 
 ## Atom color
 
+The default colouring of atom symbols is uniform off black (dark grey). This is suitable for computational display but pitch black is preferable for printed material. This can be set as follows.
+
+```java
+rendererModel.set(StandardGenerator.AtomColor.class,
+                  new UniColor(Color.BLACK));
+```
+
+<img src="http://cdk.github.io/cdk/img/stdgen/bw.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/color" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/wb" align="top">
 ## Embedded font
 
 As discussed in Clark 2013, font rendering is tricky. For raster outputs (PNG, JPG, etc), the diagram will look the same (or close enough) independent of the platform it is viewed. Vector outputs (SVG, EPS, PDF, etc) is more difficult as the font used to generate the depiction may not be available.
