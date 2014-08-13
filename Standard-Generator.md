@@ -300,7 +300,7 @@ Offset double bonds are draw with one line to the side. These bonds are depicted
 Which side of the ring the offset bond is place is determined by size, number of pi bonds, and finally element frequency. Rings of size preference is `6 > 5 > 7 > 4 > 3 > n`. If two rings are the same size the one with more pi bonds is chosen.
 
 <p align="center">
-<img src="http://cdk.github.io/cdk/img/stdgen/offset-ring-bonds.pdf">
+<img src="http://cdk.github.io/cdk/img/stdgen/offset-ring-bonds.png">
 </p>
 
 <p align="center">
