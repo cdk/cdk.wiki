@@ -1,6 +1,8 @@
 ![](http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_1296.svg)
 
-#### [`CHEBI:1296`](http://www.ebi.ac.uk/chebi/advancedSearchFT.do?searchString=1296)
+<p align="center">
+[`CHEBI:1296`](http://www.ebi.ac.uk/chebi/advancedSearchFT.do?searchString=1296)
+</p>
 
 ![](http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_2376.svg)
 [`CHEBI:1296`](http://www.ebi.ac.uk/chebi/advancedSearchFT.do?searchString=2376)
