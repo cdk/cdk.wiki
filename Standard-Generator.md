@@ -91,8 +91,17 @@ The ionic charge and unpaired electron count is placed as superscript to the top
 
 ## Alignment
 
+Atom symbols are aligned such that the centre of the element label lies on the point of the atom. An exception to this is when the element has multiple characters and there is exactly one bond adjacent to the atom. In this case, the atom symbol is aligned to either the first or last character.
+
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/alignment-1.png" align="top">
+</p>
+
+This alignment is also used to labelled pseudo atoms.
+
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/alignment-2.png" align="top">
+</p>
 
 ## R groups
 
