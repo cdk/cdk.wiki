@@ -4,8 +4,17 @@ The standard generator aims to generate aesthetically pleasing depictions that m
 
 * [Atom generation](#atom-generation)
   * [Symbol visibility](#symbol-visibility)
-* Bond generation
-* Emphasis generation
+  * [Atom color](#atom-color)
+  * [Embedded font](#embedded-font)
+  * [Hydrogen positions](#hydrogen-positions)
+  * [Adjunct positions](#adjunct-positions)
+  * [Alignment](#alignment)
+  * [Pseudo atom labels](#pseudo-atom-labels)
+* [Bond generation](#bond-generation)
+  * [Single bonds](#single-bonds)
+  * [Double bonds](#double-bonds)
+  * [Triple bonds](#triple-bonds)
+* [Emphasis generation](#emphais-generation)
 
 #### Layout generation
 
