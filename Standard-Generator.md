@@ -42,12 +42,16 @@ As discussed in Clark 2013, font rendering is tricky. For raster outputs (PNG, J
 
 The fonts used by the standard generator are then first converted to the glyph information and rendered instead as a shape composed of Bézier curves. This is made clearer if we take a look at an enlarged rendering of water and visualize the path points of each character.
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/water.png" align="top">
 <img src="http://cdk.github.io/cdk/img/stdgen/water-points.png" align="top">
+</p>
 
 Having access to the text shape allows the precise computation of bond intersects by computing the [convex hull](http://en.wikipedia.org/wiki/Convex_hull) of the atom label (using `ConvexHull`).
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/convex-hull.png" align="top">
+</p>
 
 As can be seen by the example above, the convex hull wraps each atom symbol. How this is used with bond intersects will be discussed further in bond generation.
 
@@ -63,7 +67,9 @@ The hydrogen position is determined purely on the bond positions connected to ea
 
 When a single bond is connected to the atom, the symbol is placed on the left or right.
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-1.png" align="top">
+</p>
 
 When multiple bonds are connected, their direction is averaged and the cardinal direction calculated. The label is placed on the opposite side.
 
