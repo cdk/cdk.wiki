@@ -47,12 +47,11 @@ The fonts used by the standard generator are then first converted to the glyph i
 
 The text shape in the standard generator is wrapped in the persistent `TextOutline` class.
 
-By having access to the shape of 
-
-Convex hull
+Having access to the text shape allows the precise computation of bond intersects by computing the [convex hull](http://en.wikipedia.org/wiki/Convex_hull) of the atom label (using `ConvexHull`).
 
 <img src="http://cdk.github.io/cdk/img/stdgen/convex-hull.png" align="top">
 
+This will be discussed further in bond generation.
 
 ## Hydrogen positions
 ## Adjunct positions
