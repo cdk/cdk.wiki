@@ -23,10 +23,12 @@ AtomContainerRenderer renderer
                               new AWTFontManager()); 
 ```
 
-Some samples generated with the default settings are shown on the [Standard Generator Samples](https://github.com/cdk/cdk/wiki/Standard-Generator-Samples) page.
-
 An example of a modified configuration (compared to a Wikipedia depiction) is shown on the
 [Standard Generator Comparison](https://github.com/cdk/cdk/wiki/Standard-Generator-Comparison).
+
+## Interpolation
+
+The depictions on this page are rendered as PNG and subject to in [interpolation](http://en.wikipedia.org/wiki/Interpolation_(computer_graphics)). For best results structures should be rendered as vector graphics (SVG, EPS, and PDF). [Standard Generator Samples](https://github.com/cdk/cdk/wiki/Standard-Generator-Samples) shows SVG samples of some ChEBI structures.
 
 # Atom depiction
 
