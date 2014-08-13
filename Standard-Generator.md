@@ -140,7 +140,9 @@ It is intended that superatom expansions / contractions / formulae will be added
 
 ## Highlight (default)
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/highlight-color.png" >
+</p>
 
 ```java
 rendererModel.set(StandardGenerator.Highlighting.class,
@@ -150,7 +152,9 @@ rendererModel.set(StandardGenerator.Highlighting.class,
 
 ## Outer Glow
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/outerglow.png" >
+</p>
 
 ```java
 rendererModel.set(StandardGenerator.Highlighting.class,
@@ -159,7 +163,9 @@ rendererModel.set(StandardGenerator.Highlighting.class,
 
 ## Selection visbility
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/outerglow-symbvis.png" >
+</p>
 
 ```java
 // import static org.openscience.cdk.renderer.SelectionVisibility.*
