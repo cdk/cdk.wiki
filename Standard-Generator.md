@@ -83,11 +83,14 @@ An additional circular sweep (Clark 2013) method will be implemented shortly.
 
 The `AtomSymbol` class pairs an element label with several adjuncts. The current adjuncts are hydrogen count, ionic charge, unpaired electrons, and atomic mass. The `StandardAtomGenerator` builds atom symbols by positioning the `TextOutline` of each adjunct. The relative positioning is based on the hydrogen position.
 
-The ionic charge and unpaired electron count is placed as superscript to the top right, the atomic mass is placed to the top left (Brecher 2008). An extreme example of the position is shown below.
+The ionic charge and unpaired electron count is placed as superscript to the top right, the atomic mass is placed to the top left (Brecher 2008). An crowded example of the position is shown below.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/adjunct-positions.png" align="top">
 </p>
+
+<img src="http://cdk.github.io/cdk/img/stdgen/unpaired-1.png" align="middle">
+<img src="http://cdk.github.io/cdk/img/stdgen/unpaired-2.png" align="middle">
 
 ## Alignment
 
