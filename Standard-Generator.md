@@ -44,8 +44,9 @@ rendererModel.set(StandardGenerator.AtomColor.class,
 ```
 
 <img src="http://cdk.github.io/cdk/img/stdgen/bw.png" align="top">
-<img src="http://cdk.github.io/cdk/img/stdgen/color" align="top">
-<img src="http://cdk.github.io/cdk/img/stdgen/wb" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/color.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/wb.png" align="top">
+
 ## Embedded font
 
 As discussed in Clark 2013, font rendering is tricky. For raster outputs (PNG, JPG, etc), the diagram will look the same (or close enough) independent of the platform it is viewed. Vector outputs (SVG, EPS, PDF, etc) is more difficult as the font used to generate the depiction may not be available.
