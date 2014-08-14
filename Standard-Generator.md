@@ -290,6 +290,8 @@ Hashes are defined by spacing rather than count to allow consistent rendering of
 <img src="http://cdk.github.io/cdk/img/stdgen/long-hashed-bond.png">
 </p>
 
+For a real example, please see [CHEBI:2955](https://github.com/cdk/cdk/wiki/Standard-Generator-Samples#chebi2955)
+
 To improve aesthetics the angle of hashes in some bonds is modified to be flush with adjacent bonds.
 
 <p align="center">
