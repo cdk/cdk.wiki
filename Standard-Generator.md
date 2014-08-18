@@ -50,7 +50,7 @@ AtomContainerRenderer renderer
                               new AWTFontManager()); 
 ```
 
-An example of using a different font seen on the
+An example of using a different font can be seen on the
 [Standard Generator Comparison](https://github.com/cdk/cdk/wiki/Standard-Generator-Comparison) page.
 
 #### Interpolation
