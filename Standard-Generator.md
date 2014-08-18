@@ -370,7 +370,7 @@ Offset bonds are also drawn in macro cycles.
 
 ### Centered double bonds
 
-Centered double bonds draw each line equidistant from the central bond line. These are drawn when the layout is symmetric or the atom symbols are bond ends are displayed. When the centered bond is next to two (or more) single bonds (e.g. ketone), the lines are lengthen to intersect with these bonds.
+Centered double bonds draw each line equidistant from the central bond line. These are drawn when the layout is symmetric or the atom symbols at both ends are displayed. When the centered bond is next to two (or more) single bonds (e.g. ketone), the lines are lengthen to intersect with these bonds.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/centered-bonds.png">
