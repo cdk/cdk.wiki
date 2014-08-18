@@ -29,3 +29,7 @@ Using the above configuration, the following SVG can be generated. It is shown b
 </p>
 
 "<a href="http://commons.wikimedia.org/wiki/File:Koffein_-_Caffeine.svg#mediaviewer/File:Koffein_-_Caffeine.svg">Koffein - Caffeine</a>" by <a href="//commons.wikimedia.org/wiki/User:NEUROtiker" title="User:NEUROtiker">NEUROtiker</a> - <span class="int-own-work">Own work</span>. Licensed under Public domain via <a href="//commons.wikimedia.org/wiki/">Wikimedia Commons</a>.
+
+# Scaling
+
+_John M - todo, tutorial or correctly sizing PDF/SVG output_
