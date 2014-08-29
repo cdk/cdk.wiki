@@ -113,6 +113,12 @@ Changes to upstream modules are only compiled if we select `Build with dependanc
 
 ![](http://cdk.github.io/cdk/img/tutorial/ide/netbeans/netbeans-step-11.png)
 
+
+_Fix Me_
+
+Netbeans PermGenSize in Maven Opts
+Disable tests
+
 ## IntelliJ IDEA
 <div id="intellij"/>
 
