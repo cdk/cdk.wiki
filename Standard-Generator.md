@@ -40,7 +40,7 @@ Unlike other generators (such as the `BasicAtomGenerator` and `BasicBondGenerato
 To use the standard generator, simply supply it to the renderer with the `BasicSceneGenerator` (required for scaling). The font must be provided at construction. The font used in the depictions on this page was Verdana 18 pt.
 
 ```java
-Font font = new Font("Verdana", Font.Plain, 18);
+Font font = new Font("Verdana", Font.PLAIN, 18);
 
 // create the renderer, note the AWTFontManger isn't used but 
 // is provided to avoid NPE
