@@ -147,13 +147,30 @@ When a single bond is connected to the atom, the symbol is placed on the left or
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-1.png" align="top">
 </p>
 
-When multiple bonds are connected, their direction is averaged and the [cardinal direction](http://en.wikipedia.org/wiki/Cardinal_direction) calculated. The label is placed on the opposite side, favouring the left and right positions.
+When two bonds are connected, their direction is averaged and the [cardinal direction](http://en.wikipedia.org/wiki/Cardinal_direction) calculated. The label is placed on the opposite side, favouring the left and right positions.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/h-position-2.png" align="top">
 </p>
 
-An additional circular sweep (Clark 2013) method will be implemented shortly.
+Using the cardinal direction for more than two bonds can be unsatisfactory, especially when the bond is
+symmetric.
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/cardinal-h1.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/cardinal-h2.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/cardinal-h3.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/cardinal-h4.png" align="top">
+</p>
+
+When more than two bonds are connected the _sweep_ of the bonds around each potential position is inspected and ranked.
+
+<p align="center">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h1.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h2.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h3.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h4.png" align="top">
+</p>
 
 ## Adjunct positions
 
