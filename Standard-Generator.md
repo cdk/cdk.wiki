@@ -166,10 +166,10 @@ symmetric.
 When more than two bonds are connected the _sweep_ of the bonds around each potential position is inspected and ranked.
 
 <p align="center">
-<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h1.png" align="top">
-<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h2.png" align="top">
-<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h3.png" align="top">
-<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h4.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h5.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h6.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h7.png" align="top">
+<img src="http://cdk.github.io/cdk/img/stdgen/sweep-h8.png" align="top" width="50%">
 </p>
 
 ## Adjunct positions
