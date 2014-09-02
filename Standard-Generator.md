@@ -154,7 +154,7 @@ When two bonds are connected, their direction is averaged and the [cardinal dire
 </p>
 
 Using the cardinal direction for more than two bonds can be unsatisfactory, especially when the bond is
-symmetric.
+symmetric. 
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/cardinal-h1.png" align="center" width="18%">
@@ -163,7 +163,7 @@ symmetric.
 <img src="http://cdk.github.io/cdk/img/stdgen/cardinal-h4.png" align="center" width="18%">
 </p>
 
-When more than two bonds are connected the _sweep_ of the bonds around each potential position is inspected and ranked.
+To improve the positioning, when more than two bonds are connected the _sweep_ of the bonds around each potential position is inspected and ranked.
 
 <p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/sweep-h5.png" align="center" width="18%">
