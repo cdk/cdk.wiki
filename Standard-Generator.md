@@ -522,7 +522,7 @@ rendererModel.set(StandardGenerator.AnnotationDistance.class,
 
 The atom number need not be the order the atoms are stored. For example if a method is available to determine IUPAC numbers the following is possible.
 
-<img src="http://cdk.github.io/cdk/img/stdgen/naphthalene-numbers.svg" width="49%"/>
+<img src="http://cdk.github.io/cdk/img/stdgen/naphthalene-numbers.svg" width="49%" align="center"/>
 
 Atom mapping and atom classes can also be used by setting the annotation label.
 
@@ -554,8 +554,8 @@ static String getCipLabel(IChemObject chemObj) {
 }
 ``` 
 
-<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3216.svg" width="49%"/>
-<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_2365.svg" width="49%"/>
+<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3216.svg" width="49%" align="center"/>
+<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_2365.svg" width="49%" align="center"/>
 
 # References
 <ul>
