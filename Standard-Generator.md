@@ -517,13 +517,13 @@ Generating a depiction for the following SMILES input is shown below.
 Input: `C[CH:2](C)[CH2:3][CH2:2]C(C)CCC1=C(C[CH:1]=[CH2:1])C=C[CH:2]=C1`
 
 <p align="center">
-<img src="http://cdk.github.io/cdk/img/stdgen/multicolor.svg" width="49%"/>
+<img src="http://cdk.github.io/cdk/img/stdgen/multicolor.svg" width="80%"/>
 </p>
 
 # Annotation labels
 
 The standard generator can include atom and bond annotation labels. The two primary use cases are atom numbering
-and Cahn-Ingold-Prelog descriptors. However the mechanism to annotating is generic and allows any text to be displayed.
+and Cahn-Ingold-Prelog descriptors. However the mechanism is generic and allows any text to be displayed.
 
 To annotate an atom or bond simply set the `StandardGenerator.ANNOTATION_LABEL` property to the string label.
 
