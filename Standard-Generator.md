@@ -27,6 +27,7 @@ The standard generator aims to generate aesthetically pleasing depictions that m
   * [Highlight](#highlight-default)
   * [Outer glow](#outer-glow)
   * [Selection visibility](#selection-visbility)
+  * [Multicolor selections](#multicolor-selections)
 * [Annotation labels](#annotation-labels)
 * [References](#references)
 
@@ -481,6 +482,29 @@ This is set by augmenting the default `SymbolVisibility` with a `SelectionVisibi
 rendererModel.set(StandardGenerator.Visibility.class,
                   all(iupacRecommendationsWithoutTerminalCarbon()));
 ```
+
+## Multicolor selections
+
+Multiple highlight colors can be used when highlights are triggered by atom properties. To demonstrate this we can bind atom mapping / atom class information to a specific highlight color. The following snippet highlights atoms based on this value.
+
+```java
+Color[] colors = new Color[]{new Color(0xF07E82),  // red (pastal)
+                             new Color(0x98F08E),  // green (pastal)
+                             new Color(0xF0EC75)}; // yellow (pastal)
+for (IAtom atom : container.atoms()) {
+    Integer atomMapping = atom.getProperty(CDKConstants.ATOM_ATOM_MAPPING);
+    if (atomMapping != null && atomMapping > 0 && atomMapping <= colors.length)
+        atom.setProperty(StandardGenerator.HIGHLIGHT_COLOR,
+                         colors[atomMapping - 1]);
+
+    }
+```
+
+Generating a depiction for the following SMILES input is shown below. 
+
+Input: `C[CH:2](C)[CH2:3][CH2:2]C(C)CCC1=C(C[CH:1]=[CH2:1])C=C[CH:2]=C1`
+
+<img src="http://cdk.github.io/cdk/img/stdgen/multicolor.svg" width="49%"/>
 
 # Annotation labels
 
