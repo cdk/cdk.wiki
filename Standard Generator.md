@@ -423,7 +423,17 @@ bond.setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
 atom.setProperty(StandardGenerator.HIGHLIGHT_COLOR, Color.RED);
 ```
 
-The structure is then highlighted in accordance with the desired highlight style.
+Alternatively, a part of a structure can be selected/highlighted as an IChemObjectSelection.
+
+```java
+IChemObjectSelection selection = ...; // e.g. from JChemPaint
+rendererModel.setSelection(selection);
+
+// the color is defined by the RendererModel parameter
+rendererModel.set(RendererModel.SelectionColor.class, Color.BLUE); 
+```
+
+After indicating the highlight. The atoms and bonds are then highlighted in accordance with the desired highlight style.
 
 ## Highlight (default)
 
