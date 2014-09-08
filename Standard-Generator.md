@@ -510,14 +510,6 @@ rendererModel.set(StandardGenerator.AnnotationColor.class,
 <img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215.svg" width="49%"/>
 <img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215-blue.svg" width="49%"/>
 
-
-The atom number need not be the order the atoms are stored. For example if a method is available to determine IUPAC numbers the following is possible.
-
-<img src="http://cdk.github.io/cdk/img/stdgen/naphthalene-numbers.svg" width="49%"/>
-
-Cahn-Ingold-Prelog (CIP) stereochemistry descriptors can be labelled in a similar manner to the atom numbering.
-
-
 The font size used is scaled relative to the atom symbol font and the distance the label is
 placed is relative to the bond length.   
 
@@ -527,6 +519,41 @@ rendererModel.set(StandardGenerator.AnnotationFontScale.class,
 rendererModel.set(StandardGenerator.AnnotationDistance.class,
                   0.15); // closer, 15% of bond length
 ```
+
+The atom number need not be the order the atoms are stored. For example if a method is available to determine IUPAC numbers the following is possible.
+
+<img src="http://cdk.github.io/cdk/img/stdgen/naphthalene-numbers.svg" width="49%"/>
+
+Atom mapping and atom classes can also be used by setting the annotation label.
+
+```java
+for (IAtom atom : container.atoms()) {
+    atom.setProperty(StandardGenerator.ANNOTATION_LABEL,
+                     Integer.toString(CDKConstants.ATOM_ATOM_MAPPING));
+}
+```
+
+Cahn-Ingold-Prelog (CIP) stereochemistry descriptors can be labelled in a similar manner to the atom numbering. One difference is the labels are normally italic. To render labels in italics, the `StandardGenerator.ITALIC_DISPLAY_PREFIX` can be used. This property is added as prefix to the annotation label.
+
+For example - to add CIP R/S and E/Z labels to stereogenic atoms and bonds.
+
+```java
+CIPTool.label(container);
+for (IAtom atom : container.atoms())
+    atom.setProperty(StandardGenerator.ANNOTATION_LABEL,
+                     getCipLabel(atom));
+for (IBond bond : container.bonds())
+    bond.setProperty(StandardGenerator.ANNOTATION_LABEL,
+                     getCipLabel(bond));
+
+// helper method
+static String getCipLabel(IChemObject chemObj) {
+   String label = chemObj.getProperty(CDKConstants.CIP_DESCRIPTOR);
+   if (label == null) return null;
+   return StandardGenerator.ITALIC_DISPLAY_PREFIX + label;
+}
+``` 
+
 # References
 <ul>
  <li><div id="brecher08"/>Brecher J. Graphical represent standards for chemical structure diagrams (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([pdf](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))</li>
