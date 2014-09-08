@@ -500,9 +500,9 @@ for (IAtom atom : container.atoms()) {
 }
 ```
 
-The default color of the labels is `Color.Red`, this can be changed with the `AnnotationColor` parameter.
+The default color of the labels is `Color.Red`, this can be changed with the `AnnotationColor` parameter. Annotating in a different color is recommend to distinguish from atom symbols.
 
-```
+```java
 rendererModel.set(StandardGenerator.AnnotationColor.class,
                   new Color(0x455FFF));
 ```
@@ -510,6 +510,15 @@ rendererModel.set(StandardGenerator.AnnotationColor.class,
 <img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215.svg" width="49%"/>
 <img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215-blue.svg" width="49%"/>
 
+The font size used is scaled relative to the atom symbol font and the distance the label is
+placed is relative to the bond length.   
+
+```java
+rendererModel.set(StandardGenerator.AnnotationFontScale.class,
+                  0.4);  // smaller, 40% of atom symbol font
+rendererModel.set(StandardGenerator.AnnotationDistance.class,
+                  0.15); // closer, 15% of bond length
+```
 # References
 <ul>
  <li><div id="brecher08"/>Brecher J. Graphical represent standards for chemical structure diagrams (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([pdf](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))</li>
