@@ -554,6 +554,9 @@ static String getCipLabel(IChemObject chemObj) {
 }
 ``` 
 
+<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3216.svg" width="49%"/>
+<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_2365.svg" width="49%"/>
+
 # References
 <ul>
  <li><div id="brecher08"/>Brecher J. Graphical represent standards for chemical structure diagrams (IUPAC Recommendations 2008). Pure Appl. Chem., 80:2(277–410). 2008. ([pdf](http://pac.iupac.org/publications/pac/pdf/2008/pdf/8002x0277.pdf))</li>
