@@ -493,12 +493,23 @@ For example, to label to the atoms with the order they are stored:
 
 ```java
 for (IAtom atom : container.atoms()) {
-    // important: label must be a 'String' instance, we increment the number as IAtomContainer 
-    // actually returns the index
+    // important: label must be a 'String' instance, we increment
+    // the number as IAtomContainer actually returns the index
     String label = Integer.toString(1 + container.getAtomNumber(atom));
     atom.setProperty(StandardGenerator.ANNOTATION_LABEL, label);
 }
 ```
+
+<img src="http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_3215.svg"/>
+
+The default color of the labels is `Color.Red`, this can be changed with the `AnnotationColor` parameter.
+
+```
+rendererModel.set(StandardGenerator.AnnotationColor.class,
+                  new Color(0x455FFF));
+```
+
+<img src="http://cdk.github.io/cdk/img/stdgen/samples/CHEBI_3215-blue.svg"/>
 
 # References
 <ul>
