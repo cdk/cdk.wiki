@@ -500,8 +500,6 @@ for (IAtom atom : container.atoms()) {
 }
 ```
 
-<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215.svg"/>
-
 The default color of the labels is `Color.Red`, this can be changed with the `AnnotationColor` parameter.
 
 ```
@@ -509,7 +507,8 @@ rendererModel.set(StandardGenerator.AnnotationColor.class,
                   new Color(0x455FFF));
 ```
 
-<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215-blue.svg"/>
+<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215.svg" width="49%"/>
+<img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215-blue.svg" width="49%"/>
 
 # References
 <ul>
