@@ -504,7 +504,9 @@ Generating a depiction for the following SMILES input is shown below.
 
 Input: `C[CH:2](C)[CH2:3][CH2:2]C(C)CCC1=C(C[CH:1]=[CH2:1])C=C[CH:2]=C1`
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/multicolor.svg" width="49%"/>
+</p>
 
 # Annotation labels
 
