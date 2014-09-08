@@ -522,7 +522,9 @@ rendererModel.set(StandardGenerator.AnnotationDistance.class,
 
 The atom number need not be the order the atoms are stored. For example if a method is available to determine IUPAC numbers the following is possible.
 
+<p align="center">
 <img src="http://cdk.github.io/cdk/img/stdgen/naphthalene-numbers.svg" width="49%" align="center"/>
+</p>
 
 Atom mapping and atom classes can also be used by setting the annotation label.
 
