@@ -510,6 +510,14 @@ rendererModel.set(StandardGenerator.AnnotationColor.class,
 <img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215.svg" width="49%"/>
 <img src="http://cdk.github.io/cdk/img/stdgen/CHEBI_3215-blue.svg" width="49%"/>
 
+
+The atom number need not be the order the atoms are stored. For example if a method is available to determine IUPAC numbers the following is possible.
+
+<img src="http://cdk.github.io/cdk/img/stdgen/naphthalene-numbers.svg" width="49%"/>
+
+Cahn-Ingold-Prelog (CIP) stereochemistry descriptors can be labelled in a similar manner to the atom numbering.
+
+
 The font size used is scaled relative to the atom symbol font and the distance the label is
 placed is relative to the bond length.   
 
