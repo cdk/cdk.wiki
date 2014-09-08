@@ -493,11 +493,13 @@ Color[] colors = new Color[]{new Color(0xF07E82),  // red (pastal)
                              new Color(0xF0EC75)}; // yellow (pastal)
 for (IAtom atom : container.atoms()) {
     Integer atomMapping = atom.getProperty(CDKConstants.ATOM_ATOM_MAPPING);
-    if (atomMapping != null && atomMapping > 0 && atomMapping <= colors.length)
-        atom.setProperty(StandardGenerator.HIGHLIGHT_COLOR,
-                         colors[atomMapping - 1]);
-
-    }
+    // range check
+    if (atomMapping == null && atomMapping < 0 && atomMapping > colors.length)
+        continue;
+    // set color, atom mapping starts at '1..n'
+    atom.setProperty(StandardGenerator.HIGHLIGHT_COLOR,
+                     colors[atomMapping - 1]);
+}
 ```
 
 Generating a depiction for the following SMILES input is shown below. 
