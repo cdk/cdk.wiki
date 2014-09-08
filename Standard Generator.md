@@ -487,7 +487,7 @@ rendererModel.set(StandardGenerator.Visibility.class,
 The standard generator can include atom and bond annotation labels. The two primary use cases are atom numbering
 and Cahn-Ingold-Prelog descriptors. However the mechanism to annotating is generic and allows any text to be displayed.
 
-To annotate an atom or bond simple set the `StandardGenerator.ANNOTATION_LABEL` property to the string label.
+To annotate an atom or bond simply set the `StandardGenerator.ANNOTATION_LABEL` property to the string label.
 
 For example, to label to the atoms with the order they are stored: 
 
@@ -526,7 +526,7 @@ The atom number need not be the order the atoms are stored. For example if a met
 <img src="http://cdk.github.io/cdk/img/stdgen/naphthalene-numbers.svg" width="49%" align="center"/>
 </p>
 
-Atom mapping and atom classes can also be used by setting the annotation label.
+Atom mapping and atom classes can also be used by setting the annotation label to the `ATOM_ATOM_MAPPING` property.
 
 ```java
 for (IAtom atom : container.atoms()) {
