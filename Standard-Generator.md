@@ -485,7 +485,7 @@ rendererModel.set(StandardGenerator.Visibility.class,
 # Annotation labels
 
 The standard generator can include atom and bond annotation labels. The two primary use cases are atom numbering
-and Cahn-Ingold-Prelog descriptors. However the mechanism is generic allow any text to be displayed.
+and Cahn-Ingold-Prelog descriptors. However the mechanism to annotating is generic and allows any text to be displayed.
 
 To annotate an atom or bond simple set the `StandardGenerator.ANNOTATION_LABEL` property to the string label.
 
