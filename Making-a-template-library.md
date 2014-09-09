@@ -3,7 +3,7 @@ _Internal documentation - Non-public API_
 This page will briefly show how to create ring templates for use with the StructureDiagramGenerator. For the main ring system of a molecule being laid out, the ring is first checked against a template library using an identity match. 
 The identity match is very fast allowing a large template library to be searched quickly. The primary use is to lay out rings in de facto orientations.
 
-In the `cdk-build-util` project there are two runnable classes.
+In the `cdk-build-util` project there are two runnable classes that assisting in creating the template library.
 
 ```bash
 # ExtractTemplates
