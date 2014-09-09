@@ -1,4 +1,7 @@
-This page will briefly show how to create ring templates from the StructureDiagramGenerator. In the `cdk-build-util` project there are two runnable classes.
+This page will briefly show how to create ring templates from the StructureDiagramGenerator. For the main ring system of a molecule being laid out, the ring is first checked against a template library using an identity match. 
+The identity match is very fast allowing a large template library to be searched quickly. The primary use is to layout rings in de facto orientations.
+
+In the `cdk-build-util` project there are two runnable classes.
 
 ```bash
 # ExtractTemplates
@@ -36,26 +39,32 @@ It is important to note that the implicit hydrogen count is set to '0' for all a
 Each molecule with exactly one ring system in the input is processed like this. Each level is indexed, sorted by frequency and output to an SDfile. The SDfile output is derived from the input name.
 
 ```
-mvn exec:java -Dexec.mainClass="org.openscience.cdk.layout.ExtractTemplates" -Dexec.classpathScope=compile -Dexec.args=~/chebi-118.sdf
+mvn exec:java 
+-Dexec.mainClass="org.openscience.cdk.layout.ExtractTemplates" 
+-Dexec.classpathScope=compile 
+-Dexec.args=~/chebi-118.sdf
 ```
 
 If the input was `~/chebi-118.sdf` and the output will be `~/chebi-118-templates.sdf`.
 
 <img src="http://cdk.github.io/cdk/img/tutorial/sdg-ring-templates/extracted-templates.png"/>
 
-This file should be scrutinized for acceptability of templates and some may need orientating.
+This file should be scrutinized for acceptability of templates and some may need orientating. Viewed in MarvinView it is clear that the atoms have abnormal valence. This is expected by the `IdentityTemplateLibrary` and should not be fixed.
 
 # SDfileToTemplateLibrary
 
 The SDfile created in the previous step (or created manually) is convenient to manipulate but inefficient for loading and querying.  To create a lightweight SMILES file that the `IdentityTemplateLibrary` can load, the `SDfileToTemplateLibrary` is used. 
 
 ```
-mvn exec:java -Dexec.mainClass="org.openscience.cdk.layout.SDfileToTemplateLibrary" -Dexec.classpathScope=compile -Dexec.args="~/chebi-118-templates.sdf ~/chebi-118-templates.smi"
+mvn exec:java 
+-Dexec.mainClass="org.openscience.cdk.layout.SDfileToTemplateLibrary" 
+-Dexec.classpathScope=compile 
+-Dexec.args="~/chebi-118-templates.sdf ~/chebi-118-templates.smi"
 ```
 
-The contents of `~/chebi-118-templates.smi` is as follows:
+The contents of `~/chebi-118-templates.smi` is formatted with the canonical SMILES followed by the X and Y coordinate for each atom ordered the same as the SMILES string. 
 
-```txt
+```
 [C]1[C][C][C]2O[C]3[C][C][C][C][C]3[N][C]2[C]1 3.897, -0.750, 3.897, 0.750, 2.598, 1.500, 1.299, 0.750, -0.000, 1.500, -1.299, 0.750, -2.598, 1.500, -3.897, 0.750, -3.897, -0.750, -2.598, -1.500, -1.299, -0.750, -0.000, -1.500, 1.299, -0.750, 2.598, -1.500
 [C][C]1[C]([O])[C]2[C]3[C]4[C][N][C]5[C][C][C][C]([C][C]3C([C])([C])N2[C]1[O])[C]54 4.932, -2.304, 3.743, -1.400, 2.316, -1.864, 1.862, -3.290, 1.435, -0.650, 0.000, -0.191, -1.317, -0.944, -1.737, -2.392, -3.237, -2.441, -3.745, -1.027, -5.094, -0.371, -5.202, 1.126, -3.956, 1.961, -2.608, 1.301, -1.317, 2.048, 0.003, 1.307, 1.442, 1.773, 2.681, 2.628, 1.341, 3.274, 2.316, 0.563, 3.743, 0.100, 4.956, 0.957, -2.557, -0.164
 [C]1[C][C][C]2[C]N3[C][C][C]4[C]5[C][C][C][C][C]5[N][C]4[C]3[C][C]2[C]1 5.719, 0.239, 5.719, 1.739, 4.420, 2.489, 3.121, 1.739, 1.822, 2.489, 0.523, 1.739, -0.776, 2.489, -2.075, 1.739, -2.075, 0.239, -3.189, -0.765, -4.681, -0.608, -5.563, -1.821, -4.953, -3.192, -3.461, -3.348, -2.579, -2.135, -1.087, -1.978, -0.776, -0.511, 0.523, 0.239, 1.822, -0.511, 3.121, 0.239, 4.420, -0.511
