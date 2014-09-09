@@ -18,19 +18,19 @@ The first class, `ExtractTemplates` takes an input SDfile and strips back molecu
 * 2 - skeleton
 * 3 - anonymous
 
-For example 
+For example, given caffeine 
 
 <img src="http://cdk.github.io/cdk/img/tutorial/sdg-ring-templates/caffeine.svg" width="30%"/>
 
-Skeleton with stubs:
+The skeleton with stubs entry is:
 
 <img src="http://cdk.github.io/cdk/img/tutorial/sdg-ring-templates/caffeine-stubs.svg" width="30%"/>
 
-Skeleton:
+The skeleton entry is:
 
 <img src="http://cdk.github.io/cdk/img/tutorial/sdg-ring-templates/caffeine-skeleton.svg" width="30%"/>
 
-Anonymous:
+The anonymous entry is:
 
 <img src="http://cdk.github.io/cdk/img/tutorial/sdg-ring-templates/caffeine-anonymous.svg" width="30%"/>
 
