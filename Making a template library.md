@@ -14,8 +14,7 @@ mvn exec:java -Dexec.mainClass="org.openscience.cdk.layout.SDfileToTemplateLibra
 
 # ExtractTemplates
 
-The first class, `ExtractTemplates` takes an input SDfile and strips back molecules to their core ring structure. Each ring extract from a molecule is stored at three levels.
-
+The first class, `ExtractTemplates` takes an input SDfile and strips back molecules to their core ring structure. Each ring extract from a molecule is stored at three levels. These fragments are similar to that described by [Bemis G and Murcko M. (1996)] (http://www.ncbi.nlm.nih.gov/pubmed/8709122) (see [`MurckoFragmenter`](http://cdk.github.io/cdk/1.5/docs/api/index.html?org/openscience/cdk/fragment/MurckoFragmenter.html)) but their usage is more similar to the templating of peeled rings described by [Clark A (2005)](http://www.chemcomp.com/journal/depictor.htm). 
 * 1 - skeleton with stubs (substituents)
 * 2 - skeleton
 * 3 - anonymous
