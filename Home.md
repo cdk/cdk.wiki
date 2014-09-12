@@ -31,6 +31,14 @@ Welcome to the CDK wiki!
  - [1.4.1](http://chem-bla-ics.blogspot.nl/2011/08/cdk-141-changes-authors-and-reviewers.html)
  - [1.4.0](http://chem-bla-ics.blogspot.nl/2011/07/cdk-140-changes-authors-and-reviewers.html)
 
-1.3.- (development)
+1.3.- (old development)
  - [1.3.12](http://chem-bla-ics.blogspot.nl/2011/06/cdk-1312-changes.html)
+ - [1.3.11](http://chem-bla-ics.blogspot.nl/2011/06/httpchem-bla-icsblogspotcom201106cdk.html)
+ - [1.3.10](http://chem-bla-ics.blogspot.nl/2011/06/cdk-1310-changes-authors-and-reviewers.html)
+ - [1.3.9](http://chem-bla-ics.blogspot.nl/2011/05/cdk-139-changes-authors-and-reviewers.html)
  - [1.3.0 - 1.3.8 Change Logs](https://github.com/cdk/cdk/wiki/1.3.x-change-logs)
+
+1.2.- (old stable)
+ - [1.2.10](http://chem-bla-ics.blogspot.nl/2011/05/cdk-1210-changes-authors-and-reviewers.html)
+ - [1.2.9](http://chem-bla-ics.blogspot.nl/2011/05/cdk-129-changes-authors-and-reviewers.html)
+ - [1.2.8](http://chem-bla-ics.blogspot.nl/2011/03/cdk-128-changes-authors-and-reviewers.html)
