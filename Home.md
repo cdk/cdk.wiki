@@ -13,6 +13,8 @@ Welcome to the CDK wiki!
 1.4.- (stable)
  - [1.4.19](http://chem-bla-ics.blogspot.nl/2013/08/cdk-1419-changes-authors-and-reviewers.html)
  - [1.4.18](http://chem-bla-ics.blogspot.nl/2013/05/cdk-1418-changes-authors-and-reviewers.html)
+ - [1.4.17](http://chem-bla-ics.blogspot.nl/2013/03/cdk-1417-changes-authors-and-reviewers.html)
+ - [1.4.16[(http://chem-bla-ics.blogspot.nl/2013/03/cdk-1416-changes-authors-and-reviewers.html)
 
 1.3.- (development)
  - [1.3.0 - 1.3.8 Change Logs](https://github.com/cdk/cdk/wiki/1.3.x-change-logs)
