@@ -60,9 +60,9 @@ Open the market place from the help menu.
 
 Find the maven integration plugin, it will be near the top of the popular tab.
 
-Once the plugin has installed restarted.
+Once the plugin has installed and the idea restarted you can import maven projects.
 
-
+_todo_ - add pictures.
 
 ## Netbeans 
 <div id="netbeans"/>
