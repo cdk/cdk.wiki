@@ -53,16 +53,26 @@ This section details how to open, build and test the CDK with several popular ID
 ## Eclipse
 <div id="eclipse"/>
 
-Maven support in Eclipse is provided by the m2e plugin - [http://eclipse.org/m2e/](http://eclipse.org/m2e/). 
-You can install the plugin using the [Market Place](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=252).
+Maven support in Eclipse is unfortunately complicated.  It was previously provided by a separate plugin - [http://eclipse.org/m2e/](http://eclipse.org/m2e/) that is now installed by default. You can check if the plugin is in installed in the [Market Place](http://marketplace.eclipse.org/marketplace-client-intro?mpc_install=252).
 
-Open the market place from the help menu.
+![](http://cdk.github.io/cdk/img/tutorial/ide/eclipse/eclipse-1.png)
 
-Find the maven integration plugin, it will be near the top of the popular tab.
+The CDK can be imported with 'File > Import > Existing Maven Project'
 
-Once the plugin has installed and the idea restarted you can import maven projects.
+![](http://cdk.github.io/cdk/img/tutorial/ide/eclipse/eclipse-2.png)
 
-_todo_ - add pictures.
+Browse the location of the CDK project in the dialog.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/eclipse/eclipse-3.png)
+
+Make sure to let the import finish (i.e. don't run in background). The project should build automatically but
+if not select 'Build All' from the menu bar. Once the project has finished there should be no errors.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/eclipse/eclipse-4.png)
+
+To test if the build worked correctly try selecting a test class and running a JUnit test.
+
+![](http://cdk.github.io/cdk/img/tutorial/ide/eclipse/eclipse-5.png)
 
 ## Netbeans 
 <div id="netbeans"/>
