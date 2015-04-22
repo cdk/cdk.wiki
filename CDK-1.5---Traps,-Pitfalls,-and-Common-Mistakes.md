@@ -1,0 +1,9 @@
+Some topics that seem to come up a lot. This page will explain how to handle with examples. 
+
+- implicit hydrogens
+- atom types
+- molfile bond order 4
+- hydrogen suppressing/adding, hydrogen layout
+- MDLReader vs MDLV2000Reader
+- SMILES general vs unique
+- layout vs rendering
