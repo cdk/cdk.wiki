@@ -8,3 +8,7 @@ Some topics that seem to come up a lot. This page will explain how to handle wit
 - SMILES general vs unique
 - layout vs rendering
 - Stereo in Molfile (gen2d)
+- DefaultChemObjectBuilder/SilentChemObjectBuilder
+- Object reuse (IFingerprinter)
+- IteratingSDFReader vs Lazy MDLV2000Reader
+- Interfaces?
