@@ -12,3 +12,4 @@ Some topics that seem to come up a lot. This page will explain how to handle wit
 - Object reuse (IFingerprinter)
 - IteratingSDFReader vs Lazy MDLV2000Reader
 - Interfaces?
+- SDG templates
