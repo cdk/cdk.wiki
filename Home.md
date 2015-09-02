@@ -2,6 +2,7 @@ Welcome to the CDK wiki!
 
 # Release Notes
 1.5.- (development)
+ - [1.5.11](https://github.com/cdk/cdk/wiki/1.5.11-Release-Notes)
  - [1.5.10](https://github.com/cdk/cdk/wiki/1.5.10-Release-Notes)
  - [1.5.9](https://github.com/cdk/cdk/wiki/1.5.9-Release-Notes)
  - [1.5.8](https://github.com/cdk/cdk/wiki/1.5.8-Release-Notes)
