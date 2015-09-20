@@ -15,7 +15,7 @@ dptgen.withSize(200, 250)              // px (raster) or mm (vector)
       .withMolTitle()
       .withTitleColor(Color.DARK_GRAY) // annotations are red by default
       .depict(mol)
-      .writeTo("~/caffeine.png");      // svg/pdf preferred but change size (20cmx25cm)
+      .writeTo("~/caffeine.png");      // svg preferred but will (20cmx25cm)
 ```
 
 #### Highlight a substructure
