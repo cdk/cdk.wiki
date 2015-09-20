@@ -11,11 +11,11 @@ IAtomContainer mol = smipar.parseSmiles("CN1C=NC2=C1C(=O)N(C(=O)N2C)C caffeine")
 mol.setProperty(CDKConstants.TITLE, "caffeine"); // title already set from input!
 
 DepictionGenerator dptgen = new DepictionGenerator();
-dptgen.withSize(200, 250)               // px (raster) or mm (vector)
+dptgen.withSize(200, 250)              // px (raster) or mm (vector)
       .withMolTitle()
       .withTitleColor(Color.DARK_GRAY) // annotations are red by default
       .depict(mol)
-      .writeTo("~/caffeine.png");
+      .writeTo("~/caffeine.png");      // svg/pdf nicer but change the size 20cm x 25cm is huge!
 ```
 
 #### Highlight a substructure
