@@ -1,5 +1,5 @@
 
-#### Depict an molecule
+#### Depict a molecule
 
 ![caffeine](http://vignette1.wikia.nocookie.net/ctr/images/5/56/Caffeine.png/revision/latest?cb=20150920110647)
 
