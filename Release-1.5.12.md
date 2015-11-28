@@ -1,3 +1,11 @@
+# Features
+
+- Faster atom types
+- CTab V3000 writing
+- CTab Sgroups
+- Depiction API
+- Improved 2D layout 
+
 # Authors
 
 ```
