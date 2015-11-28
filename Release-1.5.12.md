@@ -1,4 +1,4 @@
-# Features
+# Key Features
 
 - Faster atom types
 - CTab V3000 writing
