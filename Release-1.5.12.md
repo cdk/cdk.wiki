@@ -8,9 +8,9 @@
 # Test Status
 
 ```
-     0 Error
-     0 Fail
-21,382 Passed
+21,382 Tests (+90)
+     0 Error  (+0)
+     0 Fail   (-7)
 ```
 
 # Full Change Log
