@@ -56,6 +56,8 @@ header.put(FpsInput.HeaderNumBits, "1024");
 
 ### Encoding Features
 
+
+
 ```java
 FpEncoder encoder = new FpEncoder(mol);
 
