@@ -54,10 +54,24 @@ header.put(FpsInput.HeaderSoftware, "CDK");
 header.put(FpsInput.HeaderNumBits, "1024");
 ```
 
-### Indexing
+### Encoding Features
+
+```java
+FpEncoder encoder = new FpEncoder(mol);
+
+IAtomContainer mol;
+BinaryFp       fp = new BinaryFp(1024);
+
+encoder.encodePath(fp.splice(0,   256));
+encoder.encodeTree(fp.splice(256, 512));
+encoder.encodeRing(fp.splice(512, 756));
+encoder.encodeCirc(fp.splice(756, 1024));
+```
+### Similarity Index
 
 ```java
 FpSimIdx idx = ...;
+BinaryFp qry = new BinaryFp(1024);
 
 
 ```
