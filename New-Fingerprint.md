@@ -5,7 +5,7 @@ Improved API for the representation, storage, scoring, and indexing of fingerpri
 
 ### FPS IO
 
-Fingerprints can be read and written to the [FPS format](chemfp.com/features/#fps-format).
+Fingerprints can be read and written to the [FPS format](chemfp.com/features/#fps-format). The format encodes binary fingerprints as hexadecimal and includes a title suffixed by a tab.
 
 ```txt
 #FPS1
