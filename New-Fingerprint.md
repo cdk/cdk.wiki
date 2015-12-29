@@ -36,16 +36,24 @@ try (FpsInput  in  = new FpsInput("input.fps");
 }
 ```
 
-The FPS header is read/written as a map.
+The FPS header contains key value pairs, the following constants can be use to set the values.
+
+* FpsInput.HeaderNumBits
+* FpsInput.HeaderAromaticity
+* FpsInput.HeaderType
+* FpsInput.HeaderDate
+* FpsInput.HeaderSoftware
+* FpsInput.HeaderSource
+
+Example of creating a header.
 
 ```java
-FpsInput.HeaderKey.NumBits
-FpsInput.HeaderKey.Aromaticity
-FpsInput.HeaderKey.Type
-FpsInput.HeaderKey.Date
-FpsInput.HeaderKey.Software
-FpsInput.HeaderKey.Source
-``` 
+Map<String,String> header = new LinkedHashMap<>();
+header.put(FpsInput.HeaderSource, "chembl_20.smi");
+header.put(FpsInput.HeaderSoftware, "CDK");
+header.put(FpsInput.HeaderNumBits, "1024");
+```
+
 ### Indexing
 
 ```java
