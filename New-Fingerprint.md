@@ -18,3 +18,12 @@ try (FpsInput  in  = new FpsInput("chembl_20.fps");
   }
 }
 ```
+
+### Indexing
+
+```java
+FpSimIdx idx = ...;
+
+
+```
+
