@@ -5,11 +5,28 @@ Improved API for the representation, storage, scoring, and indexing of fingerpri
 
 ### FPS IO
 
+Fingerprints can be read and written to the [FPS format](chemfp.com/features/#fps-format).
+
+```txt
+#FPS1
+#num_bits=256
+#software=RDKit/2009Q3_1
+#type=RDKit-Fingerprint/1 minPath=1 maxPath=7 fpSize=256 nBitsPerHash=4 useHs=True
+#source=/Users/dalke/databases/Compound_00000001_00025000.sdf.gz
+#date=2010-01-27T02:22:26
+fffeffbfb7fffedff7beefdbddf7ffffabff76cf6df7fcf6f7fffebf7d7ffd6f        1
+fffeffbfb7fffedff7beefdbddf7ffffabff76cf6df7fcf6f7fffebf7d7ffd6f        2
+ffffbfdfffffffffbfeffffffffffffffffffffffff77efffffffebfffffffef        3
+00c02010002610000080800041100002084000440d100000c055048801224400        4
+```
+
+FPS round trip.
+
 ```java
-try (FpsInput  in  = new FpsInput("chembl_20.fps");
-     FpsOutput out = new FpsOutput("chembl_20.fps.2")) {
+try (FpsInput  in  = new FpsInput("input.fps");
+     FpsOutput out = new FpsOutput("output.fps")) {
   
-  out.writeHeader(in.getHeader());
+  out.writeHeader(in.getHeader()); // copy header
   
   Fp fp = new BinaryFp(in.getFpLen());
 
