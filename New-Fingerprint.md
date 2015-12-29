@@ -2,6 +2,7 @@
 
 Improved API for the representation, storage, scoring, and indexing of fingerprints.
 
+### Fingerprint Representation
 
 ### FPS IO
 
@@ -56,18 +57,16 @@ header.put(FpsInput.HeaderNumBits, "1024");
 
 ### Encoding Features
 
-
-
 ```java
 FpEncoder encoder = new FpEncoder(mol);
 
 IAtomContainer mol;
 BinaryFp       fp = new BinaryFp(1024);
 
-encoder.encodePath(fp.splice(0,   256));
-encoder.encodeTree(fp.splice(256, 512));
-encoder.encodeRing(fp.splice(512, 756));
-encoder.encodeCirc(fp.splice(756, 1024));
+encoder.encodePath(fp, lo, hi, atype, btype);
+encoder.encodeTree(fp, lo, hi, atype, btype);
+encoder.encodeRing(fp, lo, hi, atype, btype);
+encoder.encodeCirc(fp, lo, hi, atype, btype);
 ```
 ### Similarity Index
 
