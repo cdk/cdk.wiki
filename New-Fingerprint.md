@@ -5,7 +5,7 @@ Improved API for the representation, storage, scoring, and indexing of fingerpri
 
 ### FPS IO
 
-Fingerprints can be read and written to the [FPS format](chemfp.com/features/#fps-format). The format encodes binary fingerprints as hexadecimal and includes a title suffixed by a tab.
+Fingerprints can be read and written to the [FPS format](chemfp.com/features/#fps-format). The format encodes binary fingerprints in base 16 (hexadecimal) and includes a title suffixed by a tab.
 
 ```txt
 #FPS1
@@ -20,7 +20,7 @@ ffffbfdfffffffffbfeffffffffffffffffffffffff77efffffffebfffffffef        3
 00c02010002610000080800041100002084000440d100000c055048801224400        4
 ```
 
-FPS round trip.
+FPS round tripping.
 
 ```java
 try (FpsInput  in  = new FpsInput("input.fps");
@@ -36,6 +36,16 @@ try (FpsInput  in  = new FpsInput("input.fps");
 }
 ```
 
+The FPS header is read/written as a map.
+
+```java
+FpsInput.HeaderKey.NumBits
+FpsInput.HeaderKey.Aromaticity
+FpsInput.HeaderKey.Type
+FpsInput.HeaderKey.Date
+FpsInput.HeaderKey.Software
+FpsInput.HeaderKey.Source
+``` 
 ### Indexing
 
 ```java
