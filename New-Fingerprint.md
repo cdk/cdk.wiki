@@ -2,9 +2,24 @@
 
 Improved API for the representation, storage, scoring, and indexing of fingerprints.
 
+#### Primary Goals
+
+  * Unified abstraction for representing both binary and frequency fingerprints
+  * Read/Write FPS format
+  * Efficient index implementation(s)
+    - [Baldi MMap](http://efficientbits.blogspot.co.uk/2014/12/memory-mapped-fingerprint-index-part-ii.html)
+  * Feature efficient encoding utilities allow hashing of selected why atom/bond type info from different features:
+    - Path
+    - Radial (Circ)
+    - Tree
+    - Ring
+    This will allow users to combined/build their own implementations
+ * Versioned Fingerprinters
+   
+
 ### Fingerprint Representation
 
-### Read/Write FPS format
+### Fingerprint storage
 
 Fingerprints can be read and written to the [FPS format](chemfp.com/features/#fps-format). The format encodes binary fingerprints in base 16 (hexadecimal) and includes a title suffixed by a tab.
 
