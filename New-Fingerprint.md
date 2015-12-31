@@ -8,12 +8,11 @@ Improved API for the representation, storage, scoring, and indexing of fingerpri
   * Read/Write FPS format
   * Efficient index implementation(s)
     - [Baldi MMap](http://efficientbits.blogspot.co.uk/2014/12/memory-mapped-fingerprint-index-part-ii.html)
-  * Feature efficient encoding utilities allow hashing of selected why atom/bond type info from different features:
+  * Feature efficient encoding utilities allow hashing of selected why atom/bond type info from different features. This will allow users to combined/build their own implementations. Features include:
     - Path
     - Radial (Circ)
     - Tree
     - Ring
-    This will allow users to combined/build their own implementations
  * Versioned Fingerprinters
    
 
