@@ -11,7 +11,7 @@ Some topics that seem to come up a lot. This page will explain how to handle wit
 - DefaultChemObjectBuilder/SilentChemObjectBuilder
 - Object reuse (IFingerprinter)
 - IteratingSDFReader vs Lazy MDLV2000Reader
-- [Interfaces]()
+- [Interfaces](https://github.com/cdk/cdk/wiki/CDK-1.5---Traps,-Pitfalls,-and-Common-Mistakes#interfaces)
 - SDG templates
 
 # Interfaces
