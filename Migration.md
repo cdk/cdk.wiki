@@ -70,6 +70,42 @@ setUseAromaticityFlag(true) method for this, but you can now use instead:
     smiles = generator.createSMILES(mol)
     println "$smiles"
 
+## IFingerprinter
+
+The IFingerprinter API was changed to accomodate for two types of
+fingerprints: the bit fingerprint, outlined by the IBitFingerprint interfaces,
+and the count fingerprint, defined in the ICountFingerprint interface. The
+IFingerprinter interface now defines getRawFingerprint(IAtomContainer),
+getCountFingerprint(IAtomContainer), and getBitFingerprint(IAtomContainer).
+These methods returns various kind of fingerprints. For example,
+getRawFingerprint(IAtomContainer) returns a Map with Strings representing
+the various parts of the fingerprint as well as the matching count, and it is
+this map that is used as input to the getCountFingerprint(IAtomContainer)
+method, which returns this information as a ICountFingerprint implementation.
+ If the count for each bit is not important, the getBitFinger-
+print(IAtomContainer) method can be used, which returns a
+IBitSetFingerprint implementation.
+Because the previous Fingerprinter interface did not include the counting
+of how often a bit was set, implementing the new getRawFingerprint(IAtomContainer)
+method will likely take some effort, but the other
+two methods can in many cases just wrap other methods in the class, as
+shown in this example code:
+
+    public ICountFingerprint getCountFingerprint(
+        IAtomContainer molecule
+    ) throws CDKException {
+        return new IntArrayCountFingerprint(
+            getRawFingerprint(molecule)
+        );
+    }
+    public IBitFingerprint getBitFingerprint(
+        IAtomContainer molecule
+    ) throws CDKException {
+        return new BitSetFingerprint(
+            getFingerprint(molecule)
+        );
+    }
+
 # CDK 1.2 to CDK 1.4
 
 ## IChemObjectBuilder
