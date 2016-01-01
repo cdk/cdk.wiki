@@ -65,6 +65,32 @@ CDK 1.4 code
       builder.newInstance(IAtom.class, "C")
     );
 
+## Iterating readers
+
+Up to CDK 1.4.7 the IIteratingChemObjectReader implementations had
+a next() method that returned a IChemObject class. Depending on the
+file format, this could be a IChemModel or an IAtomContainer. The
+interface now uses generics, however, and the next() method now returns
+an IAtomContainer or IChemModel, making casting in the user code
+obsolete.
+
+## Implicit hydrogens
+
+A second API change lies deep in the IAtom interface. To reflect more ac-
+curately the meaning of the method, the IAtomType.getHydrogenCount()
+has been renamed to IAtomType.getImplicitHydrogenCount(), and likewise
+the setter methods. The 1.2 code:
+
+    carbon.setHydrogenCount(4);
+
+has to be updated to:
+
+    carbon.setImplicitHydrogenCount(4);
+
+In both versions the count reflected the number of implicit hydrogens. The
+getHydrogenCount() suggested, however, to return the number of all hydrogens 
+attached to that atom, that is, the sum of implicit and explicit hydrogens.
+
 # CDK 1.0 to CDK 1.2
 
 ## MFAnalyser
