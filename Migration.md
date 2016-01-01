@@ -9,6 +9,19 @@ The advantage of the builders in the CDK is that code can be independent of data
 * DescriptorEngine
 * SMARTSQueryTool
 
+## Replaced classes
+
+The following list shows new classes to be used instead of their old classes.
+
+* TestMoleculeFactory replaces MoleculeFactory
+* GeometryUtil replaces GeometryTools
+
+## Class renames
+
+A few classes have been renamed:
+
+* IteratingMDLReader is now called IteratingSDFReader
+
 ## Isotopes
 
 A major CDK API change happened around the IsotopeFactory. Previously, this class was used to get isotope information, which it gets from an configurable XML file. This functionality is now available from the XMLIsotopeFactory class. However, to improve the speed of getting basic isotope information as well as to reduce the size of the core modules, CDK 1.6 introduces a Isotopes class, which contains information extracted from the XML file, but is available as a pure Java class. The APIs for getting isotope information is mostly the same, but the instantiation is much simpler, and also no longer requires an IChemObjectBuilder (in Groovy):
