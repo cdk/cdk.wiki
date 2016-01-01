@@ -16,6 +16,13 @@ The following list shows new classes to be used instead of their old classes.
 * TestMoleculeFactory replaces MoleculeFactory
 * GeometryUtil replaces GeometryTools
 
+## Replaced classes / interfaces
+
+The following list shows classes/interfaces have been removed without replacement.
+
+* IMolecule and its implementations (use IAtomContainer)
+* NoNotificationChemObjectBuilder (use one of the other builders, like SilentChemObjectBuilder)
+
 ## Class renames
 
 A few classes have been renamed:
