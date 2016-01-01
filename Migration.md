@@ -64,3 +64,10 @@ CDK 1.4 code
     molecule.addAtom(
       builder.newInstance(IAtom.class, "C")
     );
+
+# CDK 1.0 to CDK 1.2
+
+## MFAnalyser
+
+Version 1.2 removed the MFAnalyser class in favor of a more elaborate
+framework to handle molecular formulas.
