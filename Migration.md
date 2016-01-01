@@ -12,6 +12,7 @@ The advantage of the builders in the CDK is that code can be independent of data
 
 * DescriptorEngine
 * SMARTSQueryTool
+* ModelBuilder3D
 
 ## Replaced classes
 
@@ -27,11 +28,12 @@ The following list shows classes/interfaces have been removed without replacemen
 * IMolecule and its implementations (use IAtomContainer)
 * NoNotificationChemObjectBuilder (use one of the other builders, like SilentChemObjectBuilder)
 
-## Class renames
+## Class and method renames
 
 A few classes have been renamed:
 
 * IteratingMDLReader is now called IteratingSDFReader
+* CDKAtomTypeMatcher.findMatchingAtomType() is now called .findMatchingAtomTypes()
 
 ## Isotopes
 
@@ -44,6 +46,29 @@ A major CDK API change happened around the IsotopeFactory. Previously, this clas
     for (atomicNumber in 1..uranium) {
       element = isofac.getElement(atomicNumber)
     }
+
+## SMILESGenerator
+
+The SMILES stack is replaced in this CDK version. This introduces a
+few API changes, outlined here. The new code base is much faster and
+more functional that what the CDK had before. Below are typical new
+SmilesGenerator API usage.
+
+Generating unique SMILES is done slightly differently, but elegantly:
+
+    generator = SmilesGenerator.unique()
+    smiles = generator.createSMILES(mol)
+    println "$smiles"
+
+Because SMILES with lower case element symbols reflecting aromaticity
+has less explicit information, it is not my suggestion to use. Still, I
+know that some of you are keen on using it, for various sometimes logical
+reasons, so here goes. Previously, you would use the
+setUseAromaticityFlag(true) method for this, but you can now use instead:
+
+    generator = SmilesGenerator.generic().aromatic()
+    smiles = generator.createSMILES(mol)
+    println "$smiles"
 
 # CDK 1.2 to CDK 1.4
 
