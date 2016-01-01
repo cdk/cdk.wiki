@@ -11,5 +11,9 @@ Some topics that seem to come up a lot. This page will explain how to handle wit
 - DefaultChemObjectBuilder/SilentChemObjectBuilder
 - Object reuse (IFingerprinter)
 - IteratingSDFReader vs Lazy MDLV2000Reader
-- Interfaces?
+- [Interfaces]()
 - SDG templates
+
+# Interfaces
+
+Whenever possible, use the IChemObject interfaces instead of implementations thereof: use IAtom instead of Atom, etc.
