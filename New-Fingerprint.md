@@ -6,13 +6,14 @@ Improved API for the representation, storage, scoring, and indexing of fingerpri
 
 * Unified abstraction for representing both binary and frequency fingerprints
 * Read/Write FPS format
-* Efficient index implementation(s) allow users to build an index an search for a small datasets (<2GB: ~15 mil 1024 bit FPs).
+* Efficient index implementation(s) allow users to build an index and search for a small datasets (<2GB: ~15 mil 1024 bit FPs).
      - [Baldi MMap](http://efficientbits.blogspot.co.uk/2014/12/memory-mapped-fingerprint-index-part-ii.html)
-* Feature efficient encoding utilities allow hashing of selected why atom/bond type info from different features. This will allow users to combined/build their own implementations. Features include:
+* Efficient 'feature encoding' utilities allow hashing of selected atom/bond type info from different features. This will allow users to combined/build their own implementations whilst simplifying the defaults. Examples of features include:
      - Path
      - Radial
      - Tree
      - Ring
+
 
 #### Minor Goals
 
