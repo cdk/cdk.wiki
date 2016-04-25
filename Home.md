@@ -4,6 +4,7 @@ Besides the index of release notes below, there is also information about [build
 
 # Release Notes
 1.5.- (development)
+ - [1.5.13](https://github.com/cdk/cdk/wiki/1.5.13-Release-Notes)
  - [1.5.12](https://github.com/cdk/cdk/wiki/1.5.12-Release-Notes)
  - [1.5.11](https://github.com/cdk/cdk/wiki/1.5.11-Release-Notes)
  - [1.5.10](https://github.com/cdk/cdk/wiki/1.5.10-Release-Notes)
