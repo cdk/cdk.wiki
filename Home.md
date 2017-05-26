@@ -3,7 +3,10 @@ Welcome to the CDK wiki!
 Besides the index of release notes below, there is also information about [building the CDK](https://github.com/cdk/cdk/wiki/Building-CDK), [migration to a more recent CDK version](https://github.com/cdk/cdk/wiki/Migration), and the yet empty [CDK 1.5 traps, pitfalls, and common mistakes](https://github.com/cdk/cdk/wiki/CDK-1.5---Traps,-Pitfalls,-and-Common-Mistakes).
 
 # Release Notes
-1.5.- (development)  
+v2
+  - [2.0](https://github.com/cdk/cdk/wiki/2.0-Release-Notes)
+
+v1.5
  - [1.5.14](https://github.com/cdk/cdk/wiki/1.5.14-Release-Notes)
  - [1.5.13](https://github.com/cdk/cdk/wiki/1.5.13-Release-Notes)
  - [1.5.12](https://github.com/cdk/cdk/wiki/1.5.12-Release-Notes)
@@ -18,7 +21,7 @@ Besides the index of release notes below, there is also information about [build
  - [1.5.3](https://github.com/cdk/cdk/wiki/1.5.3-release-notes)
  - [1.5.2](https://github.com/cdk/cdk/wiki/1.5.2-release-notes)
 
-1.4.- (stable)
+v1.4
  - [1.4.19](http://chem-bla-ics.blogspot.nl/2013/08/cdk-1419-changes-authors-and-reviewers.html)
  - [1.4.18](http://chem-bla-ics.blogspot.nl/2013/05/cdk-1418-changes-authors-and-reviewers.html)
  - [1.4.17](http://chem-bla-ics.blogspot.nl/2013/03/cdk-1417-changes-authors-and-reviewers.html)
