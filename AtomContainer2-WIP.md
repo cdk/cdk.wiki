@@ -6,6 +6,7 @@
 * Deref custom atom implementations
 * Avoid cloning
 * Avoid mixing implementations
+* Add atoms before bonds
 
 # Activating
 
