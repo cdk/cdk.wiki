@@ -1,9 +1,23 @@
 
+# Gotchas
+
+* Use interfaces rather than concrete types
+* Use object and not reference equality for atoms and bonds - ``if (atom.equals(other))`` not ``if (atom == other)``
+* Deref custom atom implementations
+* Avoid cloning
+* Avoid mixing implementations
+
 # Activating
-``CdkUseLegacyAtomContainer``
+
+The new implementation can be (de)activated with the environment/system variable ``CdkUseLegacyAtomContainer``. To start with the value with be true for backwards compatible and then switch to false.
+
+Default values currently schedule:
+* 2.1 ``CdkUseLegacyAtomContainer=1``
+* 2.2 ``CdkUseLegacyAtomContainer=0``
+* 2.x ...
+* 3.x (original AtomContainer removed)
 
 # Performance tips
-
 
 ```java
 IChemObject builder = SilentChemObjectBuilder.getInstance();
