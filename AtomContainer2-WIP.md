@@ -7,6 +7,7 @@
 * Avoid cloning
 * Avoid mixing implementations
 * Add atoms before bonds
+* Modifying original bonds after adding to a container
 
 # Activating
 
