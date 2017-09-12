@@ -38,17 +38,19 @@ private static int[] MorganNumbers(IAtomContainer mol) {
 }
 ```
 
-# Performance Improvements
+# Benchmark
 
-| Measure             | AtomContainer | AtomContainer2 | Improvement | AtomContainer Per Min | AtomContainer2 Per Min | 
-|---------------------|---------------|----------------|-------------|-----------------------|------------------------| 
-| SmilesParse         | 11.005        | 12.185         | 0.90        | 9,416,331             | 8,504,450              | 
-| GraphUtil           | 20.625        | 19.95          | 1.03        | 5,024,326             | 5,194,322              | 
-| AssignAtomType      | 16.35         | 16.63          | 0.98        | 6,338,026             | 6,231,312              | 
-| Gen2DLayout         | 881.2         | 820.055        | 1.07        | 117,597               | 126,366                | 
-| PathFingerprint     | 16.68         | 17.63          | 0.95        | 6,212,633             | 5,877,863              | 
-| ConnectedComponents | 28.395        | 13.82          | 2.05        | 3,649,471             | 7,498,315              | 
-| MorganNumbers       | 1183.985      | 65.16          | 18.17       | 87,524                | 1,590,343              | 
+Mol per min (measured on ChEMBL 23) from SMILES 
+
+| Measure             | Improvement | AtomContainer | AtomContainer2 | 
+|---------------------|-------------|---------------|----------------| 
+| SmilesParse         | 0.90        | 9,416,331     | 8,504,450      | 
+| GraphUtil           | 1.03        | 5,024,326     | 5,194,322      | 
+| AssignAtomType      | 0.98        | 6,338,026     | 6,231,312      | 
+| Gen2DLayout         | 1.07        | 117,597       | 126,366        | 
+| PathFingerprint     | 0.95        | 6,212,633     | 5,877,863      | 
+| ConnectedComponents | 2.05        | 3,649,471     | 7,498,315      | 
+| MorganNumbers       | 18.17       | 87,524        | 1,590,343      | 
 
 # Gotchas
 
