@@ -1,4 +1,55 @@
 
+```java
+private static void TraversePart(int[] parts, int part, IAtom atom,
+                                 IAtomContainer mol) {
+    parts[mol.indexOf(atom)] = part;
+    for (IBond bond : mol.getConnectedBondsList(atom)) {
+        IAtom other = bond.getOther(atom);
+        if (parts[mol.indexOf(other)] == 0)
+            TraversePart(parts, part, other, mol);
+    }
+}
+
+private static int ConnectedComponents(int[] parts, IAtomContainer mol) {
+    int numParts = 0;
+    for (IAtom atom : mol.atoms()) {
+        if (parts[mol.indexOf(atom)] == 0)
+            TraversePart(parts, ++numParts, atom, mol);
+    }
+    return numParts;
+}
+```
+```java
+private static int[] MorganNumbers(IAtomContainer mol) {
+    int[] prev = new int[mol.getAtomCount()];
+    int[] next = new int[mol.getAtomCount()];
+    for (int i = 0; i < mol.getAtomCount(); i++)
+        prev[i] = mol.getAtom(i).getAtomicNumber();
+    for (int i = 0; i < mol.getAtomCount(); i++) {
+        for (int j = 0; j < mol.getAtomCount(); j++) {
+            IAtom atom = mol.getAtom(j);
+            for (IBond bond : mol.getConnectedBondsList(atom))
+                next[j] += prev[mol.indexOf(bond.getOther(atom))];
+        }
+        System.arraycopy(next, 0, prev, 0, prev.length);
+        Arrays.fill(next, 0);
+    }
+    return prev;
+}
+```
+
+# Performance Improvements
+
+| Measure             | AtomContainer | AtomContainer2 | Improvement | AtomContainer Per Min | AtomContainer2 Per Min | 
+|---------------------|---------------|----------------|-------------|-----------------------|------------------------| 
+| SmilesParse         | 11.005        | 12.185         | 0.90        | 9,416,331             | 8,504,450              | 
+| GraphUtil           | 20.625        | 19.95          | 1.03        | 5,024,326             | 5,194,322              | 
+| AssignAtomType      | 16.35         | 16.63          | 0.98        | 6,338,026             | 6,231,312              | 
+| Gen2DLayout         | 881.2         | 820.055        | 1.07        | 117,597               | 126,366                | 
+| PathFingerprint     | 16.68         | 17.63          | 0.95        | 6,212,633             | 5,877,863              | 
+| ConnectedComponents | 28.395        | 13.82          | 2.05        | 3,649,471             | 7,498,315              | 
+| MorganNumbers       | 1183.985      | 65.16          | 18.17       | 87,524                | 1,590,343              | 
+
 # Gotchas
 
 * Use interfaces rather than concrete types
