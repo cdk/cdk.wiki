@@ -1,3 +1,38 @@
+# AtomContaner2
+
+CDK v2.1 brings in a large functional change to it's core molecule representation. The primary interface for handling connection tables is still ``IAtomContainer`` however a new implementation has been added that provides the following useful methods.
+
+## ``atom.getIndex()`` and ``bond.getIndex()``
+
+Atoms and bonds now know their index in their 'parent' atom container and can be access in *O(1)* time.
+
+```java
+IAtomContainer mol = ...;
+int aidx = mol.getAtom(0).getIndex();
+int bidx = mol.getBond(0).getIndex();
+```
+
+## ``atom.bonds()`` and ``atom.getBondCount()``
+
+Each atom knows and tracks it's adjacency information, providing again O(1) access to the bond count and an iterator to the connected bonds. In previous versions access the connected bonds via ``mol.getConnectedBondList(atom)`` did an O(N) scan over the entire bond list.
+
+```java
+IAtomContainer mol = ...;
+IAtom atom = mol.getAtom(0);
+int   deg = atom.getBondCount();
+for (IBond bond : atom.bonds()) {
+  IAtom nbr = bond.getOther(atom): 
+}
+```
+
+## ``atom.getContainer()`` and ``bond.getContainer()``
+
+Atoms and bonds of course can now provide the the ``IAtomContainer`` they are associated with.
+
+## Activation
+
+The ``AtomContainer2`` can be activated by setting the environment or system property ``CdkUseLegacyAtomContainer=0``. Currently the default value is ``1`` and the traditional 
+
 
 ```java
 private static void TraversePart(int[] parts, int part, IAtom atom,
