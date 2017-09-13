@@ -1,7 +1,7 @@
 # AtomContainer2
 
 CDK v2.1 brings in a large functional change to it's core molecule representation. The primary interface for handling connection tables is still ``IAtomContainer`` however a new implementation has been added that provides useful methods for
-writing efficient algorithms.
+writing efficient algorithms. These methods are also used within ``IAtomContainer`` to speed up current operations.
 
 ### ``atom.getIndex()`` and ``bond.getIndex()``
 
@@ -80,8 +80,39 @@ Default values currently schedule:
 * 2.x ...
 * 3.0 (original AtomContainer removed)
 
-## Benchmark
+# Benchmark
 
+Throughput in mol per min (measured on ChEMBL 23). The AtomContainer2 has a slight trade off in write (i.e. creation from SMILES) performance for an improvement in read performance (i.e. accessing connection info of the structure). The modest gains for existing operations are because many have been previously optimised with foreknowledge of where the slow parts are. This often involved transforming the ``IAtomContainer`` into a ``int[][]`` graph which is also benchmarked but no longer needed (indicated by '*').
+
+The largest gains are seen for ``ConnectedComponents`` and ``MorganNumbers`` these are the true use-case where i have written the algorithms using the existing IAtomContainer API without prior knowledge about the implementation (more explanation [here](http://efficientbits.blogspot.co.uk/2017/04/cdk-atomcontainers-are-slow-lets-fix.html)). Through only changing the flag ``CdkUseLegacyAtomContainer`` at 10x-22x speed up can be achieved. To put this in perspective running the ``MorganNumbers`` over ChEMBL 23 SMILES goes from taking ~20 min to taking just over 1 min.
+
+| Measure             | Improvement | AtomContainer | AtomContainer2 | 
+|---------------------|-------------|---------------|----------------| 
+| SmilesParse         | 0.90        | 9,416,331     | 8,504,450      | 
+| GraphUtil           | 1.24        | 10,772,008    | 13,345,360*    | 
+| AssignAtomTypes     | 1.2         | 19,387,600    | 23,313,098     | 
+| Gen2DLayout         | 1.08	    | 119,084	    | 128,272        |
+| PathFingerprint     | 1.04	    | 18,260,215    | 19,031,537     |
+| ConnectedComponents | 10.64	    | 5,958,983	    | 63,380,257     |
+| MorganNumbers       | 22.14	    | 88,345	    | 1,956,144      |
+
+* GraphUtil - note this is now redundant for ``AtomContainer2``
+```java
+int[][] g = GraphUitl.toAdjList(mol, new EdgeToBondMap());
+```
+* AssignAtomTypes
+```java
+AtomContainerManipulator.percieveAtomTypesAndConfigureAtoms(mol)
+```
+* Gen2DLayout - modest improvement as most of the algorithms are pre-converted to GraphUtil adjacency list
+```java
+new StructureDiagramGenerator().generateDiagram(mol);
+```
+* PathFingerprint - modest improvement as most of the algorithms are pre-converted to GraphUtil adjacency list
+```java
+new Fingerprint().getBitFingerprint(mol);
+```
+* ConnectedComponents
 ```java
 private static void TraversePart(int[] parts, int part, IAtom atom,
                                  IAtomContainer mol) {
@@ -102,6 +133,7 @@ private static int ConnectedComponents(int[] parts, IAtomContainer mol) {
     return numParts;
 }
 ```
+* MorganNumbers
 ```java
 private static int[] MorganNumbers(IAtomContainer mol) {
     int[] prev = new int[mol.getAtomCount()];
@@ -120,20 +152,6 @@ private static int[] MorganNumbers(IAtomContainer mol) {
     return prev;
 }
 ```
-
-# Benchmark
-
-Mol per min (measured on ChEMBL 23) from SMILES 
-
-| Measure             | Improvement | AtomContainer | AtomContainer2 | 
-|---------------------|-------------|---------------|----------------| 
-| SmilesParse         | 0.90        | 9,416,331     | 8,504,450      | 
-| GraphUtil           | 1.03        | 5,024,326     | 5,194,322      | 
-| AssignAtomType      | 0.98        | 6,338,026     | 6,231,312      | 
-| Gen2DLayout         | 1.07        | 117,597       | 126,366        | 
-| PathFingerprint     | 0.95        | 6,212,633     | 5,877,863      | 
-| ConnectedComponents | 2.05        | 3,649,471     | 7,498,315      | 
-| MorganNumbers       | 18.17       | 87,524        | 1,590,343      | 
 
 # Gotchas
 
