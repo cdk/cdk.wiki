@@ -1,4 +1,4 @@
-Welcome to the CDK wiki!
+Contents
 
  * [Version History](#version-history)
 
