@@ -128,6 +128,14 @@ new StructureDiagramGenerator().generateDiagram(mol);
 ```java
 new Fingerprint().getBitFingerprint(mol);
 ```
+* SpanningTree
+```java
+new SpanningTree(mol).getCyclicFragmentsContainer();
+```
+* RingFinder
+```java
+Cycles.markRingAtomsAndBonds(mol);
+```
 * ConnectedComponents
 ```java
 private static void TraversePart(int[] parts, int part, IAtom atom,
@@ -168,14 +176,7 @@ private static int[] MorganNumbers(IAtomContainer mol) {
     return prev;
 }
 ```
-* RingFinder
-```java
-Cycles.markRingAtomsAndBonds(mol);
-```
-* SpanningTree
-```java
-new SpanningTree(mol).getCyclicFragmentsContainer();
-```
+
 
 # Gotchas
 
