@@ -191,6 +191,5 @@ mol.addBond(b); // O(1) insertion
 # To test
 
 bond.setAtom
-mol.addAtom should check if it's already present
 cloneable
 atom.setInRing
