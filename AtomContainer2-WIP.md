@@ -1,10 +1,11 @@
-# AtomContaner2
+# AtomContainer2
 
-CDK v2.1 brings in a large functional change to it's core molecule representation. The primary interface for handling connection tables is still ``IAtomContainer`` however a new implementation has been added that provides the following useful methods.
+CDK v2.1 brings in a large functional change to it's core molecule representation. The primary interface for handling connection tables is still ``IAtomContainer`` however a new implementation has been added that provides useful methods for
+writing efficient algorithms.
 
-## ``atom.getIndex()`` and ``bond.getIndex()``
+### ``atom.getIndex()`` and ``bond.getIndex()``
 
-Atoms and bonds now know their index in their 'parent' atom container and can be access in *O(1)* time.
+Atoms and bonds now know their index in the 'parent' atom container and can be access in *O(1)* time.
 
 ```java
 IAtomContainer mol = ...;
@@ -12,7 +13,7 @@ int aidx = mol.getAtom(0).getIndex();
 int bidx = mol.getBond(0).getIndex();
 ```
 
-## ``atom.bonds()`` and ``atom.getBondCount()``
+### ``atom.bonds()`` and ``atom.getBondCount()``
 
 Each atom knows and tracks it's adjacency information, providing again O(1) access to the bond count and an iterator to the connected bonds. In previous versions access the connected bonds via ``mol.getConnectedBondList(atom)`` did an O(N) scan over the entire bond list.
 
@@ -25,9 +26,37 @@ for (IBond bond : atom.bonds()) {
 }
 ```
 
-## ``atom.getContainer()`` and ``bond.getContainer()``
+### ``atom.getContainer()`` and ``bond.getContainer()``
 
-Atoms and bonds of course can now provide the the ``IAtomContainer`` they are associated with.
+Atoms and bonds also contain a reference to the container they belong.
+
+## Reusing atoms/bonds in multiple containers
+
+A challenge in the CDK API is that atoms and bonds can appear in multiple containers. This is still the case with the new API but introduces a major caveat that the atom put into the container is not the same reference that comes out. However they can effect each other. Essentially each atom is boxed up with in a indirect wrapper, study the following piece of code carefully:
+
+```java
+IAtom atom = ...;
+IAtomContainer mol1 = ...;
+IAtomContainer mol2 = ...;
+
+mol1.addAtom(atom);
+mol2.addAtom(atom);
+
+atom.getContainer(); // still null
+mol1.getAtom(0).getContainer(); // mol1
+mol2.getAtom(0).getContainer(); // mol2
+
+mol1.getAtom(0) == atom; // false
+mol2.getAtom(0) == atom; // false
+mol1.getAtom(0).equals(atom); // true
+mol2.getAtom(0).equals(atom); // true
+
+mol1.getAtom(0).setFormalCharge(-1); // changes in all cases
+atom.getFormalCharge() == -1; // true!
+mol2.getAtom(0).getFormalCharge() == -1; // true!
+```
+
+Further discussion on safe usage is provided later.
 
 ## Activation
 
