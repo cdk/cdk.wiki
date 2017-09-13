@@ -43,7 +43,7 @@ for (IBond bond : atom.bonds()) {
 
 ### ``atom.getContainer()`` and ``bond.getContainer()``
 
-Atoms and bonds also contain a reference to the container they belong. If an an atom/bond has no parent the IAtomContainer will be null. 
+Atoms and bonds also contain a reference to the container they belong. If an an atom/bond has no parent the returned value will be null. 
 
 ```java
 IAtomContainer mol = ...;
