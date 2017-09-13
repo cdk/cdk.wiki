@@ -19,7 +19,8 @@ writing efficient algorithms. These methods are also used within ``IAtomContaine
 
 ### ``atom.getIndex()`` and ``bond.getIndex()``
 
-Atoms and bonds now know their index in the 'parent' atom container and can be access in *O(1)* time.
+Atoms and bonds now know their index in the 'parent' atom container and can be access in *O(1)* time. If an atom/bond is not
+accessed through a container then the index will be -1.
 
 ```java
 IAtomContainer mol = ...;
@@ -29,7 +30,7 @@ int bidx = mol.getBond(0).getIndex();
 
 ### ``atom.bonds()`` and ``atom.getBondCount()``
 
-Each atom knows and tracks it's adjacency information, providing again O(1) access to the bond count and an iterator to the connected bonds. In previous versions access the connected bonds via ``mol.getConnectedBondList(atom)`` did an O(N) scan over the entire bond list.
+Each atom knows and tracks it's adjacency information, providing again O(1) access to the bond count and an iterator to the connected bonds. In previous versions access the connected bonds via ``mol.getConnectedBondList(atom)`` did an O(N) scan over the entire bond list. Attempting to call these methods on an atom not accessed through an AtomContainer will throw an ``UnsupportedOperationException``.
 
 ```java
 IAtomContainer mol = ...;
@@ -42,7 +43,12 @@ for (IBond bond : atom.bonds()) {
 
 ### ``atom.getContainer()`` and ``bond.getContainer()``
 
-Atoms and bonds also contain a reference to the container they belong.
+Atoms and bonds also contain a reference to the container they belong. If an an atom/bond has no parent the IAtomContainer will be null. 
+
+```java
+IAtomContainer mol = ...;
+IAtomContainer parent = mol.getAtom(0).getContainer();
+```
 
 ## Reusing atoms/bonds in multiple containers
 
