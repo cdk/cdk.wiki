@@ -60,10 +60,10 @@ Further discussion on safe usage is provided later in the [Gotchas section](#got
 
 The ``AtomContainer2`` can be activated by setting the environment or system property ``CdkUseLegacyAtomContainer`` boolean to false. 
 
-``
+```
 $ CdkUseLegacyAtomContainer=0 java -jar myapp.jar
 $ java -jar myapp.jar -DCdkUseLegacyAtomContainer=false
-``
+```
 
 The ``ChemObjectBuilder`` instance will then create ``AtomContainer2``s.
 
@@ -71,7 +71,7 @@ The ``ChemObjectBuilder`` instance will then create ``AtomContainer2``s.
 IAtomContainer mol = SilentChemObjectBuilder.getInstance().newAtomContainer();
 ```
 
-Default values currently schedule:
+Planned default values for release schedule:
 
 * 2.1 ``CdkUseLegacyAtomContainer=t`` (AtomContainer is default)
 * 2.2 ``CdkUseLegacyAtomContainer=f`` (AtomContainer2 is default) - pushed down if issues identified by comunity
