@@ -60,8 +60,27 @@ Further discussion on safe usage is provided later.
 
 ## Activation
 
-The ``AtomContainer2`` can be activated by setting the environment or system property ``CdkUseLegacyAtomContainer=0``. Currently the default value is ``1`` and the traditional 
+The ``AtomContainer2`` can be activated by setting the environment or system property ``CdkUseLegacyAtomContainer`` boolean to false. 
 
+``
+$ CdkUseLegacyAtomContainer=0 java -jar myapp.jar
+$ java -jar myapp.jar -DCdkUseLegacyAtomContainer=false
+``
+
+The ``ChemObjectBuilder`` instance will then create ``AtomContainer2``s.
+
+```java
+IAtomContainer mol = SilentChemObjectBuilder.getInstance().newAtomContainer();
+```
+
+Default values currently schedule:
+
+* 2.1 ``CdkUseLegacyAtomContainer=t`` (AtomContainer is default)
+* 2.2 ``CdkUseLegacyAtomContainer=f`` (AtomContainer2 is default) - pushed down if issues identified by comunity
+* 2.x ...
+* 3.0 (original AtomContainer removed)
+
+## Benchmark
 
 ```java
 private static void TraversePart(int[] parts, int part, IAtom atom,
@@ -126,15 +145,6 @@ Mol per min (measured on ChEMBL 23) from SMILES
 * Add atoms before bonds
 * Modifying original bonds after adding to a container
 
-# Activating
-
-The new implementation can be (de)activated with the environment/system variable ``CdkUseLegacyAtomContainer``. To start with the value with be true for backwards compatible and then switch to false.
-
-Default values currently schedule:
-* 2.1 ``CdkUseLegacyAtomContainer=1``
-* 2.2 ``CdkUseLegacyAtomContainer=0``
-* 2.x ...
-* 3.x (original AtomContainer removed)
 
 # Performance tips
 
