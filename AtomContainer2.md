@@ -1,5 +1,3 @@
-# AtomContainer2
-
 CDK v2.1 brings in a large functional change to it's core molecule representation. The primary interface for handling connection tables is still ``IAtomContainer`` however a new implementation has been added that provides useful methods for
 writing efficient algorithms. These methods are also used within ``IAtomContainer`` to speed up current operations.
 
