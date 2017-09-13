@@ -1,6 +1,8 @@
 Contents
  
  * [Building the CDK](https://github.com/cdk/cdk/wiki/Building-CDK)
+   * [Command Line](https://github.com/cdk/cdk/wiki/Building-CDK#command-line)
+   * [IDE](https://github.com/cdk/cdk/wiki/Building-CDK#ides)
  * [Version History](#version-history)
 
 Besides the index of release notes below, there is also information about [building the CDK](https://github.com/cdk/cdk/wiki/Building-CDK), [migration to a more recent CDK version](https://github.com/cdk/cdk/wiki/Migration), and the yet empty [CDK 1.5 traps, pitfalls, and common mistakes](https://github.com/cdk/cdk/wiki/CDK-1.5---Traps,-Pitfalls,-and-Common-Mistakes).
