@@ -98,7 +98,7 @@ Planned default values for release schedule:
 
 Throughput in mol per min (measured on ChEMBL 23). The AtomContainer2 has a slight trade off in write (i.e. creation from SMILES) performance for an improvement in read performance (i.e. accessing connection info of the structure). The modest gains for existing operations are because many have been previously optimised with foreknowledge of where the slow parts are. This often involved transforming the ``IAtomContainer`` into a ``int[][]`` graph which is also benchmarked but no longer needed (indicated by '*').
 
-The largest gains are seen for ``ConnectedComponents`` and ``MorganNumbers`` these are the true use-case where i have written the algorithms using the existing IAtomContainer API without prior knowledge about the implementation (more explanation [here](http://efficientbits.blogspot.co.uk/2017/04/cdk-atomcontainers-are-slow-lets-fix.html)). Through only changing the flag ``CdkUseLegacyAtomContainer`` at 10x-22x speed up can be achieved. To put this in perspective running the ``MorganNumbers`` over ChEMBL 23 SMILES goes from taking ~20 min to taking just over 1 min.
+The largest gains are seen for ``ConnectedComponents``, ``MorganNumbers``, and ``SpanningTree`` these are the true use-case where i have written the algorithms using the existing IAtomContainer API without prior knowledge about the implementation (more explanation [here](http://efficientbits.blogspot.co.uk/2017/04/cdk-atomcontainers-are-slow-lets-fix.html)). Through only changing the flag ``CdkUseLegacyAtomContainer`` at 10x-22x speed up can be achieved. To put this in perspective running the ``MorganNumbers`` over ChEMBL 23 SMILES goes from taking ~20 min to taking just over 1 min. The use of the deprecated (replaced with RingFinder) ``SpanningTree`` class sees an improvement of ~2x.
 
 | Measure             | Improvement | AtomContainer | AtomContainer2 | 
 |---------------------|-------------|---------------|----------------| 
@@ -107,6 +107,8 @@ The largest gains are seen for ``ConnectedComponents`` and ``MorganNumbers`` the
 | AssignAtomTypes     | 1.2         | 19,387,600    | 23,313,098     | 
 | Gen2DLayout         | 1.08	    | 119,084	    | 128,272        |
 | PathFingerprint     | 1.04	    | 18,260,215    | 19,031,537     |
+| RingFinder          | 1.17        | 5,136,392     | 6,024,809      |
+| SpanningTree        | 2.08        | 1,337,291     | 2,783,419      |
 | ConnectedComponents | 10.64	    | 5,958,983	    | 63,380,257     |
 | MorganNumbers       | 22.14	    | 88,345	    | 1,956,144      |
 
@@ -165,6 +167,14 @@ private static int[] MorganNumbers(IAtomContainer mol) {
     }
     return prev;
 }
+```
+* RingFinder
+```java
+Cycles.markRingAtomsAndBonds(mol);
+```
+* SpanningTree
+```java
+new SpanningTree(mol).getCyclicFragmentsContainer();
 ```
 
 # Gotchas
