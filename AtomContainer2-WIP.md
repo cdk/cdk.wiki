@@ -56,7 +56,7 @@ atom.getFormalCharge() == -1; // true!
 mol2.getAtom(0).getFormalCharge() == -1; // true!
 ```
 
-Further discussion on safe usage is provided later.
+Further discussion on safe usage is provided later in the [Gotchas section](#Gotchas).
 
 ## Activation
 
