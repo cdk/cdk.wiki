@@ -32,7 +32,7 @@ Atoms and bonds also contain a reference to the container they belong.
 
 ## Reusing atoms/bonds in multiple containers
 
-A challenge in the CDK API is that atoms and bonds can appear in multiple containers. This is still the case with the new API but introduces a major caveat that the atom put into the container is not the same reference that comes out. However they can effect each other. Essentially each atom is boxed up with in a indirect wrapper, study the following piece of code carefully:
+A challenge in the CDK API is that atoms and bonds can appear in multiple containers. This is still the case with the new implementation but introduces a major caveat that the atom put into the container is not the same reference that comes out. However they can affect each others properties. Essentially each atom is boxed up with in a indirect wrapper, study the following piece of code carefully:
 
 ```java
 IAtom atom = ...;
