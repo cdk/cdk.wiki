@@ -1,9 +1,0 @@
-Contents
- 
- * [Building from Source](https://github.com/cdk/cdk/wiki/Building-CDK)
-   * [Command Line](https://github.com/cdk/cdk/wiki/Building-CDK#command-line)
-   * [IDE](https://github.com/cdk/cdk/wiki/Building-CDK#ides)
- * [Migration from CDK 1.4.x to 2.0](https://github.com/cdk/cdk/wiki/Migration) 
- * [Version History](http://github.com/cdk/cdk/wiki/Version-history)
-
-
