@@ -1,6 +1,6 @@
 Contents
  
- * API Documentation
+ * Extended API Documentation
    * [Standard Generator](https://github.com/cdk/cdk/wiki/Standard-Generator)
    * [AtomContainer2](https://github.com/cdk/cdk/wiki/AtomContainer2)
  * Tutorials
