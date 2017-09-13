@@ -110,7 +110,7 @@ The largest gains are seen for ``ConnectedComponents`` and ``MorganNumbers`` the
 | ConnectedComponents | 10.64	    | 5,958,983	    | 63,380,257     |
 | MorganNumbers       | 22.14	    | 88,345	    | 1,956,144      |
 
-* GraphUtil - note this is now redundant for ``AtomContainer2``
+* GraphUtil - *note ``AtomContainer2`` makes much of this usage obsolete
 ```java
 int[][] g = GraphUitl.toAdjList(mol, new EdgeToBondMap());
 ```
