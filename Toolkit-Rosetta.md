@@ -1,3 +1,109 @@
+#### Heavy atom counts from an SD file
+
+```java
+IChemObjectBuilder builder = SilentChemObjectBuilder.getInstance();
+boolean skipErrors = true;
+try (InputStream in = new FileInputStream(new File("myinput.sdf"));
+     Reader rdr = new InputStreamReader(in, StandardCharsets.UTF_8);
+     IteratingSDFReader sdfr = new IteratingSDFReader(rdr,
+                                                      builder,
+                                                      skipErrors)) {
+    while (sdfr.hasNext()) {
+        IAtomContainer mol = sdfr.next();
+        int numHeavy = 0;
+        for (IAtom atom : mol.atoms()) {
+            if (atom.getAtomicNumber() > 1)
+                numHeavy++;
+        }
+    }
+} catch (FileNotFoundException e) {
+    System.err.println("No such file: " + e.getMessage());
+} catch (IOException e) {
+    System.err.println("Low level IO error: " + e.getMessage());
+}
+```
+
+#### Ring counts in a SMILES file
+
+```java
+try (InputStream in = new FileInputStream(new File("input.smi"));
+     Reader rdr = new InputStreamReader(in, StandardCharsets.UTF_8);
+     BufferedReader brdr = new BufferedReader(rdr)) {
+
+    IChemObjectBuilder builder = SilentChemObjectBuilder.getInstance();
+    SmilesParser       smipar  = new SmilesParser(builder);
+
+    String line;
+    while ((line = brdr.readLine()) != null) {
+        try {
+            IAtomContainer mol = smipar.parseSmiles(line);
+            int numRings = Cycles.markRingAtomsAndBonds(mol);
+        } catch (InvalidSmilesException ex) {
+            System.err.println("BAD SMILES: " + line);
+        }
+    }
+
+} catch (FileNotFoundException e) {
+    System.err.println("No such file: " + e.getMessage());
+} catch (IOException e) {
+    System.err.println("Low level IO error: " + e.getMessage());
+}
+```
+
+#### Convert a SMILES string to canonical SMILES
+
+```java
+try (InputStream in = new FileInputStream(new File("input.smi"));
+     Reader rdr = new InputStreamReader(in, StandardCharsets.UTF_8);
+     BufferedReader brdr = new BufferedReader(rdr)) {
+
+    IChemObjectBuilder builder = SilentChemObjectBuilder.getInstance();
+    SmilesParser       smipar  = new SmilesParser(builder);
+    SmilesGenerator    smigen  = new SmilesGenerator(SmiFlavor.Canonical | SmiFlavor.Stereo);
+    // N.b. many flavor options e.g. include
+
+    String line;
+    while ((line = brdr.readLine()) != null) {
+        try {
+            IAtomContainer mol = smipar.parseSmiles(line);
+            System.out.println(smigen.create(mol));
+        } catch (InvalidSmilesException ex) {
+            System.err.println("BAD SMILES: " + line);
+        }
+    }
+
+} catch (FileNotFoundException e) {
+    System.err.println("No such file: " + e.getMessage());
+} catch (IOException e) {
+    System.err.println("Low level IO error: " + e.getMessage());
+}
+```
+
+#### Report how many SD file records are within a certain molecular weight range
+
+```java
+IChemObjectBuilder builder = SilentChemObjectBuilder.getInstance();
+boolean skipErrors = true;
+try (InputStream in = new FileInputStream(new File("myinput.sdf"));
+     Reader rdr = new InputStreamReader(in, StandardCharsets.UTF_8);
+     IteratingSDFReader sdfr = new IteratingSDFReader(rdr,
+                                                      builder,
+                                                      skipErrors)) {
+    double min = 300;
+    double max = 400;
+    int count = 0;
+    while (sdfr.hasNext()) {
+        IAtomContainer mol = sdfr.next();
+        double weight = AtomContainerManipulator.getMolecularWeight(mol);
+        if (weight >= min && weight <= max)
+            count++;
+    }
+} catch (FileNotFoundException e) {
+    System.err.println("No such file: " + e.getMessage());
+} catch (IOException e) {
+    System.err.println("Low level IO error: " + e.getMessage());
+}
+```
 
 #### Depict a molecule
 
