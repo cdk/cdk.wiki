@@ -1,5 +1,21 @@
+# Contents
+
+* [Introduction](#introduction)
+* [New API Points](#new-api-points)
+  * [``getIndex()``](#atomgetindex-and-bondgetindex)
+  * [``bonds()``](#atombonds-and-atomgetbondcount)
+  * [``getContainer()``](#atomgetcontainer-and-bondgetcontainer)
+* [Activation](#activation)
+* [Benchmark](#benchmark)
+* [Gotchas](#gotchas)
+* [Performance Tips](#performance-tips)
+
+# Introduction
+
 CDK v2.1 brings in a large functional change to it's core molecule representation. The primary interface for handling connection tables is still ``IAtomContainer`` however a new implementation has been added that provides useful methods for
 writing efficient algorithms. These methods are also used within ``IAtomContainer`` to speed up current operations.
+
+# New API points
 
 ### ``atom.getIndex()`` and ``bond.getIndex()``
 
@@ -58,7 +74,7 @@ Further discussion on safe usage is provided later in the [Gotchas section](#got
 
 ## Activation
 
-The ``AtomContainer2`` can be activated by setting the environment or system property ``CdkUseLegacyAtomContainer`` boolean to false. 
+To begin with v2.1 will still default to ``AtomContainer``, even with ``AtomContainer2`` activated you should not notice any differences (please open an issue if you do). To active the ``AtomContainer2`` implementation the environment or system property ``CdkUseLegacyAtomContainer`` boolean should be set to false. 
 
 ```
 $ CdkUseLegacyAtomContainer=0 java -jar myapp.jar
