@@ -60,7 +60,7 @@ try (InputStream in = new FileInputStream(new File("input.smi"));
     IChemObjectBuilder builder = SilentChemObjectBuilder.getInstance();
     SmilesParser       smipar  = new SmilesParser(builder);
     SmilesGenerator    smigen  = new SmilesGenerator(SmiFlavor.Canonical | SmiFlavor.Stereo);
-    // N.b. many flavor options e.g. include
+    // N.b. many flavor options to choose
 
     String line;
     while ((line = brdr.readLine()) != null) {
