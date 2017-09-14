@@ -187,13 +187,47 @@ private static int[] MorganNumbers(IAtomContainer mol) {
 # Gotchas
 
 * Use interfaces rather than concrete types
+```java
+IAtomContainer mol = builder.newAtomContainer(); // good!
+AtomContainer2 mol = (AtomContainer2) builder.newAtomContainer(); // bad! will be renamed in future
+```
 * Use object and not reference equality for atoms and bonds - ``if (atom.equals(other))`` not ``if (atom == other)``
-* Deref custom atom implementations
-* Avoid cloning
-* Avoid mixing implementations
+* Deref custom atom/bond implementations using ``AtomRef.deref(atom)``.
+```java
+IAtomContainer mol = ...;
+mol.add(new MyCustomAtom());
+MyCustomAtom myatom = (MyCustomAtom) mol.get(0); // unchecked cast, will fail!
+MyCustomAtom myatom = (MyCustomAtom) AtomRef.deref(mol.get(0)); // unchecked cast, will work!
+```
+* Avoid cloning - works but as cloning is generally bad practise
+* Avoid mixing implementations - using both AtomContainer and AtomContainer2
 * Add atoms before bonds
+```java
+IAtomContainer mol = ...;
+IAtom a = ..., b = ...;
+mol.addBond(new Bond(a, b, Single)); // Error! a and b not in container
+```
 * Modifying original bonds after adding to a container
-
+```java
+IAtomContainer mol = ...;
+IAtom a1 = ..., a2 = ...;
+IBond b = ...;
+mol.addAtom(a1);
+mol.addAtom(a2);
+mol.addBond(b);
+b.setAtoms(a1, a2); // wrong, IAtomContainer doesn't know about the adjacency on these atoms!
+```
+```java
+IAtomContainer mol = ...;
+IAtom a1 = ..., a2 = ...;
+IBond b = ...;
+mol.addAtom(a1);
+mol.addAtom(a2);
+mol.addBond(b);
+b = mol.getBond(0);
+b.setAtoms(a1, a2); // better, now okay as we're using the 'boxed' IBond instance but still O(2N) insertion (see below)
+b.setAtoms(mol.getAtom(0), mol.getAtom(1)); // best, O(1) insertion
+```
 
 # Performance tips
 
