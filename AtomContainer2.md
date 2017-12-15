@@ -191,7 +191,7 @@ private static int[] MorganNumbers(IAtomContainer mol) {
 IAtomContainer mol = builder.newAtomContainer(); // good!
 AtomContainer2 mol = (AtomContainer2) builder.newAtomContainer(); // bad! will be renamed in future
 ```
-* Use object and not reference equality for atoms and bonds - ``if (atom.equals(other))`` not ``if (atom == other)``
+* Use object and not reference equality for atoms and bonds - ``if (atom.equals(other))`` not ``if (atom == other)``. See [blog post](http://efficientbits.blogspot.co.uk/2017/05/sharp-tools-for-java-refactoring-byte.html) on how to analyse your code for this.
 * Deref custom atom/bond implementations using ``AtomRef.deref(atom)``.
 ```java
 IAtomContainer mol = ...;
