@@ -192,14 +192,14 @@ IAtomContainer mol = builder.newAtomContainer(); // good!
 AtomContainer2 mol = (AtomContainer2) builder.newAtomContainer(); // bad! will be renamed in future
 ```
 * Use object and not reference equality for atoms and bonds - ``if (atom.equals(other))`` not ``if (atom == other)``. See [blog post](http://efficientbits.blogspot.co.uk/2017/05/sharp-tools-for-java-refactoring-byte.html) on how to analyse your code for this.
-* Deref custom atom/bond implementations using ``AtomRef.deref(atom)``.
+* Deref custom atom/bond implementations using ``AtomRef.deref(atom)``. You can still use and add these to the ``AtomContainer``s but trying to cast the ``AtomRef`` back to your custom implementation will wail
 ```java
 IAtomContainer mol = ...;
-mol.add(new MyCustomAtom());
+mol.add(new MyCustomAtom()); // MyCustomAtom extends Atom
 MyCustomAtom myatom = (MyCustomAtom) mol.get(0); // unchecked cast, will fail!
 MyCustomAtom myatom = (MyCustomAtom) AtomRef.deref(mol.get(0)); // unchecked cast, will work!
 ```
-* Avoid cloning - works but as cloning is generally bad practise
+* Avoid cloning - cloning works but is much more complicated, in general it's bad practice to don't do it!
 * Avoid mixing implementations - using both AtomContainer and AtomContainer2
 * Add atoms before bonds
 ```java
