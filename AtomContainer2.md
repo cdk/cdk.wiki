@@ -254,9 +254,3 @@ mol.addAtom(a2);
 b.setAtoms(new IAtom[]{mol.getAtom(0), mol.getAtom(1)});
 mol.addBond(b); // O(1) insertion
 ```
-
-# To test
-
-bond.setAtom
-cloneable
-atom.setInRing
