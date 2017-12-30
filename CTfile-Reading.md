@@ -22,7 +22,7 @@ try (InputStream    in   = new FileInputStram();
 
 # Valence
 
-Valence is important in CTfiles as it defines the hydrogen count, and therefore the molecular formula. Valence in Ctab is defined either implicitly or explicitly. For example the following are valid and equivalent representations of a four valent carbon.
+Valence is important in CTfiles as the hydrogen count is not stored on each atom, it allows hydrogen count (and molecular formula) to be calculated. Valence in Ctab is defined either implicitly or explicitly. For example the following are valid and equivalent representations of a four valent carbon.
 
 Implicit valence:
 ```
