@@ -54,7 +54,7 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
 
 <table>
  <tr>
-   <td>H (1)</td>
+   <td><b>H</b><br>(1)</td>
    <td></td>
    <td></td>
    <td></td>
@@ -62,66 +62,66 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
    <td></td>
    <td></td>
    <td></td>
-   <td>He (0)</td>
+   <td><b>He</b><br>(0)</td>
 </tr>
 <tr>
-   <td>Li (1)</td>
-   <td>Be (2)</td>
+   <td><b>Li</b><br>(1)</td>
+   <td><b>Be</b><br>(2)</td>
    <td></td>
-   <td>B (3)</td>
-   <td>C (4)</td>
-   <td>N (3,5)</td>
-   <td>O (2)</td>
-   <td>F (1)</td>
-   <td>Ne (0)</td>
+   <td><b>B</b><br>(3)</td>
+   <td><b>C</b><br>(4)</td>
+   <td><b>N</b><br>(3,5)</td>
+   <td><b>O</b><br>(2)</td>
+   <td><b>F</b><br>(1)</td>
+   <td><b>Ne</b><br>(0)</td>
 </tr>
 <tr>
-   <td>Na (1)</td>
-   <td>Mg (2)</td>
+   <td><b>Na</b><br>(1)</td>
+   <td><b>Mg</b><br>(2)</td>
    <td></td>
-   <td>Al (3)</td>
-   <td>Si (4)</td>
-   <td>P (3,5)</td>
-   <td>S (2,4,6)</td>
-   <td>Cl (1,3,5,7)</td>
-   <td>Ar (0)</td>
+   <td><b>Al</b><br>(3)</td>
+   <td><b>Si</b><br>(4)</td>
+   <td><b>P</b><br>(3,5)</td>
+   <td><b>S</b><br>(2,4,6)</td>
+   <td><b>Cl</b><br>(1,3,5,7)</td>
+   <td><b>Ar</b><br>(0)</td>
 </tr>
 <tr>
-   <td>K (1)</td>
-   <td>Ca (2)</td>
+   <td><b>K</b><br>(1)</td>
+   <td><b>Ca</b><br>(2)</td>
    <td></td>
-   <td>Ga (3)</td>
-   <td>Ge (4)</td>
-   <td>As (3,5)</td>
-   <td>Se (2,4,6)</td>
-   <td>Br (1,3,5,7)</td>
-   <td>Kr (0)</td>
+   <td><b>Ga</b><br>(3)</td>
+   <td><b>Ge</b><br>(4)</td>
+   <td><b>As</b><br>(3,5)</td>
+   <td><b>Se</b><br>(2,4,6)</td>
+   <td><b>Br</b><br>(1,3,5,7)</td>
+   <td><b>Kr</b><br>(0)</td>
 </tr>
 <tr>
-   <td>Rb (1)</td>
-   <td>Sr (2)</td>
+   <td><b>Rb</b><br>(1)</td>
+   <td><b>Sr</b><br>(2)</td>
    <td></td>
-   <td>In (3)</td>
-   <td>Sn (2,4)</td>
-   <td>Sb (3,5)</td>
-   <td>Te (2,4,6)</td>
-   <td>I (1,3,5,7)</td>
-   <td>Xe (0)</td>
+   <td><b>In</b><br>(3)</td>
+   <td><b>Sn</b><br>(2,4)</td>
+   <td><b>Sb</b><br>(3,5)</td>
+   <td><b>Te</b><br>(2,4,6)</td>
+   <td><b>I</b><br>(1,3,5,7)</td>
+   <td><b>Xe</b><br>(0)</td>
 </tr>
 <tr>
-   <td>Ca (1)</td>
-   <td>Ba (2)</td>
+   <td><b>Ca</b><br>(1)</td>
+   <td><b>Ba</b><br>(2)</td>
    <td></td>
-   <td>Ti (1,3)</td>
-   <td>Pb (2,4)</td>
-   <td>Bi (3,5)</td>
-   <td>Po (2,4,6)</td>
-   <td>At (1,3,5,7)</td>
-   <td>Rn (0)</td>
+   <td><b>Ti</b><br>(1,3)</td>
+   <td><b>Pb</b><br>(2,4)</td>
+   <td><b>Bi</b><br>(3,5)</td>
+   <td><b>Po</b><br>(2,4,6)</td>
+   <td><b>At</b><br>(1,3,5,7)</td>
+   <td><b>Rn</b><br>(0)</td>
 </tr>
 <tr>
-   <td>Fr (1)</td>
-   <td>Ra (2)</td>
+   <td><b>Fr</b><br>(1)</td>
+   <td><b>Ra</b><br>(2)</td>
    <td></td>
    <td></td>
    <td></td>
@@ -136,7 +136,7 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
 
 <table>
  <tr>
-   <td>H (1)</td>
+   <td><b>H</b><br>(1)</td>
    <td></td>
    <td></td>
    <td></td>
@@ -144,29 +144,29 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
    <td></td>
    <td></td>
    <td></td>
-   <td>He (0)</td>
+   <td><b>He</b><br>(0)</td>
 </tr>
 <tr>
    <td>Li</td>
    <td>Be</td>
    <td></td>
-   <td>B (3)</td>
-   <td>C (4)</td>
-   <td>N (3)</td>
-   <td>O (2)</td>
-   <td>F (1)</td>
-   <td>Ne (0)</td>
+   <td><b>B</b><br>(3)</td>
+   <td><b>C</b><br>(4)</td>
+   <td><b>N</b><br>(3)</td>
+   <td><b>O</b><br>(2)</td>
+   <td><b>F</b><br>(1)</td>
+   <td><b>Ne</b><br>(0)</td>
 </tr>
 <tr>
    <td>Na</td>
    <td>Mg</td>
    <td></td>
    <td>Al</td>
-   <td>Si (4)</td>
-   <td>P (3,5)</td>
-   <td>S (2,4,6)</td>
-   <td>Cl (1,3,5,7)</td>
-   <td>Ar (0)</td>
+   <td><b>Si</b><br>(4)</td>
+   <td><b>P</b><br>(3,5)</td>
+   <td><b>S</b><br>(2,4,6)</td>
+   <td><b>Cl</b><br>(1,3,5,7)</td>
+   <td><b>Ar</b><br>(0)</td>
 </tr>
 <tr>
    <td>K</td>
@@ -174,10 +174,10 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
    <td></td>
    <td>Ga</td>
    <td>Ge</td>
-   <td>As (3,5)</td>
-   <td>Se (2,4,6)</td>
-   <td>Br (1)</td>
-   <td>Kr (0)</td>
+   <td><b>As</b><br>(3,5)</td>
+   <td><b>Se</b><br>(2,4,6)</td>
+   <td><b>Br</b><br>(1)</td>
+   <td><b>Kr</b><br>(0)</td>
 </tr>
 <tr>
    <td>Rb</td>
@@ -186,9 +186,9 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
    <td>In</td>
    <td>Sn</td>
    <td>Sb</td>
-   <td>Te (2,4,6)</td>
-   <td>I (1,3,5,7)</td>
-   <td>Xe (0)</td>
+   <td><b>Te</b><br>(2,4,6)</td>
+   <td><b>I</b><br>(1,3,5,7)</td>
+   <td><b>Xe</b><br>(0)</td>
 </tr>
 <tr>
    <td>Ca</td>
@@ -198,12 +198,12 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
    <td>Pb</td>
    <td>Bi</td>
    <td>Po</td>
-   <td>At (1,3,5,7)</td>
-   <td>Rn (0)</td>
+   <td><b>At</b><br>(1,3,5,7)</td>
+   <td><b>Rn</b><br>(0)</td>
 </tr>
 <tr>
-   <td>Fr (1)</td>
-   <td>Ra (2)</td>
+   <td>Fr</td>
+   <td>Ra</td>
    <td></td>
    <td></td>
    <td></td>
