@@ -216,7 +216,7 @@ Unfortunately the *arbiters* of the CTfile formats (currently BIOVIA) changed th
 </tr>
 </table>
 
-The Chemistry Development Kit uses the MDL Default Valences (pre 2014) - this matches Old MDL/Symyx Sketches, OEChem, and Open Babel.
+The Chemistry Development Kit uses the MDL Default Valences (pre 2014) - this matches Old MDL/Symyx Sketchers, OEChem, and Open Babel.
 
 # Aromatic Query Bonds
 
