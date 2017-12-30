@@ -136,81 +136,81 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
 
 <table>
  <tr>
-   <td style="width: 50px;">H<br>(1)</td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;">He<br>(0)</td>
+   <td>H (1)</td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td>He (0)</td>
 </tr>
 <tr>
-   <td style="width: 50px;">Li</td>
-   <td style="width: 50px;">Be</td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;">B<br>(3)</td>
-   <td style="width: 50px;">C<br>(4)</td>
-   <td style="width: 50px;">N<br>(3)</td>
-   <td style="width: 50px;">O<br>(2)</td>
-   <td style="width: 50px;">F<br>(1)</td>
-   <td style="width: 50px;">Ne<br>(0)</td>
+   <td>Li</td>
+   <td>Be</td>
+   <td></td>
+   <td>B (3)</td>
+   <td>C (4)</td>
+   <td>N (3)</td>
+   <td>O (2)</td>
+   <td>F (1)</td>
+   <td>Ne (0)</td>
 </tr>
 <tr>
-   <td style="width: 50px;">Na</td>
-   <td style="width: 50px;">Mg</td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;">Al</td>
-   <td style="width: 50px;">Si<br>(4)</td>
-   <td style="width: 50px;">P<br>(3,5)</td>
-   <td style="width: 50px;">S<br>(2,4,6)</td>
-   <td style="width: 50px;">Cl<br>(1,3,5,7)</td>
-   <td style="width: 50px;">Ar<br>(0)</td>
+   <td>Na</td>
+   <td>Mg</td>
+   <td></td>
+   <td>Al</td>
+   <td>Si (4)</td>
+   <td>P (3,5)</td>
+   <td>S (2,4,6)</td>
+   <td>Cl (1,3,5,7)</td>
+   <td>Ar (0)</td>
 </tr>
 <tr>
-   <td style="width: 50px;">K</td>
-   <td style="width: 50px;">Ca</td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;">Ga</td>
-   <td style="width: 50px;">Ge</td>
-   <td style="width: 50px;">As<br>(3,5)</td>
-   <td style="width: 50px;">Se<br>(2,4,6)</td>
-   <td style="width: 50px;">Br<br>(1)</td>
-   <td style="width: 50px;">Kr<br>(0)</td>
+   <td>K</td>
+   <td>Ca</td>
+   <td></td>
+   <td>Ga</td>
+   <td>Ge</td>
+   <td>As (3,5)</td>
+   <td>Se (2,4,6)</td>
+   <td>Br (1)</td>
+   <td>Kr (0)</td>
 </tr>
 <tr>
-   <td style="width: 50px;">Rb</td>
-   <td style="width: 50px;">Sr</td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;">In</td>
-   <td style="width: 50px;">Sn</td>
-   <td style="width: 50px;">Sb</td>
-   <td style="width: 50px;">Te<br>(2,4,6)</td>
-   <td style="width: 50px;">I<br>(1,3,5,7)</td>
-   <td style="width: 50px;">Xe<br>(0)</td>
+   <td>Rb</td>
+   <td>Sr</td>
+   <td></td>
+   <td>In</td>
+   <td>Sn</td>
+   <td>Sb</td>
+   <td>Te (2,4,6)</td>
+   <td>I (1,3,5,7)</td>
+   <td>Xe (0)</td>
 </tr>
 <tr>
-   <td style="width: 50px;">Ca</td>
-   <td style="width: 50px;">Ba</td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;">Ti</td>
-   <td style="width: 50px;">Pb</td>
-   <td style="width: 50px;">Bi</td>
-   <td style="width: 50px;">Po</td>
-   <td style="width: 50px;">At<br>(1,3,5,7)</td>
-   <td style="width: 50px;">Rn<br>(0)</td>
+   <td>Ca</td>
+   <td>Ba</td>
+   <td></td>
+   <td>Ti</td>
+   <td>Pb</td>
+   <td>Bi</td>
+   <td>Po</td>
+   <td>At (1,3,5,7)</td>
+   <td>Rn (0)</td>
 </tr>
 <tr>
-   <td style="width: 50px;">Fr<br>(1)</td>
-   <td style="width: 50px;">Ra<br>(2)</td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
-   <td style="width: 50px;"></td>
+   <td>Fr (1)</td>
+   <td>Ra (2)</td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
+   <td></td>
 </tr>
 </table>
 
