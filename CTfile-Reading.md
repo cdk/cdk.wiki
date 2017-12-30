@@ -222,12 +222,29 @@ The Chemistry Development Kit uses the MDL Default Valences (pre 2014) - this ma
 
 The CTfile specification<sup>[[1](#references)]</sup> defines bond type **4** as an aromatic query bond for use in substructure search queries only. An aromatic bond type **can not** be used to unambiguously represent a chemical structure in full without knowledge of the hydrogen count on each atom. Since the CTfile only allows the specification of valence and not the hydrogen count we can not use bond type **4** if we want to unambiguously represent a structure in CTfiles.
 
-*ToDo diagram explanation*
+Consider the following structure representation:
 
-![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH]nnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
-![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nn[nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
-![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2n[nH]nc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
-![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH][nH][nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+
+A valid kekulé representation can be assigned by adding one hydrogen
+
+<img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH]nnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
+<img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nn[nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
+<img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2n[nH]nc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
+
+Adding three hydrogens is also valid, but less likely:
+
+<img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH][nH][nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
+
+Assigning some charges also resolves the structure, this is least likely because charges can be specified in the Ctab:
+
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[n-]nnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nn[n-]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2n[n-]nc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+<br>
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[n-][n-][n-]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cc[cH-]c2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cc[cH%2B]c2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
 
 
 In practice, tools do use bond type **4** for structure representation, therefore the CDK will not reject the input. CTfile inputs with bond order 4 are therefore returned to the user in an inconsistent state, bond orders will be undefined and some atoms will not have a hydrogen count (null). Whilst some CTfiles using aromatic bond types can be automatically resolved this is not the case in general and it is most portable to write CTfiles in a Kekulé representation.
