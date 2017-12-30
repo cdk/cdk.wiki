@@ -50,6 +50,8 @@ Sodium Hydride or Sodium Metal depending on the toolkit:
     0.0000    0.0000    0.0000 Na  0  0  0  0  0  0  0  0  0  0  0  0
 ```
 
+Unfortunately the *arbiters* of the CTfile formats (currently BIOVIA) changed their default valences between toolkit versions.
+
 **MDL/Symyx/Accelrys Valence Table (pre 2014)**
 
 <table>
