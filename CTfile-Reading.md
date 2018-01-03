@@ -1,20 +1,11 @@
 WIP - jmayfield
 
-# Quick Start
+# Supported Formats
 
-Currently before reading a CTfile you must know which type of CTfile you have (e.g. molfile, rxnfile) and the CTab version (V2000, V3000). Currently the most common CTfiles are V2000, you can read them as follows:
+In the current version of the Chemistry Development Kit (2.1 at the time of writing) different versions of Ctab (V2000/V3000) are treated as separate formats. Therefore to read a ``.mol`` or ``.rxn`` file you either must know ahead of time what Ctab version it contains or introspect the file (e.g. using FormatFactory). Because SDfiles contain mixed input of V2000 and V3000 the SDfile readers automatically inspects the input.
 
-```java
-final IChemObjectBuilder bldr = SilentChemObjectBuilder.getInstance();
-try (InputStream    in   = new FileInputStram();
-     MDLV2000Reader mdlr = new MDLV2000Reader(in)) {
+Classes for reading/writing CTfiles:
 
-  IAtomContainer mol = mdl.read(bldr.newAtomContainer());
-
-} catch (IOException ex) {
-  System.err.println("Could not read molfile: " + ex.getMessage());
-}
-```
 <table>
   <tr>
     <th>Format</th>
@@ -95,9 +86,25 @@ try (InputStream    in   = new FileInputStram();
   </tr>
 </table>
 
+# Quick Start
+
+The majority of molfiles 'in the wild' are V2000. You can read a V2000 file as follows:
+
+```java
+final IChemObjectBuilder bldr = SilentChemObjectBuilder.getInstance();
+try (InputStream    in   = new FileInputStram();
+     MDLV2000Reader mdlr = new MDLV2000Reader(in)) {
+
+  IAtomContainer mol = mdl.read(bldr.newAtomContainer());
+
+} catch (IOException ex) {
+  System.err.println("Could not read molfile: " + ex.getMessage());
+}
+```
+
 # Valence
 
-Valence is important in CTfiles because the hydrogen count on each atom is not stored. The valence allows hydrogen count (and molecular formula) to be calculated. Valence in Ctab is defined either implicitly or explicitly. For example the following are valid and equivalent representations of a four valent carbon.
+Valence is important in CTfiles because the hydrogen count on each atom is not stored. The valence allows the hydrogen count (and molecular formula) to be calculated. Valence in Ctab is defined either implicitly or explicitly. For example the following are valid and equivalent representations of a four valent carbon.
 
 Implicit valence:
 ```
