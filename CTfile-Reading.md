@@ -304,17 +304,17 @@ The Chemistry Development Kit uses the MDL Default Valences (pre 2014) - this ma
 
 The CTfile specification<sup>[[1](#references)]</sup> defines bond type **4** as an aromatic query bond for use in substructure search queries only. An aromatic bond type **can not** be used to unambiguously represent a chemical structure in full without knowledge of the hydrogen count on each atom. Since the CTfile only allows the specification of valence and not the hydrogen count we can not portably use bond type **4**.
 
-Consider the following structure representation:
+Consider the following structure representation that has used aromatic bond types:
 
 ![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
 
-A valid kekulé representation can be assigned by adding one hydrogen
+A valid kekulé structure can not be assigned without modifying some properties. 'Adding' one hydrogen produces acceptable inputs, but we don't know where the hydrogen goes:
 
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH]nnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nn[nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2n[nH]nc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 
-Adding three hydrogens is also valid, but less likely:
+Since the hydrogen count is not stored is may be there are multiple hydrogens is also valid, less likely:
 
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH][nH][nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 
