@@ -318,6 +318,12 @@ Since the hydrogen count is not stored is may be there are multiple hydrogens is
 
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH][nH][nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 
+Whilst adding hydrogens may seem acceptable it could be that the structure had a radical:
+
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2Nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nnNc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nNnc12%20|^1:6|&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
+
 Assigning some charges also resolves the structure, this is least likely because charges can be specified in the Ctab:
 
 ![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[n-]nnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
