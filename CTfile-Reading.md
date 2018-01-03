@@ -88,7 +88,7 @@ Classes for reading/writing CTfiles:
 
 # Quick Start
 
-The majority of molfiles 'in the wild' are V2000. You can read a V2000 file as follows:
+The majority of molfiles 'in the wild' are V2000. You can read a V2000 molfile as follows:
 
 ```java
 final IChemObjectBuilder bldr = SilentChemObjectBuilder.getInstance();
