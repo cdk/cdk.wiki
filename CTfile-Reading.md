@@ -66,7 +66,7 @@ Classes for reading/writing CTfiles:
     <td>RDfile</td>
     <td>V2000</td>
     <td />
-    <td>MDLRXNWriter</td>
+    <td>MDLRXNWriter - but writes an SDfile syntax and so can not be read in elsewhere</td>
   </tr>
   <tr>
     <td>RDfile</td>
