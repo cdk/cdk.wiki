@@ -2,6 +2,8 @@ WIP - jmayfield
 
 # Quick Start
 
+Currently before reading a CTfile you must know which type of CTfile you have (e.g. molfile, rxnfile) and the CTab version (V2000, V3000). Currently the most common CTfiles are V2000, you can read them as follows:
+
 ```java
 final IChemObjectBuilder bldr = SilentChemObjectBuilder.getInstance();
 try (InputStream    in   = new FileInputStram();
@@ -13,6 +15,18 @@ try (InputStream    in   = new FileInputStram();
   System.err.println("Could not read molfile: " + ex.getMessage());
 }
 ```
+
+<table>
+<tr><th>Format</th><th>Ctab Version</th><th>Reader</th><th>Writer</th></tr>
+<tr><td>molfile</td><td>V2000</td><td>MDLV2000Reader</td><td>MDLV2000Writer</td></tr>
+<tr><td>molfile</td><td>V3000</td><td>MDLV3000Reader</td><td>MDLV3000Writer</td></tr>
+<tr><td>rxnfile</td><td>V2000</td><td>MDLRXNV2000Reader</td><td>MDLRXNWriter</td></tr>
+<tr><td>rxnfile</td><td>V3000</td><td>MDLRXNV3000Reader</td><td>MDLRXNWriter</td></tr>
+<tr><td>SDfile</td><td>V2000/V3000</td><td>IteratingSDFReader, RandomAccessSDFReader, SDFReader</td><td>SDFWriter</td></tr>
+<tr><td>RDfile</td><td>V2000</td><td></td><td>MDLRXNWriter</td></tr>
+<tr><td>RDfile</td><td>V3000</td><td></td><td></td></tr>
+<tr><td>RGfile</td><td>V2000</td><td>RGroupQueryReader</td><td>RGroupQueryWriter</td></tr>
+</table>
 
 * [MDLV2000Reader](http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV2000Reader.html)
 * [MDLV3000Reader](http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV3000Reader.html)
