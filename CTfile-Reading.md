@@ -314,7 +314,7 @@ A valid kekulé structure can not be assigned without modifying some properties.
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2nn[nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2n[nH]nc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 
-Since the hydrogen count is not stored is may be there are multiple hydrogens is also valid, less likely:
+Since the hydrogen count is not stored it may be there are multiple hydrogens is also valid, less likely:
 
 <img src="http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cccc2[nH][nH][nH]c12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none">
 
