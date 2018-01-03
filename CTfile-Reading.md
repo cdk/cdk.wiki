@@ -334,12 +334,11 @@ Assigning some charges also resolves the structure, this is least likely because
 ![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cc[cH-]c2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
 ![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cc[cH%2B]c2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
 
-
-In practice, tools do use bond type **4** for structure representation, therefore the CDK will not reject the input. CTfile inputs with bond order 4 are therefore returned to the user in an inconsistent state, bond orders will be undefined and some atoms will not have a hydrogen count (null). Whilst some CTfiles using aromatic bond types can be automatically resolved this is not the case in general and it is most portable to write CTfiles in a Kekulé representation.
+In practice, tools do use bond type **4** for structure representation, as demonstrated above it can be impossible to know what the original structure was. Since some tools do choose to write aromatic bonds in molfiles they are no rejected outright by the CDK readers - but the returned molecule will be in an inconsistent state: bond orders will be undefined and some atoms will not have a hydrogen count (null).
 
 **ChemAxon's ``MRV_IMPLICIT_H`` Data Sgroup**
 
-As demonstrated, safe use of aromatic bonds require a hydrogen count. Since the Ctab does not define the hydrogen count, aromatic bonds can not be used. ChemAxon's solution is to provide the ``MRV_IMPLICIT_H`` property that defines aromatic atoms with a non-zero hydrogen in a Data Sgroup (existing Ctab syntax). The Chemistry Development Kit does not currently read these data tags but may do in future.
+As discussed, safe use of aromatic bonds require a hydrogen count. Since the Ctab does not define the hydrogen count, aromatic bonds can not be used. ChemAxon's solution is to provide the ``MRV_IMPLICIT_H`` property that defines aromatic atoms with a non-zero hydrogen in a Data Sgroup (existing Ctab syntax). The Chemistry Development Kit does not currently read these data tags but may do in future.
 
 # References
 
