@@ -15,28 +15,89 @@ try (InputStream    in   = new FileInputStram();
   System.err.println("Could not read molfile: " + ex.getMessage());
 }
 ```
-
 <table>
-<tr><th>Format</th><th>Ctab Version</th><th>Reader</th><th>Writer</th></tr>
-<tr><td>molfile</td><td>V2000</td><td>MDLV2000Reader</td><td>MDLV2000Writer</td></tr>
-<tr><td>molfile</td><td>V3000</td><td>MDLV3000Reader</td><td>MDLV3000Writer</td></tr>
-<tr><td>rxnfile</td><td>V2000</td><td>MDLRXNV2000Reader</td><td>MDLRXNWriter</td></tr>
-<tr><td>rxnfile</td><td>V3000</td><td>MDLRXNV3000Reader</td><td>MDLRXNWriter</td></tr>
-<tr><td>SDfile</td><td>V2000/V3000</td><td>IteratingSDFReader, RandomAccessSDFReader, SDFReader</td><td>SDFWriter</td></tr>
-<tr><td>RDfile</td><td>V2000</td><td></td><td>MDLRXNWriter</td></tr>
-<tr><td>RDfile</td><td>V3000</td><td></td><td></td></tr>
-<tr><td>RGfile</td><td>V2000</td><td>RGroupQueryReader</td><td>RGroupQueryWriter</td></tr>
+  <tr>
+    <th>Format</th>
+    <th>Ctab Version</th>
+    <th>Reader</th>
+    <th>Writer</th>
+  </tr>
+  <tr>
+    <td>molfile</td>
+    <td>V2000</td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV2000Reader.html">MDLV2000Reader</a>
+    </td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV2000Writer.html">MDLV2000Writer</a>
+    </td>
+  </tr>
+  <tr>
+    <td>molfile</td>
+    <td>V3000</td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV3000Reader.html">MDLV3000Reader</a>
+    </td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV3000Writer.html">MDLV3000Writer</a>
+    </td>
+  </tr>
+  <tr>
+    <td>rxnfile</td>
+    <td>V2000</td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLRXNV2000Reader.html">MDLRXNV2000Reader</a>
+    </td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLRXNWriter.html">MDLRXNWriter</a>
+    </td>
+  </tr>
+  <tr>
+    <td>rxnfile</td>
+    <td>V3000</td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLRXNV3000Reader.html">MDLRXNV3000Reader</a>
+    </td>
+    <td />
+  </tr>
+  <tr>
+    <td>SDfile</td>
+    <td>V2000/V3000</td>
+    <td><a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/iterator/IteratingSDFReader.html">IteratingSDFReader</a> or <br>
+       <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/random/RandomAccessSDFReader.html">RandomAccessSDFReader</a> or <br>
+<a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV2000Reader.html">MDLV2000Reader</a> or <br> <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/SDFReader.html">SDFReader</a> (not
+      recommended)</td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/SDFWriter.html">SDFWriter</a>
+    </td>
+  </tr>
+  <tr>
+    <td>RDfile</td>
+    <td>V2000</td>
+    <td />
+    <td>MDLRXNWriter</td>
+  </tr>
+  <tr>
+    <td>RDfile</td>
+    <td>V3000</td>
+    <td />
+    <td />
+  </tr>
+  <tr>
+    <td>RGfile</td>
+    <td>V2000</td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/RGroupQueryReader.html">RGroupQueryReader</a>
+    </td>
+    <td>
+      <a href="http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/RGroupQueryWriter.html">RGroupQueryWriter</a>
+    </td>
+  </tr>
 </table>
-
-* [MDLV2000Reader](http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV2000Reader.html)
-* [MDLV3000Reader](http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLV3000Reader.html)
-* [MDLRXNV2000Reader](http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLRXNV2000Reader.html)
-* [MDLRXNV3000Reader](http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/MDLRXNV3000Reader.html)
-* [IteratingSDFReader](http://cdk.github.io/cdk/2.1/docs/api/index.html?org/openscience/cdk/io/iterator/IteratingSDFReader.html)
 
 # Valence
 
-Valence is important in CTfiles as the hydrogen count is not stored on each atom, it allows hydrogen count (and molecular formula) to be calculated. Valence in Ctab is defined either implicitly or explicitly. For example the following are valid and equivalent representations of a four valent carbon.
+Valence is important in CTfiles because the hydrogen count on each atom is not stored. The valence allows hydrogen count (and molecular formula) to be calculated. Valence in Ctab is defined either implicitly or explicitly. For example the following are valid and equivalent representations of a four valent carbon.
 
 Implicit valence:
 ```
