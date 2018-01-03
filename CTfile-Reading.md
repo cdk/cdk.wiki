@@ -334,7 +334,7 @@ Assigning some charges also resolves the structure, this is least likely because
 ![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cc[cH-]c2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
 ![](http://simolecule.com/cdkdepict/depict/bow/svg?h=30&w=50&smi=Cc1cc[cH%2B]c2nnnc12&abbr=on&hdisp=bridgehead&showtitle=false&zoom=1.6&annotate=none)
 
-In practice, tools do use bond type **4** for structure representation, as demonstrated above it can be impossible to know what the original structure was. Since some tools do choose to write aromatic bonds in molfiles they are no rejected outright by the CDK readers - but the returned molecule will be in an inconsistent state: bond orders and hydrogen counts will be unset for aromatics bonds and atoms.
+In practice, tools do use bond type **4** for structure representation, as demonstrated above it can be impossible to know what the original structure was. Since some tools do choose to write aromatic bonds in molfiles they are not rejected outright by the CDK readers - but the returned molecule will be in an inconsistent state: bond orders and hydrogen counts will be unset for aromatics bonds and atoms.
 
 **ChemAxon's ``MRV_IMPLICIT_H`` Data Sgroup**
 
