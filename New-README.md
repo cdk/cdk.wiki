@@ -7,7 +7,7 @@ Copyright &copy; 1997-2018 The CDK Development Team
 
 License: LGPL v2, see doc/lgpl.license
 
-[Home Page](https://cdk.github.io/) | [JavaDoc](http://cdk.github.io/cdk/latest/docs/api/index.html?overview-summary.html) | [Wiki](https://github.com/cdk/cdk/wiki) | [Issues](https://github.com/cdk/cdk/issues)
+[Home Page](https://cdk.github.io/) | [JavaDoc](http://cdk.github.io/cdk/latest/docs/api/index.html?overview-summary.html) | [Wiki](https://github.com/cdk/cdk/wiki) | [Issues](https://github.com/cdk/cdk/issues) | [Mailing List](https://sourceforge.net/projects/cdk/lists/cdk-user)
 
 ## Introduction
 
@@ -53,36 +53,15 @@ the modules you need:
 </dependency>
 ```
 
-Tutorials on building the project in integrated development environments (IDEs) are available on the wiki:
-https://github.com/cdk/cdk/wiki/Building-CDK
+If you are a Python user, the Cinfony project provides access via [Jython](http://www.redbrick.dcu.ie/~noel/CDKJython.html). Noel O'Boyle's [Cinfony](http://cinfony.github.io/) provides a wrapper around the CDK and over toolkits exposing core functionality as a consistent API. 
 
-## Installing the JavaDoc
+Further details on building the project in integrated development environments (IDEs) are available on the wiki:
+ * [Building the CDK](https://github.com/cdk/cdk/wiki/Building-CDK)
+ * [Maven Reporting Plugins](https://github.com/cdk/cdk/wiki/Maven-Reporting-Plugins)
 
-The JavaDoc documentation for the API describes all of the CDK classes in detail. The latest version
-is available [here](http://cdk.github.io/cdk/latest/docs/api/index.html?overview-summary.html). 
+## Getting Help
 
-Before creating the JavaDoc you will need to install the CDK build util project in your local maven repo.
-
-```bash
-# install cdk-build-util
-$ git clone https://github.com/cdk/cdk-build-util && cd cdk-build-util && mvn install
-$ mvn javadoc:aggregate
-$ open target/site/apidocs/index.html
-```
-
-## Examples and Tutorials
-
-To get started using the CDK, you may be interested in the following websites which contain
-examples and tutorials:
-
-* http://pele.farmbio.uu.se/planetcdk/
-* http://rguha.net/code/java/
-* http://www.redbrick.dcu.ie/~noel/CDKJython.html
-
-To keep up with the latest news on CDK development and usage
-
-* Google Plus - https://plus.google.com/103703750118158205464/posts
-* Mailing Lists - https://sourceforge.net/p/cdk/mailman/
+The [Toolkit-Rosetta Wiki Page](https://github.com/cdk/cdk/wiki/Toolkit-Rosetta) provides some examples for common tasks. If you need help using the CDK and have questions please use the user mailing list, [``cdk-user@lists.sf.net``](mailto:cdk-user@lists.sf.net) (**you must [subscribe here]( https://sourceforge.net/projects/cdk/lists/cdk-user) first to post**).
  
 ## Acknowledgments
 
