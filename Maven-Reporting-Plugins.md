@@ -1,5 +1,19 @@
 This section details how to run the plugins and access the reports.
 
+#### Installing the JavaDoc
+
+The JavaDoc documentation for the API describes all of the CDK classes in detail. The latest version
+is available [here](http://cdk.github.io/cdk/latest/docs/api/index.html?overview-summary.html). 
+
+Before creating the JavaDoc you will need to install the CDK build util project in your local maven repo.
+
+```bash
+# install cdk-build-util
+$ git clone https://github.com/cdk/cdk-build-util && cd cdk-build-util && mvn install
+$ mvn javadoc:aggregate
+$ open target/site/apidocs/index.html
+```
+
 #### PMD
 
 [PMD](http://en.wikipedia.org/wiki/PMD_(software)) analyses code style (e.g. variable naming, complexity) and reports potential bugs. Currently only production (non-test) code is inspected. The following snippet shows how to run PMD on the 'cdk-silent' module.
