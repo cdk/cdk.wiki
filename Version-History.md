@@ -1,5 +1,5 @@
 ## v2
-  [2.3](https://github.com/cdk/cdk/wiki/2.2-Release-Notes)
+  [2.3](https://github.com/cdk/cdk/wiki/2.3-Release-Notes)
   [2.2](https://github.com/cdk/cdk/wiki/2.2-Release-Notes), 
   [2.1.1](https://github.com/cdk/cdk/wiki/2.1.1-Release-Notes), [2.1](https://github.com/cdk/cdk/wiki/2.1.1-Release-Notes)
   [2.0](https://github.com/cdk/cdk/wiki/2.0-Release-Notes)
