@@ -1,11 +1,11 @@
 * [Getting the source code](#getting-the-source-code)
 * Build
   * [Command Line](#cmd-line)
-  * IDEs
+  * [IDEs](#ides)
     * [Eclipse](#eclipse)
     * [Netbeans](#netbeans)
     * [IntelliJ IDEA](#intellij-idea)
-* Trouble Shooting
+* [Trouble Shooting](#trouble-shooting)
 
 # Getting the source code
 <div id="getting-the-source-code" />
