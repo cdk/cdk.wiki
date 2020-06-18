@@ -4,7 +4,7 @@
   * IDEs
     * [Eclipse](#eclipse)
     * [Netbeans](#netbeans)
-    * [IntelliJ IDEA](#intellij)
+    * [IntelliJ IDEA](#intellij-idea)
 * Trouble Shooting
 
 # Getting the source code
