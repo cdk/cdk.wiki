@@ -2,7 +2,7 @@
 
 Authors
 
-``
+```
    169  John Mayfield
     75  Egon Willighagen
     15  katzelda
@@ -18,7 +18,7 @@ Authors
      1  Kai Dührkop
      1  Glur, Marco
      1  Robin Schmid
-``
+```
 
 Full Change Log
 
