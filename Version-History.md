@@ -3,7 +3,7 @@
   [2.7](https://github.com/cdk/cdk/wiki/2.7-Release-Notes),
   [2.6](https://github.com/cdk/cdk/wiki/2.6-Release-Notes),
   [2.5](https://github.com/cdk/cdk/wiki/2.5-Release-Notes),
-   2.4 - skipped,
+  2.4 (skip),
   [2.3](https://github.com/cdk/cdk/wiki/2.3-Release-Notes)
   [2.2](https://github.com/cdk/cdk/wiki/2.2-Release-Notes), 
   [2.1.1](https://github.com/cdk/cdk/wiki/2.1.1-Release-Notes), [2.1](https://github.com/cdk/cdk/wiki/2.1.1-Release-Notes)
