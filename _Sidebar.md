@@ -1,1 +1,1 @@
-* [JavaDoc](http://cdk.github.io/cdk/2.1/docs/api/index.html)
+* [JavaDoc](http://cdk.github.io/cdk/latest/docs/api/index.html)
