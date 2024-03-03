@@ -217,16 +217,24 @@ mol.addAtom(a2);
 mol.addBond(b);
 b.setAtoms(a1, a2); // wrong, IAtomContainer doesn't know about the adjacency on these atoms!
 ```
+
+To avoid this issue you need to get the bond that the container knows about (the BondRef).
+
+```java
+mol.addBond(b);
+b = mol.getBond(mol.getBondCount()-1); // get the ref to the last added bond
+```
+
+This is a bit tedious and so the ``newAtom`` and ``newBond`` methods are preferred when creating atoms/bonds.
+
 ```java
 IAtomContainer mol = ...;
 IAtom a1 = ..., a2 = ...;
 IBond b = ...;
-mol.addAtom(a1);
-mol.addAtom(a2);
-mol.addBond(b);
-b = mol.getBond(0);
-b.setAtoms(a1, a2); // better, now okay as we're using the 'boxed' IBond instance but still O(2N) insertion (see below)
-b.setAtoms(mol.getAtom(0), mol.getAtom(1)); // best, O(1) insertion
+a1 = mol.newAtom(a1);
+a2 = mol.newAtom(a2);
+b = mol.newBond(a1, a2);
+b.setAtoms(a2, a1); // now okay as we're using the 'boxed' IBond instance but still O(2N) insertion (see below)
 ```
 
 # Performance tips
@@ -240,8 +248,18 @@ IBond          b   = builder.newBond();
 b.setAtoms(new IAtom[]{a1, a2});
 mol.addAtom(a1);
 mol.addAtom(a2);
-mol.addBond(b); // 2x O(N) insertion due to lookup to find the atoms
+mol.addBond(b); // the container needs to scan the atoms and find the appropriate reference (O(N))
 ```
+
+```java
+IChemObject builder = SilentChemObjectBuilder.getInstance();
+IAtomContainer mol = builder.newAtomContainer();
+IAtom a1 = mol.newAtom();
+IAtom a2 = mol.newAtom();
+mol.newBond(a1, a2); // O(1) insertion
+```
+
+The longer version of the above is as follow:
 
 ```java
 IChemObject builder = SilentChemObjectBuilder.getInstance();
