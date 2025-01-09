@@ -1,11 +1,11 @@
 # Contents
 
 * [Introduction](#introduction)
+* [Activation](#activation)
 * [New API Points](#new-api-points)
   * [``getIndex()``](#atomgetindex-and-bondgetindex)
   * [``bonds()``](#atombonds-and-atomgetbondcount)
   * [``getContainer()``](#atomgetcontainer-and-bondgetcontainer)
-* [Activation](#activation)
 * [Benchmark](#benchmark)
 * [Gotchas](#gotchas)
 * [Performance Tips](#performance-tips)
@@ -14,6 +14,16 @@
 
 CDK v2.1 brings in a large functional change to it's core molecule representation. The primary interface for handling connection tables is still ``IAtomContainer`` however a new implementation has been added that provides useful methods for
 writing efficient algorithms. These methods are also used within ``IAtomContainer`` to speed up current operations.
+
+## Activation
+
+AtomContainer2 was introduced gradually
+
+* 2.1 ``CdkUseLegacyAtomContainer=t`` (AtomContainer is default) Phase 1
+* 2.2 ``CdkUseLegacyAtomContainer=f`` (AtomContainer2 is default with builder)  Phase 2
+* 2.x ...
+* 2.10 `AtomContainer` renamed ``AtomContainerLegacy`` and ``AtomContainer2`` is now ``AtomContainer`` Phase 3 (**here**)
+* 3.0 (original AtomContainer removed)
 
 # New API points
 
@@ -77,29 +87,6 @@ mol2.getAtom(0).getFormalCharge() == -1; // true!
 ```
 
 Further discussion on safe usage is provided later in the [Gotchas section](#gotchas).
-
-## Activation
-
-To begin with v2.1 will still default to ``AtomContainer``, even with ``AtomContainer2`` activated you should not notice any differences (please open an issue if you do). To active the ``AtomContainer2`` implementation the environment or system property ``CdkUseLegacyAtomContainer`` boolean should be set to false. 
-
-```
-$ CdkUseLegacyAtomContainer=0 java -jar myapp.jar
-$ java -jar myapp.jar -DCdkUseLegacyAtomContainer=false
-```
-
-The ``ChemObjectBuilder`` instance will then create ``AtomContainer2``s.
-
-```java
-IAtomContainer mol = SilentChemObjectBuilder.getInstance().newAtomContainer();
-```
-
-Planned default values for release schedule:
-
-* 2.1 ``CdkUseLegacyAtomContainer=t`` (AtomContainer is default) Phase 1
-* 2.2 ``CdkUseLegacyAtomContainer=f`` (AtomContainer2 is default with builder)  Phase 2
-* 2.x ...
-* 2.10 `AtomContainer` renamed ``AtomContainerLegacy`` and ``AtomContainer2`` is now ``AtomContainer`` Phase 3
-* 3.0 (original AtomContainer removed)
 
 # Benchmark
 
