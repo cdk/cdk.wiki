@@ -95,9 +95,10 @@ IAtomContainer mol = SilentChemObjectBuilder.getInstance().newAtomContainer();
 
 Planned default values for release schedule:
 
-* 2.1 ``CdkUseLegacyAtomContainer=t`` (AtomContainer is default)
-* 2.2 ``CdkUseLegacyAtomContainer=f`` (AtomContainer2 is default) - pushed down if issues identified by comunity
+* 2.1 ``CdkUseLegacyAtomContainer=t`` (AtomContainer is default) Phase 1
+* 2.2 ``CdkUseLegacyAtomContainer=f`` (AtomContainer2 is default with builder)  Phase 2
 * 2.x ...
+* 2.10 `AtomContainer` renamed ``AtomContainerLegacy`` and ``AtomContainer2`` is now ``AtomContainer`` Phase 3
 * 3.0 (original AtomContainer removed)
 
 # Benchmark
