@@ -1,9 +1,14 @@
 These pages describe the migration from one CDK version to another.
 
+* [CDK 2.x to CDK 3.0](https://github.com/cdk/cdk/wiki/Migration#cdk-2x-to-cdk-30)
 * [CDK 2.0 to CDK 2.3](https://github.com/cdk/cdk/wiki/Migration#cdk-20-to-cdk-23)
 * [CDK 1.4 to CDK 2.0](https://github.com/cdk/cdk/wiki/Migration#cdk-14-to-cdk-20)
 * [CDK 1.2 to CDK 1.4](https://github.com/cdk/cdk/wiki/Migration#cdk-12-to-cdk-14)
 * [CDK 1.0 to CDK 1.2](https://github.com/cdk/cdk/wiki/Migration#cdk-10-to-cdk-12)
+
+## CDK 2.x to 3.0
+
+- Minimum Java version is now v17
 
 ## CDK 2.0 to 2.3
 
